@@ -249,9 +249,10 @@ export const VERIFIED_DIRECTORY: Record<string, Partial<Brand>> = {
     tagline: "Scottsdale Premier Commercial TPO/PVC Flat Roofs & Standing Seam Metal Authority",
     aboutText: "Mountain Roofers is Scottsdale's premier commercial and residential roofing authority owned by Sara Uhrich. We engineer precision TPO/PVC single-ply flat systems, high-tensile standing seam metal roofs, and architectural shingle replacements across Scottsdale and the Valley.",
     galleryImages: [
-      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-76-2k09rn.jpg",
-      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-76-c0g8ic.jpg",
       "https://mtnroofers.com/wp-content/uploads/2024/10/563e2019-4d6d-4754-936e-c5eecc31ac8d.jpg",
+      "https://mtnroofers.com/wp-content/uploads/2024/10/80dab82d-a382-4745-bcfe-108d50117134.jpg",
+      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-156-5gc34q.jpg",
+      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-129-joctey.jpg",
     ],
   },
   "mtnroofers.com": {
@@ -268,9 +269,10 @@ export const VERIFIED_DIRECTORY: Record<string, Partial<Brand>> = {
     tagline: "Scottsdale Premier Commercial TPO/PVC Flat Roofs & Standing Seam Metal Authority",
     aboutText: "Mountain Roofers is Scottsdale's premier commercial and residential roofing authority owned by Sara Uhrich. We engineer precision TPO/PVC single-ply flat systems, high-tensile standing seam metal roofs, and architectural shingle replacements across Scottsdale and the Valley.",
     galleryImages: [
-      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-76-2k09rn.jpg",
-      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-76-c0g8ic.jpg",
       "https://mtnroofers.com/wp-content/uploads/2024/10/563e2019-4d6d-4754-936e-c5eecc31ac8d.jpg",
+      "https://mtnroofers.com/wp-content/uploads/2024/10/80dab82d-a382-4745-bcfe-108d50117134.jpg",
+      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-156-5gc34q.jpg",
+      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-129-joctey.jpg",
     ],
   },
 };
@@ -473,7 +475,12 @@ export function BrandProvider({ children }: { children: ReactNode }) {
                   location: r.location ? decodeHtmlEntities(formatLocation(r.location, prev.state)) : undefined,
                 }))
               : prev.reviews,
-          galleryImages: data.galleryImages && data.galleryImages.length > 0 ? data.galleryImages : prev.galleryImages,
+          galleryImages:
+            prev.galleryImages && prev.galleryImages.length > 0
+              ? prev.galleryImages
+              : data.galleryImages && data.galleryImages.length > 0
+              ? data.galleryImages
+              : prev.galleryImages,
           structuredServices: data.structuredServices && data.structuredServices.length > 0
             ? data.structuredServices.map((ss: any) => ({
                 ...ss,

@@ -25,7 +25,7 @@ export default function Hero() {
         muted
         playsInline
         preload="auto"
-        poster="/before-roof.jpg"
+        poster="/hero-poster.jpg"
         className="absolute inset-0 w-full h-full object-cover"
         src="/hero-video.mp4"
       />
