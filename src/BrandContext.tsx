@@ -157,6 +157,7 @@ function extractDomain(email: string, domainParam: string, nameParam?: string): 
   if (nameParam) {
     const norm = nameParam.toLowerCase();
     if (norm.includes("worleybyrd") || norm.includes("worley byrd")) return "worleybyrdroofing.com";
+    if (norm.includes("mountain roofers") || norm.includes("mtn roofers")) return "mtnroofers.com";
   }
   return "";
 }
@@ -232,6 +233,44 @@ export const VERIFIED_DIRECTORY: Record<string, Partial<Brand>> = {
       "https://worleybyrdroofing.com/wp-content/uploads/2025/04/DJI_0485-e1743594912860.webp",
       "https://worleybyrdroofing.com/wp-content/uploads/2025/04/DJI_0519-e1743592444811.webp",
       "https://worleybyrdroofing.com/wp-content/uploads/2023/02/DJI_0533-e1743592580422.jpg",
+    ],
+  },
+  "mtnroofers": {
+    name: "Mountain Roofers",
+    domain: "mtnroofers.com",
+    logo: "https://mtnroofers.com/wp-content/uploads/2024/10/Mountain-Roofers-Logo.png",
+    founderName: "Sara Uhrich",
+    founderTitle: "Owner",
+    phone: "+1 619-694-7275",
+    email: "sara@mtnroofers.com",
+    city: "Scottsdale, AZ",
+    state: "AZ",
+    isCommercial: true,
+    tagline: "Scottsdale Premier Commercial TPO/PVC Flat Roofs & Standing Seam Metal Authority",
+    aboutText: "Mountain Roofers is Scottsdale's premier commercial and residential roofing authority owned by Sara Uhrich. We engineer precision TPO/PVC single-ply flat systems, high-tensile standing seam metal roofs, and architectural shingle replacements across Scottsdale and the Valley.",
+    galleryImages: [
+      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-76-2k09rn.jpg",
+      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-76-c0g8ic.jpg",
+      "https://mtnroofers.com/wp-content/uploads/2024/10/563e2019-4d6d-4754-936e-c5eecc31ac8d.jpg",
+    ],
+  },
+  "mtnroofers.com": {
+    name: "Mountain Roofers",
+    domain: "mtnroofers.com",
+    logo: "https://mtnroofers.com/wp-content/uploads/2024/10/Mountain-Roofers-Logo.png",
+    founderName: "Sara Uhrich",
+    founderTitle: "Owner",
+    phone: "+1 619-694-7275",
+    email: "sara@mtnroofers.com",
+    city: "Scottsdale, AZ",
+    state: "AZ",
+    isCommercial: true,
+    tagline: "Scottsdale Premier Commercial TPO/PVC Flat Roofs & Standing Seam Metal Authority",
+    aboutText: "Mountain Roofers is Scottsdale's premier commercial and residential roofing authority owned by Sara Uhrich. We engineer precision TPO/PVC single-ply flat systems, high-tensile standing seam metal roofs, and architectural shingle replacements across Scottsdale and the Valley.",
+    galleryImages: [
+      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-76-2k09rn.jpg",
+      "https://mtnroofers.com/wp-content/uploads/2024/10/down-net_http20241017-76-c0g8ic.jpg",
+      "https://mtnroofers.com/wp-content/uploads/2024/10/563e2019-4d6d-4754-936e-c5eecc31ac8d.jpg",
     ],
   },
 };
