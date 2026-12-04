@@ -3,6 +3,7 @@ import { createContext, useContext, useMemo, useState, useEffect, type ReactNode
 export interface Brand {
   name: string;
   phone: string;
+  secondaryPhone?: string;
   email: string;
   city: string;
   state: string;
@@ -14,6 +15,8 @@ export interface Brand {
   tagline?: string;
   aboutText?: string;
   licenseNumber?: string;
+  bbbRating?: string;
+  businessHours?: string;
   rating?: number;
   reviewsCount?: number;
   yearsInBusiness?: number;
@@ -35,6 +38,9 @@ export interface Brand {
     archetype?: string;
   }>;
   isCommercial?: boolean;
+  defaultTradeMode?: "residential" | "commercial";
+  disableSms?: boolean;
+  showDemoPricingLabel?: boolean;
 }
 
 const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "https://roofing-backend-n688.onrender.com";
@@ -157,6 +163,7 @@ function extractDomain(email: string, domainParam: string, nameParam?: string): 
   if (nameParam) {
     const norm = nameParam.toLowerCase();
     if (norm.includes("worleybyrd") || norm.includes("worley byrd")) return "worleybyrdroofing.com";
+    if (norm.includes("vazquez")) return "vazquezroofinginc.com";
   }
   return "";
 }
@@ -234,6 +241,168 @@ export const VERIFIED_DIRECTORY: Record<string, Partial<Brand>> = {
       "https://worleybyrdroofing.com/wp-content/uploads/2023/02/DJI_0533-e1743592580422.jpg",
     ],
   },
+  "vazquezroofing": {
+    name: "Vazquez Roofing Inc.",
+    domain: "vazquezroofinginc.com",
+    logo: "/vazquez-logo.png",
+    founderName: "Francisco Vazquez",
+    founderTitle: "Owner & President",
+    phone: "+1 805-896-9976",
+    secondaryPhone: "+1 805-636-8639",
+    email: "vazquezroofing@fastmail.com",
+    city: "Santa Barbara, CA",
+    state: "CA",
+    licenseNumber: "CA Lic #713051 • BBB A+ Accredited",
+    bbbRating: "A+ Accredited",
+    businessHours: "Monday–Friday, 8:00 AM–5:00 PM",
+    yearsInBusiness: 30,
+    rating: 4.9,
+    reviewsCount: 42,
+    isCommercial: true,
+    defaultTradeMode: "residential",
+    disableSms: true,
+    showDemoPricingLabel: true,
+    tagline: "Trusted Roofing & Gutter Specialists in Santa Barbara for Over 30 Years.",
+    aboutText: "Vazquez Roofing Inc. is a family-operated residential and commercial roofing authority led by Owner & President Francisco Vazquez and Vice President Michael Vazquez. Serving Santa Barbara, Carpinteria, Goleta, Ventura, and Ojai for over 30 years with Spanish Clay Tile, Concrete Tile, Slate Tile, Asphalt Shingles, Cedar Shake, Standing Seam Metal, TPO Flat Roofing, Low-Slope Systems, Waterproof Coatings, Seamless Gutters, Downspouts, Skylights, and Solar Tubes.",
+    serviceAreas: [
+      "Santa Barbara, CA",
+      "Carpinteria, CA",
+      "Goleta, CA",
+      "Ventura, CA",
+      "Ojai, CA",
+    ],
+    galleryImages: [
+      "/vazquez-project-1.jpg",
+      "/vazquez-project-2.jpg",
+    ],
+    services: [
+      "Spanish Clay, Concrete & Slate Tile Roofing",
+      "Asphalt Shingles & Cedar Shake Systems",
+      "Standing Seam Metal & Waterproof Coatings",
+      "Commercial TPO, Flat & Low-Slope Roofing",
+      "Roof Installation, Replacement, Leak Repairs & Inspections",
+      "Seamless Gutters, Downspouts, Skylights & Solar Tubes",
+    ],
+    structuredServices: [
+      {
+        title: "Spanish Clay, Concrete & Slate Tile",
+        slug: "residential",
+        archetype: "residential",
+        desc: "Authentic Spanish clay tile, concrete tile, and slate roof installations, replacements, and precision repairs built for Santa Barbara coastal homes.",
+      },
+      {
+        title: "Asphalt Shingles & Cedar Shake",
+        slug: "shingles",
+        archetype: "residential",
+        desc: "Full architectural asphalt shingle and cedar shake roof installations, tear-offs, and manufacturer-backed replacements.",
+      },
+      {
+        title: "Engineered Standing Seam Metal",
+        slug: "metal",
+        archetype: "metal",
+        desc: "Concealed-fastener standing seam architectural metal systems engineered for coastal durability and fire resistance.",
+      },
+      {
+        title: "Commercial TPO, Flat & Low-Slope Roofing",
+        slug: "commercial",
+        archetype: "commercial",
+        desc: "Single-ply TPO, flat roofing, low-slope membranes, and waterproof roof coatings for commercial properties across Santa Barbara County.",
+      },
+      {
+        title: "Leak Repairs, Inspections & Maintenance",
+        slug: "repair",
+        archetype: "repair",
+        desc: "Thorough roof inspections, active leak repairs, preventative maintenance, and waterproof coatings by licensed specialists.",
+      },
+      {
+        title: "Seamless Gutters, Skylights & Solar Tubes",
+        slug: "gutters",
+        archetype: "gutters",
+        desc: "Custom seamless gutters, downspouts, skylights, and solar tube installations engineered for complete roof drainage and daylighting.",
+      },
+    ],
+  },
+  "vazquezroofinginc.com": {
+    name: "Vazquez Roofing Inc.",
+    domain: "vazquezroofinginc.com",
+    logo: "/vazquez-logo.png",
+    founderName: "Francisco Vazquez",
+    founderTitle: "Owner & President",
+    phone: "+1 805-896-9976",
+    secondaryPhone: "+1 805-636-8639",
+    email: "vazquezroofing@fastmail.com",
+    city: "Santa Barbara, CA",
+    state: "CA",
+    licenseNumber: "CA Lic #713051 • BBB A+ Accredited",
+    bbbRating: "A+ Accredited",
+    businessHours: "Monday–Friday, 8:00 AM–5:00 PM",
+    yearsInBusiness: 30,
+    rating: 4.9,
+    reviewsCount: 42,
+    isCommercial: true,
+    defaultTradeMode: "residential",
+    disableSms: true,
+    showDemoPricingLabel: true,
+    tagline: "Trusted Roofing & Gutter Specialists in Santa Barbara for Over 30 Years.",
+    aboutText: "Vazquez Roofing Inc. is a family-operated residential and commercial roofing authority led by Owner & President Francisco Vazquez and Vice President Michael Vazquez. Serving Santa Barbara, Carpinteria, Goleta, Ventura, and Ojai for over 30 years with Spanish Clay Tile, Concrete Tile, Slate Tile, Asphalt Shingles, Cedar Shake, Standing Seam Metal, TPO Flat Roofing, Low-Slope Systems, Waterproof Coatings, Seamless Gutters, Downspouts, Skylights, and Solar Tubes.",
+    serviceAreas: [
+      "Santa Barbara, CA",
+      "Carpinteria, CA",
+      "Goleta, CA",
+      "Ventura, CA",
+      "Ojai, CA",
+    ],
+    galleryImages: [
+      "/vazquez-project-1.jpg",
+      "/vazquez-project-2.jpg",
+    ],
+    services: [
+      "Spanish Clay, Concrete & Slate Tile Roofing",
+      "Asphalt Shingles & Cedar Shake Systems",
+      "Standing Seam Metal & Waterproof Coatings",
+      "Commercial TPO, Flat & Low-Slope Roofing",
+      "Roof Installation, Replacement, Leak Repairs & Inspections",
+      "Seamless Gutters, Downspouts, Skylights & Solar Tubes",
+    ],
+    structuredServices: [
+      {
+        title: "Spanish Clay, Concrete & Slate Tile",
+        slug: "residential",
+        archetype: "residential",
+        desc: "Authentic Spanish clay tile, concrete tile, and slate roof installations, replacements, and precision repairs built for Santa Barbara coastal homes.",
+      },
+      {
+        title: "Asphalt Shingles & Cedar Shake",
+        slug: "shingles",
+        archetype: "residential",
+        desc: "Full architectural asphalt shingle and cedar shake roof installations, tear-offs, and manufacturer-backed replacements.",
+      },
+      {
+        title: "Engineered Standing Seam Metal",
+        slug: "metal",
+        archetype: "metal",
+        desc: "Concealed-fastener standing seam architectural metal systems engineered for coastal durability and fire resistance.",
+      },
+      {
+        title: "Commercial TPO, Flat & Low-Slope Roofing",
+        slug: "commercial",
+        archetype: "commercial",
+        desc: "Single-ply TPO, flat roofing, low-slope membranes, and waterproof roof coatings for commercial properties across Santa Barbara County.",
+      },
+      {
+        title: "Leak Repairs, Inspections & Maintenance",
+        slug: "repair",
+        archetype: "repair",
+        desc: "Thorough roof inspections, active leak repairs, preventative maintenance, and waterproof coatings by licensed specialists.",
+      },
+      {
+        title: "Seamless Gutters, Skylights & Solar Tubes",
+        slug: "gutters",
+        archetype: "gutters",
+        desc: "Custom seamless gutters, downspouts, skylights, and solar tube installations engineered for complete roof drainage and daylighting.",
+      },
+    ],
+  },
 };
 
 const BrandContext = createContext<Brand>(defaultBrand);
@@ -294,17 +463,22 @@ export function BrandProvider({ children }: { children: ReactNode }) {
         ? rawCommercial === "true" || rawCommercial === "1"
         : Boolean(name.toLowerCase().includes("commercial") || name.toLowerCase().includes("tpo"));
 
-    const parsedRating = rawRating ? Math.min(5.0, Math.max(3.0, parseFloat(rawRating))) : 4.9;
-    const parsedReviews = rawReviews ? parseInt(rawReviews, 10) : undefined;
-    const parsedYears = rawYears ? parseInt(rawYears, 10) : 20;
+    const parsedRating = rawRating
+      ? Math.min(5.0, Math.max(3.0, parseFloat(rawRating)))
+      : presetBrand?.rating || 4.9;
+    const parsedReviews = rawReviews ? parseInt(rawReviews, 10) : presetBrand?.reviewsCount;
+    const parsedYears = rawYears ? parseInt(rawYears, 10) : presetBrand?.yearsInBusiness || 20;
 
     const parsedAreas = rawAreas
       ? rawAreas.split(",").map((s) => s.trim()).filter(Boolean)
+      : presetBrand?.serviceAreas && presetBrand.serviceAreas.length > 0
+      ? presetBrand.serviceAreas
       : getRegionalSuburbs(city, resolvedState);
 
     return {
       name: decodeHtmlEntities(name),
       phone: rawPhone || "(800) 555-ROOF",
+      secondaryPhone: presetBrand?.secondaryPhone,
       email: rawEmail || `contact@${targetDomain || "roofingcontractor.com"}`,
       city: decodeHtmlEntities(city),
       state: resolvedState,
@@ -325,11 +499,14 @@ export function BrandProvider({ children }: { children: ReactNode }) {
       founderName: decodeHtmlEntities(rawFounder || undefined),
       founderTitle: decodeHtmlEntities(rawTitle || (rawFounder ? "Founder & Master Craftsman" : undefined)),
       licenseNumber: rawLicense || undefined,
+      bbbRating: presetBrand?.bbbRating,
+      businessHours: presetBrand?.businessHours,
       rating: parsedRating,
       reviewsCount: parsedReviews || 48,
       yearsInBusiness: parsedYears,
       galleryImages: presetBrand?.galleryImages || undefined,
-      services: isCommercial
+      structuredServices: presetBrand?.structuredServices || undefined,
+      services: presetBrand?.services || (isCommercial
         ? [
             "Commercial TPO Single-Ply Membrane",
             "Industrial Standing Seam Metal",
@@ -343,7 +520,7 @@ export function BrandProvider({ children }: { children: ReactNode }) {
             "Seamless Aluminum Gutters & Leaf Protection",
             "24/7 Emergency Storm Damage & Leak Tarping",
             "Drone-Assisted Attic & Roof Diagnostics",
-          ],
+          ]),
       serviceAreas: parsedAreas,
       reviews: [
         {
@@ -369,6 +546,9 @@ export function BrandProvider({ children }: { children: ReactNode }) {
         },
       ],
       isCommercial,
+      defaultTradeMode: presetBrand?.defaultTradeMode,
+      disableSms: presetBrand?.disableSms,
+      showDemoPricingLabel: presetBrand?.showDemoPricingLabel,
     };
   }, [
     rawName,
@@ -414,15 +594,22 @@ export function BrandProvider({ children }: { children: ReactNode }) {
           ...prev,
           name: decodeHtmlEntities(prev.name),
           logo: prev.logo || data.logo,
-          founderPhoto: rawPhoto || data.founderPhoto || prev.founderPhoto,
-          tagline: decodeHtmlEntities(rawTagline || data.tagline || prev.tagline),
-          aboutText: decodeHtmlEntities(rawAbout || data.aboutText || prev.aboutText),
-          rating: rawRating ? prev.rating : data.rating || prev.rating,
-          reviewsCount: rawReviews ? prev.reviewsCount : data.reviewsCount || prev.reviewsCount,
-          yearsInBusiness: rawYears ? prev.yearsInBusiness : data.yearsInBusiness || prev.yearsInBusiness,
-          services: data.services && data.services.length > 0 ? data.services.map((s: string) => decodeHtmlEntities(s)) : prev.services,
+          founderPhoto: rawPhoto || (presetBrand ? presetBrand.founderPhoto : data.founderPhoto || prev.founderPhoto),
+          tagline: decodeHtmlEntities(rawTagline || presetBrand?.tagline || data.tagline || prev.tagline),
+          aboutText: decodeHtmlEntities(rawAbout || presetBrand?.aboutText || data.aboutText || prev.aboutText),
+          rating: rawRating ? prev.rating : presetBrand?.rating || data.rating || prev.rating,
+          reviewsCount: rawReviews ? prev.reviewsCount : presetBrand?.reviewsCount || data.reviewsCount || prev.reviewsCount,
+          yearsInBusiness: rawYears ? prev.yearsInBusiness : presetBrand?.yearsInBusiness || data.yearsInBusiness || prev.yearsInBusiness,
+          services:
+            presetBrand?.services && presetBrand.services.length > 0
+              ? prev.services
+              : data.services && data.services.length > 0
+              ? data.services.map((s: string) => decodeHtmlEntities(s))
+              : prev.services,
           serviceAreas:
-            data.serviceAreas && data.serviceAreas.length > 0
+            presetBrand?.serviceAreas && presetBrand.serviceAreas.length > 0
+              ? prev.serviceAreas
+              : data.serviceAreas && data.serviceAreas.length > 0
               ? data.serviceAreas.map((a: string) => decodeHtmlEntities(formatLocation(a, prev.state)))
               : prev.serviceAreas,
           reviews:
@@ -440,13 +627,16 @@ export function BrandProvider({ children }: { children: ReactNode }) {
               : data.galleryImages && data.galleryImages.length > 0
               ? data.galleryImages
               : prev.galleryImages,
-          structuredServices: data.structuredServices && data.structuredServices.length > 0
-            ? data.structuredServices.map((ss: any) => ({
-                ...ss,
-                title: decodeHtmlEntities(ss.title),
-                desc: decodeHtmlEntities(ss.desc),
-              }))
-            : prev.structuredServices,
+          structuredServices:
+            presetBrand?.structuredServices && presetBrand.structuredServices.length > 0
+              ? prev.structuredServices
+              : data.structuredServices && data.structuredServices.length > 0
+              ? data.structuredServices.map((ss: any) => ({
+                  ...ss,
+                  title: decodeHtmlEntities(ss.title),
+                  desc: decodeHtmlEntities(ss.desc),
+                }))
+              : prev.structuredServices,
           isCommercial: prev.isCommercial || Boolean(data.isCommercial),
         }));
       } catch (err) {

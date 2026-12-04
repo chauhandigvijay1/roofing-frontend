@@ -40,11 +40,15 @@ export default function Chatbot() {
 
   // Calculator State inside Chatbot
   const [calcTrade, setCalcTrade] = useState<"residential" | "commercial">(
-    brand.isCommercial ? "commercial" : "residential"
+    brand.defaultTradeMode || (brand.isCommercial ? "commercial" : "residential")
   );
-  const [calcSqFt, setCalcSqFt] = useState<number>(brand.isCommercial ? 12000 : 2400);
+  const [calcSqFt, setCalcSqFt] = useState<number>(
+    (brand.defaultTradeMode || (brand.isCommercial ? "commercial" : "residential")) === "commercial" ? 12000 : 2400
+  );
   const [calcMaterial, setCalcMaterial] = useState<string>(
-    brand.isCommercial ? "60-Mil TPO Membrane" : "Architectural Shingles (50-Yr)"
+    (brand.defaultTradeMode || (brand.isCommercial ? "commercial" : "residential")) === "commercial"
+      ? "60-Mil TPO Membrane"
+      : "Architectural Shingles (50-Yr)"
   );
 
   const warmedUp = useRef(false);
@@ -202,6 +206,7 @@ export default function Chatbot() {
     const rates: Record<string, number> = {
       "Architectural Shingles (50-Yr)": 4.8,
       "Class 4 Impact Hail Resistant": 5.8,
+      "Spanish Clay / Concrete Tile": 8.9,
       "Standing Seam Metal": 7.8,
       "60-Mil TPO Membrane": 5.2,
       "Silicone Liquid Coating": 4.2,
@@ -382,7 +387,9 @@ export default function Chatbot() {
                     {(calcTrade === "residential"
                       ? [
                           "Architectural Shingles (50-Yr)",
-                          "Class 4 Impact Hail Resistant",
+                          ...(brand.state === "CA"
+                            ? ["Spanish Clay / Concrete Tile"]
+                            : ["Class 4 Impact Hail Resistant"]),
                           "Standing Seam Metal",
                           "Emergency Leak Repair & Tarp",
                         ]
@@ -439,7 +446,7 @@ export default function Chatbot() {
                 {/* Dynamic Calculated Price Card */}
                 <div className="bg-white border-2 border-crimson/30 rounded-2xl p-4 text-center shadow-xs">
                   <span className="text-xs font-oswald uppercase tracking-widest text-zinc-500 font-bold block">
-                    Estimated Investment Range
+                    {brand.showDemoPricingLabel ? "Demonstration Estimate Range" : "Estimated Investment Range"}
                   </span>
                   <div className="text-2xl font-oswald uppercase tracking-wider font-bold text-zinc-950 mt-1">
                     ${calcEstimate.low.toLocaleString()} – ${calcEstimate.high.toLocaleString()}
@@ -447,6 +454,8 @@ export default function Chatbot() {
                   <p className="text-xs text-zinc-600 font-serif leading-relaxed mt-1">
                     {calcEstimate.isFlat
                       ? "Flat dispatch rate for leak containment & temporary seal"
+                      : brand.showDemoPricingLabel
+                      ? `Sample demo pricing for ~${calcSqFt.toLocaleString()} sq ft • Pending contractor rate sheet`
                       : `Based on ~${calcSqFt.toLocaleString()} sq ft • Free on-site measurement confirms final quote`}
                   </p>
                 </div>

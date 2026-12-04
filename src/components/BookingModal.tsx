@@ -20,6 +20,7 @@ import {
   Clock,
   Sparkles,
   ShieldCheck,
+  Mail,
 } from "lucide-react";
 
 interface BookingModalProps {
@@ -136,6 +137,7 @@ export default function BookingModal({
   const [selectedSlot, setSelectedSlot] = useState<string>("Morning (8:00 AM – 11:00 AM)");
   const [name, setName] = useState<string>("");
   const [phone, setPhone] = useState<string>("");
+  const [contactEmail, setContactEmail] = useState<string>("");
   const [address, setAddress] = useState<string>(initialAddress || "");
   const [notes, setNotes] = useState<string>("");
   const [confirmationCode, setConfirmationCode] = useState<string>("");
@@ -185,6 +187,7 @@ export default function BookingModal({
   const handleBookingSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!name.trim() || !phone.trim() || !address.trim()) return;
+    if (brand.disableSms && !contactEmail.trim()) return;
 
     setSubmitting(true);
     setTimeout(() => {
@@ -497,7 +500,9 @@ export default function BookingModal({
 
                   <div>
                     <label className="block text-xs font-oswald uppercase tracking-wider font-bold text-zinc-800 mb-1">
-                      Mobile Phone (For Arrival Text & Written Report) *
+                      {brand.disableSms
+                        ? "Phone Number (For Arrival Call & Dispatch) *"
+                        : "Mobile Phone (For Arrival Text & Written Report) *"}
                     </label>
                     <div className="relative">
                       <Phone className="w-4 h-4 text-zinc-400 absolute left-3.5 top-3.5" />
@@ -511,6 +516,28 @@ export default function BookingModal({
                       />
                     </div>
                   </div>
+
+                  {brand.disableSms && (
+                    <div>
+                      <label className="block text-xs font-oswald uppercase tracking-wider font-bold text-zinc-800 mb-1">
+                        Email Address (For Written Scope & Email Follow-Ups) *
+                      </label>
+                      <div className="relative">
+                        <Mail className="w-4 h-4 text-zinc-400 absolute left-3.5 top-3.5" />
+                        <input
+                          type="email"
+                          required
+                          value={contactEmail}
+                          onChange={(e) => setContactEmail(e.target.value)}
+                          placeholder="you@example.com"
+                          className="w-full pl-10 pr-3 py-3 bg-stone-50 border border-zinc-200 rounded-xl text-sm font-serif text-zinc-900 focus:bg-white focus:border-crimson focus:outline-none transition-all"
+                        />
+                      </div>
+                      <p className="text-[11px] text-zinc-500 font-serif mt-1">
+                        Written quote, inspection summary & calendar reminders are delivered via email (No SMS).
+                      </p>
+                    </div>
+                  )}
 
                   <div>
                     <label className="block text-xs font-oswald uppercase tracking-wider font-bold text-zinc-800 mb-1">
@@ -613,7 +640,11 @@ export default function BookingModal({
                   </div>
                   <div className="pt-2 border-t border-stone-200/80 text-xs text-emerald-700 flex items-center gap-1.5 font-sans font-medium">
                     <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                    <span>Technician will call or text 30 minutes before arrival</span>
+                    <span>
+                      {brand.disableSms
+                        ? `Inspector will call 30 minutes prior • Email follow-up sent to ${contactEmail || brand.email} (No SMS)`
+                        : "Technician will call or text 30 minutes before arrival"}
+                    </span>
                   </div>
                 </div>
 

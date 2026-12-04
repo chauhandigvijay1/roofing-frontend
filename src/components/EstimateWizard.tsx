@@ -32,14 +32,16 @@ export default function EstimateWizard({ variant = "full" }: { variant?: "full" 
   const [activeStep, setActiveStep] = useState<1 | 2>(1);
 
   const [tradeMode, setTradeMode] = useState<"residential" | "commercial">(
-    brand.isCommercial ? "commercial" : "residential"
+    brand.defaultTradeMode || (brand.isCommercial ? "commercial" : "residential")
   );
 
   useEffect(() => {
-    if (brand.isCommercial) {
+    if (brand.defaultTradeMode) {
+      setTradeMode(brand.defaultTradeMode);
+    } else if (brand.isCommercial) {
       setTradeMode("commercial");
     }
-  }, [brand.isCommercial]);
+  }, [brand.isCommercial, brand.defaultTradeMode]);
 
   // Dynamic Scopes Engine: Binds to brand.structuredServices & URL domain
   const dynamicScopes = useMemo(() => {
@@ -133,7 +135,9 @@ export default function EstimateWizard({ variant = "full" }: { variant?: "full" 
         !lower.includes("commercial") &&
         !lower.includes("tpo") &&
         !lower.includes("flat") &&
-        !lower.includes("coating")
+        !lower.includes("coating") &&
+        !lower.includes("gutter") &&
+        !lower.includes("leak repair")
       );
     });
 
@@ -147,6 +151,10 @@ export default function EstimateWizard({ variant = "full" }: { variant?: "full" 
           rate = 7.8;
           warranty = "50+ Yr Resilient";
           icon = Wrench;
+        } else if (lower.includes("asphalt") || lower.includes("shingle")) {
+          rate = 4.8;
+          warranty = "50-Yr Lifetime";
+          icon = Home;
         } else if (lower.includes("tile") || lower.includes("slate") || lower.includes("shake")) {
           rate = 8.9;
           warranty = isFL ? "50-Yr Hurricane" : "Lifetime Premium";
@@ -778,7 +786,7 @@ export default function EstimateWizard({ variant = "full" }: { variant?: "full" 
                               {scope.warranty}
                             </span>
                             <span className="font-oswald font-bold text-crimson text-xs">
-                              ${scope.rate.toFixed(2)} / sq ft
+                              ${scope.rate.toFixed(2)} / sq ft{brand.showDemoPricingLabel ? " (Demo)" : ""}
                             </span>
                           </div>
                         </button>
@@ -953,12 +961,24 @@ export default function EstimateWizard({ variant = "full" }: { variant?: "full" 
             {/* RIGHT COLUMN: Apple-Grade Investment Summary & Dual Actions (5 Columns) */}
             <div className="lg:col-span-5 bg-white rounded-3xl p-5 sm:p-6 shadow-xl border border-stone-200/90 space-y-4 lg:sticky lg:top-20">
               <div>
-                <span className="text-[11px] font-oswald uppercase tracking-widest text-crimson font-bold block">
-                  Estimated Investment Planning Bracket
-                </span>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-[11px] font-oswald uppercase tracking-widest text-crimson font-bold">
+                    {brand.showDemoPricingLabel ? "Demonstration Pricing Estimate Bracket" : "Estimated Investment Planning Bracket"}
+                  </span>
+                  {brand.showDemoPricingLabel && (
+                    <span className="text-[10px] font-oswald uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-200 font-bold">
+                      Sample Demo Rates
+                    </span>
+                  )}
+                </div>
                 <div className="text-3xl font-oswald font-bold text-zinc-950 tracking-tight transition-all mt-0.5">
                   ${calculation.low.toLocaleString()} &ndash; ${calculation.high.toLocaleString()}
                 </div>
+                {brand.showDemoPricingLabel && (
+                  <p className="text-[11px] text-amber-800 font-serif mt-1">
+                    Demonstration pricing shown for planning until {brand.name} provides custom rate sheets.
+                  </p>
+                )}
                 <div className="mt-2 flex flex-wrap items-center gap-2">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-oswald uppercase tracking-wider font-bold">
                     As Low As ${calculation.monthly} / mo

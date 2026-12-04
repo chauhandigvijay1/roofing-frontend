@@ -2,7 +2,7 @@ import { Phone, ShieldCheck } from "lucide-react";
 import { useBrand } from "../BrandContext";
 
 export default function EmergencyBanner() {
-  const { city, phone } = useBrand();
+  const { city, phone, businessHours } = useBrand();
 
   return (
     <div className="bg-zinc-950 text-white text-xs py-2 px-4 sm:px-6 border-b border-zinc-800">
@@ -10,7 +10,7 @@ export default function EmergencyBanner() {
         <div className="flex items-center gap-2 text-center sm:text-left">
           <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0 hidden sm:inline-block" />
           <span className="font-oswald uppercase tracking-wider text-xs font-semibold text-zinc-200">
-            Serving {city} & Surrounding Communities &bull; 24/7 Priority Emergency Dispatch
+            Serving {city} & Surrounding Communities &bull; {businessHours || "24/7 Priority Emergency Dispatch"}
           </span>
         </div>
 
@@ -23,7 +23,7 @@ export default function EmergencyBanner() {
             className="text-white hover:text-crimson-light font-bold inline-flex items-center gap-1.5 transition-colors bg-crimson hover:bg-crimson-dark px-3 py-1 rounded-full text-[11px] shadow-xs"
           >
             <Phone className="w-3 h-3 text-white" />
-            <span>24/7 Dispatch: {phone}</span>
+            <span>{businessHours ? `Call: ${phone}` : `24/7 Dispatch: ${phone}`}</span>
           </a>
         </div>
       </div>

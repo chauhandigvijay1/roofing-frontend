@@ -5,7 +5,7 @@ import { useBrand } from "../BrandContext";
 
 export default function MegaFooter() {
   const brand = useBrand();
-  const { name, phone, email, city, licenseNumber } = brand;
+  const { name, phone, secondaryPhone, email, city, licenseNumber, businessHours } = brand;
   const { search } = useLocation();
 
   const dynamicSpecialties = useMemo(() => {
@@ -109,7 +109,14 @@ export default function MegaFooter() {
           <div className="space-y-3 text-sm font-serif">
             <div className="flex items-center gap-3">
               <Phone className="w-4 h-4 text-crimson shrink-0" />
-              <a href={`tel:${phone}`} className="hover:text-white transition-colors">{phone}</a>
+              <div className="flex flex-col">
+                <a href={`tel:${phone}`} className="hover:text-white transition-colors">{phone}</a>
+                {secondaryPhone && (
+                  <a href={`tel:${secondaryPhone}`} className="text-xs text-zinc-500 hover:text-white transition-colors">
+                    Alt: {secondaryPhone}
+                  </a>
+                )}
+              </div>
             </div>
             <div className="flex items-center gap-3">
               <Mail className="w-4 h-4 text-crimson shrink-0" />
@@ -121,7 +128,7 @@ export default function MegaFooter() {
             </div>
             <div className="flex items-center gap-3">
               <Clock className="w-4 h-4 text-crimson shrink-0" />
-              <span>24/7 Emergency Storm Mitigation</span>
+              <span>{businessHours || "24/7 Emergency Storm Mitigation"}</span>
             </div>
           </div>
         </div>
