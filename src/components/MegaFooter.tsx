@@ -5,7 +5,7 @@ import { useBrand } from "../BrandContext";
 
 export default function MegaFooter() {
   const brand = useBrand();
-  const { name, phone, secondaryPhone, email, city, licenseNumber, businessHours } = brand;
+  const { name, phone, secondaryPhone, whatsapp, email, city, licenseNumber, businessHours, languages } = brand;
   const { search } = useLocation();
 
   const dynamicSpecialties = useMemo(() => {
@@ -116,6 +116,16 @@ export default function MegaFooter() {
                     Alt: {secondaryPhone}
                   </a>
                 )}
+                {whatsapp && (
+                  <a
+                    href={`https://wa.me/${whatsapp.replace(/[^0-9]/g, "")}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-xs text-emerald-400 hover:text-emerald-300 transition-colors"
+                  >
+                    WhatsApp: {whatsapp}
+                  </a>
+                )}
               </div>
             </div>
             <div className="flex items-center gap-3">
@@ -124,11 +134,14 @@ export default function MegaFooter() {
             </div>
             <div className="flex items-center gap-3">
               <MapPin className="w-4 h-4 text-crimson shrink-0" />
-              <span>Serving {city} & Surrounding Counties</span>
+              <span>Serving {city} &amp; Surrounding Counties</span>
             </div>
             <div className="flex items-center gap-3">
               <Clock className="w-4 h-4 text-crimson shrink-0" />
-              <span>{businessHours || "24/7 Emergency Storm Mitigation"}</span>
+              <div className="flex flex-col">
+                <span>{businessHours || "24/7 Emergency Storm Mitigation"}</span>
+                {languages && <span className="text-xs text-zinc-500">{languages}</span>}
+              </div>
             </div>
           </div>
         </div>

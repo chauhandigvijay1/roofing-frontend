@@ -147,7 +147,11 @@ export default function EstimateWizard({ variant = "full" }: { variant?: "full" 
         let warranty = "50-Yr Lifetime";
         let icon = Home;
         const lower = s.title.toLowerCase();
-        if (lower.includes("metal") || lower.includes("standing seam")) {
+        if (lower.includes("copper") || lower.includes("sheet metal") || lower.includes("tile") || lower.includes("slate") || lower.includes("shake")) {
+          rate = 8.9;
+          warranty = isFL ? "50-Yr Hurricane" : "Lifetime Premium";
+          icon = Sparkles;
+        } else if (lower.includes("metal") || lower.includes("standing seam")) {
           rate = 7.8;
           warranty = "50+ Yr Resilient";
           icon = Wrench;
@@ -155,10 +159,6 @@ export default function EstimateWizard({ variant = "full" }: { variant?: "full" 
           rate = 4.8;
           warranty = "50-Yr Lifetime";
           icon = Home;
-        } else if (lower.includes("tile") || lower.includes("slate") || lower.includes("shake")) {
-          rate = 8.9;
-          warranty = isFL ? "50-Yr Hurricane" : "Lifetime Premium";
-          icon = Sparkles;
         } else if (lower.includes("impact") || lower.includes("hail") || lower.includes("class 4")) {
           rate = 5.8;
           warranty = "Lifetime Impact";
@@ -336,11 +336,17 @@ export default function EstimateWizard({ variant = "full" }: { variant?: "full" 
         desc: "Certified UL 2218 impact-resistant shingle installations qualify for annual policy premium discounts up to 28%.",
       };
     }
+    if (brand.veteranDiscount) {
+      return {
+        title: `${brand.veteranDiscount} & Free Estimates`,
+        desc: `We proudly honor all U.S. military veterans with a 5% discount plus manufacturer warranties across ${brand.city}.`,
+      };
+    }
     return {
       title: "Certified Manufacturer Lifetime Warranty Rebate",
       desc: "Licensed installer credentials qualify your project for non-prorated manufacturer coverage and local rebates.",
     };
-  }, [brand.state, tradeMode]);
+  }, [brand.state, brand.veteranDiscount, brand.city, tradeMode]);
 
   // Executive Printable / PDF Takeoff Scope Generator (SOW Deliverable #1)
   const handleDownloadPdfBrief = () => {

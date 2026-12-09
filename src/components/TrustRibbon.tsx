@@ -10,7 +10,9 @@ export default function TrustRibbon() {
     },
     {
       icon: BadgeCheck,
-      label: brand.state === "FL" ? "140+ MPH Hurricane Fastening" : "Class 4 Impact Certified",
+      label:
+        brand.veteranDiscount ||
+        (brand.state === "FL" ? "140+ MPH Hurricane Fastening" : "Class 4 Impact Certified"),
     },
     {
       icon: MapPin,

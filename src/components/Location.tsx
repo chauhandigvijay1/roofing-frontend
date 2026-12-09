@@ -73,6 +73,22 @@ export default function Location() {
                   {brand.licenseNumber || "Fully Licensed & Insured"}
                 </span>
               </div>
+              {brand.languages && (
+                <div className="flex items-center gap-2.5 bg-white p-3 rounded-2xl border border-stone-200 shadow-2xs">
+                  <CheckCircle className="w-4 h-4 text-crimson shrink-0" />
+                  <span className="text-xs font-serif text-zinc-700 font-medium leading-tight">
+                    Languages: {brand.languages}
+                  </span>
+                </div>
+              )}
+              {brand.veteranDiscount && (
+                <div className="flex items-center gap-2.5 bg-white p-3 rounded-2xl border border-stone-200 shadow-2xs">
+                  <CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" />
+                  <span className="text-xs font-serif text-zinc-700 font-medium leading-tight">
+                    {brand.veteranDiscount} • Free Estimates
+                  </span>
+                </div>
+              )}
             </div>
 
             {/* Direct Contact Button */}
