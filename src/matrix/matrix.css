@@ -1,0 +1,55 @@
+/* Isolated Matrix client styles — zero leakage onto US roofing routes */
+
+.matrix-root {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #191f1e;
+}
+
+.matrix-serif {
+  font-family: "Cormorant Garamond", Georgia, Cambria, serif;
+}
+
+.matrix-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.matrix-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(2, 58, 81, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(2, 58, 81, 0.055) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 11mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .matrix-no-print {
+    display: none !important;
+  }
+
+  .matrix-print-only {
+    display: block !important;
+  }
+
+  .matrix-print-section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .matrix-root [style*="opacity"] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

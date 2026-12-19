@@ -7,24 +7,38 @@ import Portfolio from "./pages/Portfolio";
 import Financing from "./pages/Financing";
 import Locations from "./pages/Locations";
 import Book from "./pages/Book";
+import MatrixDemo from "./matrix/MatrixDemo";
+import MatrixProposal from "./matrix/MatrixProposal";
+
+function UsRoofingScope() {
+  return (
+    <BrandProvider>
+      <Layout />
+    </BrandProvider>
+  );
+}
 
 function App() {
   return (
-    <BrandProvider>
-      <BrowserRouter>
-        <Routes>
-          <Route element={<Layout />}>
-            <Route index element={<Home />} />
-            <Route path="services/:serviceId" element={<ServiceDetail />} />
-            <Route path="portfolio" element={<Portfolio />} />
-            <Route path="financing" element={<Financing />} />
-            <Route path="locations" element={<Locations />} />
-            <Route path="book" element={<Book />} />
-            <Route path=":slug" element={<Home />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-    </BrandProvider>
+    <BrowserRouter>
+      <Routes>
+        {/* Isolated Matrix Building Waterproofing routes — outside US roofing BrandProvider & Layout */}
+        <Route path="matrix" element={<MatrixDemo />} />
+        <Route path="demo/matrix" element={<MatrixDemo />} />
+        <Route path="matrix/proposal" element={<MatrixProposal />} />
+        <Route path="proposal/matrix" element={<MatrixProposal />} />
+
+        <Route element={<UsRoofingScope />}>
+          <Route index element={<Home />} />
+          <Route path="services/:serviceId" element={<ServiceDetail />} />
+          <Route path="portfolio" element={<Portfolio />} />
+          <Route path="financing" element={<Financing />} />
+          <Route path="locations" element={<Locations />} />
+          <Route path="book" element={<Book />} />
+          <Route path=":slug" element={<Home />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   );
 }
 
