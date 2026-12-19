@@ -155,8 +155,8 @@ export const SYSTEM_PILLARS: SystemPillar[] = [
     deliverables: [
       "24/7 Website Technical Assistant Bot answering Cool Roof, Metal, Concrete & Flooring questions",
       "Commercial Surface & HVAC Cooling Savings Calculator (m² / sq.ft, AED / USD)",
+      "One-click Instant Branded Estimate PDF exported directly by facility buyers for internal approval",
       "Two-step inspection request capturing city, roof substrate, area & timing",
-      "Instant branded indicative summary brief for facility managers seeking internal sign-off",
     ],
     metricLabel: "Plug-In Scope",
     metricValue: "Bot + Estimator + Booking Form",
@@ -190,8 +190,8 @@ export const SYSTEM_PILLARS: SystemPillar[] = [
       "Open commercial quotations waiting on buyer decision receive polite, technical email check-ins at Day 3, Day 7, and Day 14 — pausing automatically once a customer replies.",
     deliverables: [
       "Day 3 / Day 7 / Day 14 email recovery sequence clarifying specs & offering walkdowns",
-      "Weekly management summary listing high-m² open quotations needing closer focus",
-      "Seasonal preventative inspection reminders for completed commercial clients",
+      "Executive ROI Attribution Digest linking enquiry source → FirstBit quote → awarded AED",
+      "Past-client seasonal reactivation emails turning 10+ years of projects into repeat maintenance",
       "100% corporate email automation — reliable, clean, and zero messaging app bans",
     ],
     metricLabel: "Follow-Up Method",
@@ -269,29 +269,29 @@ export interface PricingLineItem {
 export const PRICING_LINE_ITEMS: PricingLineItem[] = [
   {
     code: "M-01",
-    module: "Website Assistant Bot, Cooling Calculator & Two-Step Form",
+    module: "Website Bot, Cooling Calculator & Instant Quote PDF Generator",
     standaloneUsd: 1400,
     bundledAllocationUsd: 950,
     whatItCovers:
-      "24/7 Website Technical Assistant Bot, m² Cool-Roof & HVAC estimator (AED/USD), and Two-Step Inspection Booking Form embedded cleanly onto your new website.",
+      "24/7 Website Assistant Bot, m² Cool-Roof & HVAC estimator (AED/USD), instant 1-click branded Estimate PDF export for commercial buyers, and Two-Step Inspection Booking Form on your new website.",
     inPhaseOne: true,
   },
   {
     code: "M-02",
-    module: "FirstBit ERP Lead Pipeline & Existing Client Duplicate Guard",
+    module: "FirstBit ERP Lead Pipeline, Duplicate Guard & Attribution View",
     standaloneUsd: 2100,
     bundledAllocationUsd: 1350,
     whatItCovers:
-      "Week 1 FirstBit field review, automated sync connector, duplicate protection for strategic accounts (Dubai Customs, ADAC, Jotun, Al Ghurair), and GCC branch routing.",
+      "Week 1 FirstBit field review, automated sync connector, duplicate protection for strategic accounts (Dubai Customs, ADAC, Jotun, Al Ghurair), branch routing, and source-to-revenue management visibility.",
     inPhaseOne: true,
   },
   {
     code: "M-03",
-    module: "Automated Pending Quotation Recovery (CRM Follow-Up)",
+    module: "Automated Quote Recovery, Executive Digests & Past-Client Renewals",
     standaloneUsd: 1100,
     bundledAllocationUsd: 700,
     whatItCovers:
-      "Day 3, Day 7, and Day 14 polite email check-ins for pending quotations inside FirstBit, executive priority pipeline digests, and seasonal maintenance reminders.",
+      "Day 3, Day 7, and Day 14 email follow-ups for open quotations, executive open-quote priority digests, and automated seasonal reactivation across Matrix's past commercial project list.",
     inPhaseOne: true,
   },
   {
@@ -381,6 +381,34 @@ export const MONTHLY_PLANS = [
       { label: "Core FirstBit Sync, Bot, Quote Recovery, SEO/AEO/GEO & Outreach", cost: "$390" },
       { label: "Peak Call Desk + 2,000 Managed Overflow Minutes/Mo", cost: "$200" },
     ],
+  },
+];
+
+export const FIRSTBIT_VS_GROWTH_MATRIX = [
+  {
+    area: "Internal Quotes, Project Costing & Accounting",
+    firstBitHandles: "Already handled cleanly inside FirstBit ERP",
+    ojasGridAdds: "Stays 100% inside FirstBit — zero disruption",
+  },
+  {
+    area: "Website Visitor Conversion & Instant Quote PDF",
+    firstBitHandles: "Passive office ERP — no customer-facing estimator or PDF generator",
+    ojasGridAdds: "24/7 Assistant Bot, m² Cooling Estimator & 1-Click Branded Estimate PDF",
+  },
+  {
+    area: "External Outbound Buyers & 6 GCC Tender Portals",
+    firstBitHandles: "Tracks entered enquiries only — does not prospect new buyers",
+    ojasGridAdds: "150–200 monthly facility contacts + Jafza/eSupply/Imdaad/Aldar/Modon/Etimad tracking",
+  },
+  {
+    area: "Pending Quote Nudges & Past-Client Renewals",
+    firstBitHandles: "Stores quote records — relies on staff to manually call/email",
+    ojasGridAdds: "Automated Day 3/7/14 polite email follow-ups + seasonal maintenance reactivations",
+  },
+  {
+    area: "Busy / Missed Calls During Peak Season",
+    firstBitHandles: "Cannot answer incoming calls when mobile lines are occupied",
+    ojasGridAdds: "2,000 mins/mo Call Desk qualifying m²/city & logging notes cleanly",
   },
 ];
 

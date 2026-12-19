@@ -21,6 +21,7 @@ import {
   ENTRY_PACKAGES,
   EXECUTIVE_SUMMARY_POINTS,
   FIRSTBIT_PIPELINE_STEPS,
+  FIRSTBIT_VS_GROWTH_MATRIX,
   GCC_OPPORTUNITY_SOURCES,
   MATRIX_ASSETS,
   MATRIX_COMPANY,
@@ -584,6 +585,31 @@ export default function MatrixProposal() {
               <div className="mt-2 text-[11px] text-[#4AA485] font-medium">
                 ✓ Strategic enterprise accounts route internally — never cold-pitched.
               </div>
+            </div>
+          </div>
+
+          <div className="mt-8 rounded-md border border-[#D4E0E5] bg-white overflow-hidden matrix-print-section">
+            <div className="px-5 py-3.5 bg-[#EAF2F5] border-b border-[#D4E0E5] flex flex-wrap items-center justify-between gap-2">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#023A51]">
+                What FirstBit ERP Already Handles vs. What Our System Adds
+              </span>
+              <span className="text-[11px] font-medium text-[#47585E]">
+                Zero Feature Overlap · Zero System Replacement
+              </span>
+            </div>
+            <div className="divide-y divide-[#E6ECEF] text-xs">
+              {FIRSTBIT_VS_GROWTH_MATRIX.map((row) => (
+                <div key={row.area} className="p-4 grid md:grid-cols-12 gap-3 items-center">
+                  <div className="md:col-span-4 font-semibold text-[#023A51]">{row.area}</div>
+                  <div className="md:col-span-4 text-[#54646A]">
+                    <span className="font-medium text-[#37484F]">FirstBit ERP: </span>
+                    {row.firstBitHandles}
+                  </div>
+                  <div className="md:col-span-4 text-[#15322C] font-medium bg-[#F2FBF7] rounded px-2.5 py-1.5">
+                    + We Add: {row.ojasGridAdds}
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
 

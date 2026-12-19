@@ -12,11 +12,13 @@ import {
   Clock,
   Code2,
   Database,
+  FileDown,
   Mail,
   MapPin,
   MessageSquare,
   Phone,
   PhoneCall,
+  Printer,
   RefreshCw,
   ShieldAlert,
   ShieldCheck,
@@ -94,6 +96,7 @@ export default function MatrixDemo() {
   const [activePortfolioThermalAfter, setActivePortfolioThermalAfter] = useState<boolean>(true);
 
   const [assistantOpen, setAssistantOpen] = useState<boolean>(false);
+  const [quoteModalOpen, setQuoteModalOpen] = useState<boolean>(false);
   const [chatInput, setChatInput] = useState<string>("");
   const [chatMessages, setChatMessages] = useState<Array<{ role: "bot" | "user"; text: string }>>([
     {
@@ -247,9 +250,13 @@ export default function MatrixDemo() {
   const currentRecovery = RECOVERY_EMAIL_SEQUENCE[selectedRecoveryIdx];
 
   return (
-    <div className="matrix-root min-h-screen bg-[#F5F7F9] text-[#191F1E]">
+    <div
+      className={`matrix-root min-h-screen bg-[#F5F7F9] text-[#191F1E] ${
+        quoteModalOpen ? "matrix-quote-print-active" : ""
+      }`}
+    >
       {/* Authentic Corporate Contact Strip (Clean Regional Utility Bar) */}
-      <div className="bg-[#023A51] text-white px-4 py-2 text-xs">
+      <div className="bg-[#023A51] text-white px-4 py-2 text-xs matrix-hide-when-quote-prints">
         <div className="max-w-[1160px] mx-auto flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-[#D1E9F2]">
             <span>Est. {MATRIX_COMPANY.established} · Dubai, Ajman, Abu Dhabi, Dammam &amp; Oman</span>
@@ -266,7 +273,7 @@ export default function MatrixDemo() {
       </div>
 
       {/* Corporate Matrix Navigation Header */}
-      <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b border-[#E1E7EC]">
+      <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b border-[#E1E7EC] matrix-hide-when-quote-prints">
         <div className="max-w-[1160px] mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3 min-w-0">
             <MatrixBrandMark variant="dark-text" />
@@ -338,7 +345,7 @@ export default function MatrixDemo() {
         </div>
       </header>
 
-      <main className="max-w-[1160px] mx-auto px-5 sm:px-8 py-8 sm:py-10 pb-24">
+      <main className="max-w-[1160px] mx-auto px-5 sm:px-8 py-8 sm:py-10 pb-24 matrix-hide-when-quote-prints">
         <AnimatePresence mode="wait">
           {/* TAB 1: WEBSITE, LEADERSHIP, SERVICES, PORTFOLIO & ESTIMATOR */}
           {activeTab === "calculator" && (
@@ -610,6 +617,19 @@ export default function MatrixDemo() {
                             : "Rapid turnaround"}
                         </div>
                       </div>
+                    </div>
+                    <div className="mt-5 pt-4 border-t border-white/15 flex flex-wrap items-center justify-between gap-3">
+                      <span className="text-[11px] text-[#C2DCE7]">
+                        Buyers can immediately save a branded summary sheet for management review
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => setQuoteModalOpen(true)}
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded bg-[#4AA485] text-white text-xs font-semibold hover:bg-[#3F9174] transition-colors shadow-xs"
+                      >
+                        <FileDown className="w-3.5 h-3.5" />
+                        Download Instant Quote Brief PDF
+                      </button>
                     </div>
                   </div>
                 </div>
@@ -1386,7 +1406,7 @@ export default function MatrixDemo() {
       </main>
 
       {/* Quiet Quick Enquiry & Help Drawer (Zero AI Sparkles Clutter) */}
-      <div className="fixed bottom-5 right-5 z-40">
+      <div className="fixed bottom-5 right-5 z-40 matrix-hide-when-quote-prints">
         <AnimatePresence>
           {assistantOpen && (
             <motion.div
@@ -1477,6 +1497,136 @@ export default function MatrixDemo() {
           <span className="sm:hidden">Chat</span>
         </button>
       </div>
+
+      {/* Instant Branded Commercial Quote Brief Modal (Clean 1-Page Print / Save PDF) */}
+      {quoteModalOpen && (
+        <div
+          className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 matrix-quote-sheet-modal"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Matrix Commercial Estimate PDF Preview"
+        >
+          <div className="bg-white rounded-xl border border-[#CBD8DF] shadow-2xl max-w-[780px] w-full max-h-[92vh] overflow-y-auto matrix-quote-sheet-card">
+            <div className="px-6 py-4 bg-[#F4F8FA] border-b border-[#DCE5EA] flex items-center justify-between gap-3 matrix-no-print">
+              <span className="text-xs font-semibold text-[#023A51]">
+                Instant Branded Estimate Brief · Ready for Management Sign-Off
+              </span>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => window.print()}
+                  className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded bg-[#023A51] text-white text-xs font-semibold hover:bg-[#01293B]"
+                >
+                  <Printer className="w-3.5 h-3.5" />
+                  Save / Print Quote PDF
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setQuoteModalOpen(false)}
+                  className="p-1.5 rounded text-[#54646A] hover:bg-white hover:text-[#191F1E]"
+                  aria-label="Close quote preview"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+
+            <div className="p-7 sm:p-9 space-y-6 text-[#191F1E]">
+              <div className="flex flex-wrap items-start justify-between gap-4 pb-5 border-b border-[#DDE5EA]">
+                <div>
+                  <MatrixBrandMark variant="dark-text" />
+                  <div className="text-[11px] text-[#54646A] mt-2">
+                    {MATRIX_COMPANY.legalName} · Dubai HQ &amp; GCC Branches
+                  </div>
+                </div>
+                <div className="text-right text-xs">
+                  <div className="font-bold text-[#023A51] uppercase tracking-wider">
+                    Indicative Project Estimate Brief
+                  </div>
+                  <div className="text-[#5C6E75] mt-0.5">Ref: MX-EST-2026 · Dec 2026</div>
+                </div>
+              </div>
+
+              <div className="grid sm:grid-cols-2 gap-4 text-xs bg-[#F8FAFC] border border-[#E2EAEE] rounded-lg p-4">
+                <div>
+                  <div className="text-[10.5px] font-semibold uppercase text-[#64757B]">
+                    Prepared For Facility
+                  </div>
+                  <div className="text-sm font-bold text-[#023A51] mt-0.5">{companyName}</div>
+                  <div className="text-[#4B585D] mt-0.5">Territory: {selectedBranch.city}</div>
+                </div>
+                <div>
+                  <div className="text-[10.5px] font-semibold uppercase text-[#64757B]">
+                    Assigned Matrix Office
+                  </div>
+                  <div className="text-sm font-bold text-[#023A51] mt-0.5">
+                    {selectedBranch.branch}
+                  </div>
+                  <div className="text-[#4B585D] mt-0.5">
+                    {MATRIX_COMPANY.publicPhones[0]} · {MATRIX_COMPANY.publicEmail}
+                  </div>
+                </div>
+              </div>
+
+              <div className="border border-[#DCE5EA] rounded-lg overflow-hidden">
+                <div className="bg-[#023A51] text-white px-4 py-2.5 text-xs font-semibold flex justify-between">
+                  <span>Proposed Coating &amp; Waterproofing Specification</span>
+                  <span>Area: {displayArea}</span>
+                </div>
+                <div className="p-5 grid sm:grid-cols-3 gap-4 text-xs">
+                  <div>
+                    <div className="text-[#64757B]">Selected System</div>
+                    <div className="font-bold text-[#023A51] mt-1">{selectedService.name}</div>
+                    <div className="text-[#54646A] mt-1">{selectedService.durabilityNote}</div>
+                  </div>
+                  <div>
+                    <div className="text-[#64757B]">Indicative Budget Range</div>
+                    <div className="matrix-serif text-2xl font-bold text-[#023A51] mt-1">
+                      {formatCurrency(estimateMetrics.lowUsd, currency)} –{" "}
+                      {formatCurrency(estimateMetrics.highUsd, currency)}
+                    </div>
+                    <div className="text-[#54646A] mt-0.5">Urgency: {urgency}</div>
+                  </div>
+                  <div>
+                    <div className="text-[#64757B]">Thermal / Operational Impact</div>
+                    <div className="font-bold text-[#15322C] mt-1">
+                      {selectedService.surfaceTempDropC}
+                    </div>
+                    <div className="text-[#54646A] mt-0.5">
+                      {selectedService.coolingKwhPerSqmYear > 0
+                        ? currency === "AED"
+                          ? `Est. ~${estimateMetrics.annualSavingsAed.toLocaleString()} AED/yr HVAC relief`
+                          : `Est. ~$${estimateMetrics.annualSavingsUsd.toLocaleString()} USD/yr HVAC relief`
+                        : "Zero factory disruption during cure schedule"}
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="text-xs text-[#4B585D] space-y-1.5 leading-relaxed">
+                <div className="font-semibold text-[#023A51]">Scope Notes &amp; Next Step:</div>
+                <ul className="list-disc pl-4 space-y-1">
+                  {selectedService.technicalHighlights.map((pt) => (
+                    <li key={pt}>{pt}</li>
+                  ))}
+                  <li>
+                    Reference Track Record: Dubai Customs, Abu Dhabi Airport (ADAC), Jotun, Al
+                    Ghurair, Ajman Free Zone ({MATRIX_COMPANY.ajmanGbpRating}).
+                  </li>
+                </ul>
+              </div>
+
+              <div className="pt-4 border-t border-[#DDE5EA] flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#64757B]">
+                <span>
+                  Note: Indicative planning band only. Final commercial BOQ is issued after physical
+                  site inspection inside FirstBit ERP.
+                </span>
+                <span className="font-semibold text-[#023A51]">{MATRIX_COMPANY.address}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

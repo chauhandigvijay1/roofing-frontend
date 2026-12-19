@@ -61,6 +61,25 @@
     page-break-inside: avoid;
   }
 
+  .matrix-quote-print-active .matrix-hide-when-quote-prints {
+    display: none !important;
+  }
+
+  .matrix-quote-print-active .matrix-quote-sheet-modal {
+    position: static !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  .matrix-quote-print-active .matrix-quote-sheet-card {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
   .matrix-root [style*="opacity"] {
     opacity: 1 !important;
     transform: none !important;
