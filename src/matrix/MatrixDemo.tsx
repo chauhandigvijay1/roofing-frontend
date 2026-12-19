@@ -12,7 +12,6 @@ import {
   Clock,
   Code2,
   Database,
-  FileCheck2,
   Mail,
   MapPin,
   MessageSquare,
@@ -21,7 +20,6 @@ import {
   RefreshCw,
   ShieldAlert,
   ShieldCheck,
-  Sparkles,
   Star,
   UserCheck,
   X,
@@ -100,13 +98,13 @@ export default function MatrixDemo() {
   const [chatMessages, setChatMessages] = useState<Array<{ role: "bot" | "user"; text: string }>>([
     {
       role: "bot",
-      text: "Hello — I can help size a Cool Roof, Metal, Concrete, or Flooring project across UAE & KSA, or explain how leads sync into FirstBit ERP.",
+      text: "Hello — ask about Cool Roof heat savings, Metal or Concrete waterproofing, GCC coverage, or FirstBit lead sync.",
     },
   ]);
 
   useEffect(() => {
     const prev = document.title;
-    document.title = "Matrix Building Waterproofing — Interactive Website, Portfolio & FirstBit Demo";
+    document.title = "Matrix Building Waterproofing — Commercial Services & FirstBit Demo";
     return () => {
       document.title = prev;
     };
@@ -219,7 +217,7 @@ export default function MatrixDemo() {
     );
 
     let reply =
-      "Matrix's Dubai, Ajman, Abu Dhabi, Dammam & Oman engineers issue final commercial quotes after a physical roof inspection. Use the m² estimator above for an indicative planning band.";
+      "Matrix's Dubai, Ajman, Abu Dhabi, Dammam & Oman engineers issue final commercial quotes after an on-site moisture and roof check. Use the estimator above for an indicative planning band.";
 
     if (trimmed.toLowerCase().includes("firstbit") || trimmed.toLowerCase().includes("crm")) {
       reply = ASSISTANT_FAQ_CHIPS[0].a;
@@ -250,41 +248,36 @@ export default function MatrixDemo() {
 
   return (
     <div className="matrix-root min-h-screen bg-[#F5F7F9] text-[#191F1E]">
-      {/* Authentic Matrix GCC Contact & Heritage Strip */}
-      <div className="bg-[#023A51] text-white px-4 py-2 text-[11px] matrix-mono tracking-[0.04em]">
+      {/* Authentic Corporate Contact Strip (Clean Regional Utility Bar) */}
+      <div className="bg-[#023A51] text-white px-4 py-2 text-xs">
         <div className="max-w-[1160px] mx-auto flex flex-wrap items-center justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <span className="inline-flex items-center gap-1.5 text-[#9BE2C7]">
-              <span className="w-2 h-2 rounded-full bg-[#4AA485]" />
-              MATRIX INTERACTIVE PROTOTYPE · EST. {MATRIX_COMPANY.established}
-            </span>
-            <span className="hidden md:inline text-[#D1E9F2]">
-              {MATRIX_COMPANY.publicPhones.join(" · ")}
-            </span>
-            <span className="hidden lg:inline text-[#9CC6D6]">{MATRIX_COMPANY.officeHours}</span>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-[#D1E9F2]">
+            <span>Est. {MATRIX_COMPANY.established} · Dubai, Ajman, Abu Dhabi, Dammam &amp; Oman</span>
+            <span className="hidden md:inline">{MATRIX_COMPANY.publicPhones.join(" · ")}</span>
+            <span className="hidden lg:inline">{MATRIX_COMPANY.officeHours}</span>
           </div>
           <Link
             to="/matrix/proposal"
             className="text-[#9EE0FF] hover:text-white underline underline-offset-4 font-semibold inline-flex items-center gap-1"
           >
-            ← Back to Full Proposal &amp; Pricing
+            ← View Growth Proposal
           </Link>
         </div>
       </div>
 
-      {/* Corporate Matrix Header */}
+      {/* Corporate Matrix Navigation Header */}
       <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b border-[#E1E7EC]">
         <div className="max-w-[1160px] mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3 min-w-0">
             <MatrixBrandMark variant="dark-text" />
             <span className="hidden lg:inline-block h-4 w-px bg-[#D7E0E6]" />
             <span className="hidden lg:inline-block text-xs font-medium text-[#526269]">
-              Dubai · Ajman · Abu Dhabi · Dammam · Oman
+              Building Waterproofing, Cool Roof &amp; Industrial Flooring
             </span>
           </div>
 
           <div className="flex items-center gap-2">
-            <div className="hidden sm:inline-flex rounded border border-[#D4DFE5] bg-[#F7FAFC] p-0.5 text-[11px] matrix-mono">
+            <div className="hidden sm:inline-flex rounded border border-[#D4DFE5] bg-[#F7FAFC] p-0.5 text-[11px] font-semibold">
               <button
                 type="button"
                 onClick={() => setCurrency("AED")}
@@ -318,10 +311,10 @@ export default function MatrixDemo() {
         <div className="bg-[#FAFBFD] border-t border-[#E8EDF1]">
           <div className="max-w-[1160px] mx-auto px-5 sm:px-8 flex items-center gap-1 overflow-x-auto py-2">
             {[
-              { id: "calculator", label: "1. Website, Services, Portfolio & Estimator", icon: Calculator },
-              { id: "crm", label: "2. FirstBit Lead Sync", icon: Database },
-              { id: "voice", label: "3. Peak-Season Call Desk", icon: PhoneCall },
-              { id: "recovery", label: "4. Quote Recovery & GCC Tenders", icon: Mail },
+              { id: "calculator", label: "Services, Portfolio & Estimator", icon: Calculator },
+              { id: "crm", label: "FirstBit CRM Sync", icon: Database },
+              { id: "voice", label: "Peak-Season Call Desk", icon: PhoneCall },
+              { id: "recovery", label: "Quote Recovery & Tenders", icon: Mail },
             ].map((t) => {
               const Icon = t.icon;
               const isActive = activeTab === t.id;
@@ -347,7 +340,7 @@ export default function MatrixDemo() {
 
       <main className="max-w-[1160px] mx-auto px-5 sm:px-8 py-8 sm:py-10 pb-24">
         <AnimatePresence mode="wait">
-          {/* TAB 1: FULL MATRIX SHOWCASE (HERO + LEADERSHIP + CALCULATOR + SERVICES + REAL PORTFOLIO + REVIEWS) */}
+          {/* TAB 1: WEBSITE, LEADERSHIP, SERVICES, PORTFOLIO & ESTIMATOR */}
           {activeTab === "calculator" && (
             <motion.div
               key="calculator"
@@ -357,34 +350,32 @@ export default function MatrixDemo() {
               transition={{ duration: 0.2 }}
               className="space-y-8"
             >
-              {/* Authentic Hero Banner Using Matrix's Real Coating Photo + Leadership Identity */}
+              {/* Clean Corporate Matrix Hero */}
               <div className="rounded-xl overflow-hidden border border-[#CFDCE2] bg-[#023A51] text-white grid lg:grid-cols-12">
                 <div className="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
                   <div>
-                    <div className="flex flex-wrap items-center gap-2 text-[10.5px] matrix-mono uppercase tracking-[0.14em] text-[#9EE0FF]">
-                      <span>EST. {MATRIX_COMPANY.established} · UAE · KSA · OMAN</span>
-                      <span>·</span>
+                    <div className="flex flex-wrap items-center gap-3 text-xs font-semibold text-[#9EE0FF]">
+                      <span>Established {MATRIX_COMPANY.established} · UAE, KSA &amp; Oman</span>
                       <span className="inline-flex items-center gap-1 text-[#9BE2C7]">
-                        <Star className="w-3 h-3 fill-current" /> {MATRIX_COMPANY.ajmanGbpRating}
+                        <Star className="w-3.5 h-3.5 fill-current" /> {MATRIX_COMPANY.ajmanGbpRating}
                       </span>
                     </div>
                     <h1 className="matrix-serif text-3xl sm:text-5xl font-semibold mt-3 leading-[1.08]">
-                      Industrial Roof Waterproofing, Cool Roof &amp; Floor Systems.
+                      Commercial Roof Waterproofing, Cool Roof &amp; Industrial Flooring.
                     </h1>
                     <p className="mt-3 text-sm text-[#D5E9F1] leading-relaxed max-w-xl">
-                      Protecting logistics hubs, airports, and manufacturing plants since 2015 — up
-                      to 10-year service durability with exterior Cool Roof application requiring zero
-                      factory shutdown.
+                      Protecting logistics parks, airport hangars, and factories since 2015 — up
+                      to 10-year service durability with exterior Cool Roof systems applied without
+                      shutting down facility operations.
                     </p>
                   </div>
 
-                  {/* Verified Leadership & Strategic Accounts */}
                   <div className="mt-6 pt-5 border-t border-white/15 grid sm:grid-cols-2 gap-4 text-xs">
                     <div className="flex items-start gap-2.5">
                       <UserCheck className="w-4 h-4 text-[#9BE2C7] shrink-0 mt-0.5" />
                       <div>
-                        <div className="matrix-mono text-[10px] text-[#9CC6D6] uppercase">
-                          LEADERSHIP &amp; COMMERCIAL DESK
+                        <div className="text-[11px] font-semibold text-[#9CC6D6] uppercase">
+                          Leadership &amp; Business Desk
                         </div>
                         <div className="font-semibold text-white mt-0.5">
                           {MATRIX_COMPANY.directorName} ({MATRIX_COMPANY.directorTitle}) ·{" "}
@@ -395,12 +386,12 @@ export default function MatrixDemo() {
                     <div className="flex items-start gap-2.5">
                       <Award className="w-4 h-4 text-[#9EE0FF] shrink-0 mt-0.5" />
                       <div>
-                        <div className="matrix-mono text-[10px] text-[#9CC6D6] uppercase">
-                          TRUSTED PORTFOLIO ENTITIES
+                        <div className="text-[11px] font-semibold text-[#9CC6D6] uppercase">
+                          Featured Clients
                         </div>
                         <div className="text-[#E6F4F9] mt-0.5">
-                          Dubai Customs · Abu Dhabi Airport (ADAC) · Jotun · Al Ghurair · Expo
-                          Centre Sharjah · Bishah Steel KSA
+                          Dubai Customs · Abu Dhabi Airport · Jotun · Al Ghurair · Expo Centre
+                          Sharjah · Bishah Steel KSA
                         </div>
                       </div>
                     </div>
@@ -410,24 +401,20 @@ export default function MatrixDemo() {
                 <div className="lg:col-span-5 relative min-h-[240px]">
                   <img
                     src={MATRIX_ASSETS.heroImg}
-                    alt="Matrix Building Waterproofing field spray application in UAE"
+                    alt="Matrix Building Waterproofing field application in the UAE"
                     className="w-full h-full object-cover"
                   />
-                  <div className="absolute bottom-3 left-3 right-3 rounded bg-[#022A3B]/90 backdrop-blur-xs px-3.5 py-2 text-[11px] matrix-mono text-[#E2F5FC] flex items-center justify-between">
-                    <span>FIELD APPLICATION · MATRIX GCC SPEC</span>
-                    <span className="text-[#9BE2C7]">10-YR DESIGN</span>
-                  </div>
                 </div>
               </div>
 
-              {/* Quick Facility Preset Bar */}
+              {/* Sample Facility Presets */}
               <div className="bg-white rounded-lg border border-[#DCE5EA] p-4 flex flex-wrap items-center justify-between gap-3">
                 <div>
-                  <div className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#009ddf]">
-                    LOAD SAMPLE COMMERCIAL FACILITY INTO ESTIMATOR
+                  <div className="text-xs font-semibold uppercase tracking-wide text-[#009ddf]">
+                    Quick Facility Examples
                   </div>
                   <p className="text-xs text-[#54646A]">
-                    Select a building scenario to test live pricing ranges and FirstBit sync.
+                    Select a commercial building profile to test indicative pricing &amp; FirstBit routing.
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2">
@@ -444,19 +431,19 @@ export default function MatrixDemo() {
                 </div>
               </div>
 
-              {/* Interactive Calculator + 2-Step Inspection Intake */}
+              {/* Interactive Calculator + Two-Step Survey Request */}
               <div className="grid lg:grid-cols-12 gap-6 items-start">
                 <div className="lg:col-span-7 bg-white rounded-lg border border-[#DCE5EA] p-6 sm:p-7 space-y-6">
                   <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#ECF1F4]">
                     <div>
-                      <span className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#4AA485] font-semibold">
-                        BUILT FOR YOUR NEW WEBSITE LAUNCH
+                      <span className="text-[11px] uppercase tracking-wider text-[#4AA485] font-semibold">
+                        Indicative Budget &amp; Energy Tool
                       </span>
                       <h2 className="matrix-serif text-3xl font-semibold text-[#023A51] mt-1">
                         Commercial Surface &amp; Cooling Estimator
                       </h2>
                     </div>
-                    <div className="inline-flex rounded border border-[#D4DFE5] p-0.5 text-[11px] matrix-mono">
+                    <div className="inline-flex rounded border border-[#D4DFE5] p-0.5 text-[11px] font-semibold">
                       <button
                         type="button"
                         onClick={() => setUnit("SQM")}
@@ -479,7 +466,7 @@ export default function MatrixDemo() {
                   </div>
 
                   <div>
-                    <label className="block matrix-mono text-[10.5px] uppercase tracking-[0.12em] text-[#54646A] mb-2">
+                    <label className="block text-xs font-semibold text-[#54646A] mb-2">
                       1. Select Matrix System
                     </label>
                     <div className="grid sm:grid-cols-2 gap-2.5">
@@ -506,13 +493,10 @@ export default function MatrixDemo() {
 
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-2">
-                      <label
-                        htmlFor="area-range"
-                        className="matrix-mono text-[10.5px] uppercase tracking-[0.12em] text-[#54646A]"
-                      >
-                        2. Roof or Floor Area ({displayArea})
+                      <label htmlFor="area-range" className="text-xs font-semibold text-[#54646A]">
+                        2. Roof or Floor Size ({displayArea})
                       </label>
-                      <span className="matrix-mono text-xs font-semibold text-[#023A51]">
+                      <span className="text-xs font-semibold text-[#023A51]">
                         {areaSqm.toLocaleString()} m² /{" "}
                         {Math.round(areaSqm * SQM_TO_SQFT).toLocaleString()} sq.ft
                       </span>
@@ -527,7 +511,7 @@ export default function MatrixDemo() {
                       onChange={(e) => setAreaSqm(Number(e.target.value))}
                       className="w-full accent-[#009ddf] cursor-pointer"
                     />
-                    <div className="flex justify-between text-[10.5px] matrix-mono text-[#7C8C92] mt-1">
+                    <div className="flex justify-between text-[11px] text-[#7C8C92] mt-1">
                       <span>500 m²</span>
                       <span>5,000 m²</span>
                       <span>20,000 m²</span>
@@ -538,9 +522,9 @@ export default function MatrixDemo() {
                     <div>
                       <label
                         htmlFor="gcc-city"
-                        className="block matrix-mono text-[10.5px] uppercase tracking-[0.12em] text-[#54646A] mb-1.5"
+                        className="block text-xs font-semibold text-[#54646A] mb-1.5"
                       >
-                        3. City / Branch
+                        3. City / Territory
                       </label>
                       <select
                         id="gcc-city"
@@ -558,9 +542,9 @@ export default function MatrixDemo() {
                     <div>
                       <label
                         htmlFor="scope-urgency"
-                        className="block matrix-mono text-[10.5px] uppercase tracking-[0.12em] text-[#54646A] mb-1.5"
+                        className="block text-xs font-semibold text-[#54646A] mb-1.5"
                       >
-                        4. Project Timing
+                        4. Project Requirement
                       </label>
                       <select
                         id="scope-urgency"
@@ -578,17 +562,17 @@ export default function MatrixDemo() {
 
                   <div className="rounded-lg bg-[#023A51] text-white p-5 sm:p-6">
                     <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-white/15">
-                      <span className="matrix-mono text-[10px] tracking-[0.14em] uppercase text-[#7DD3FC]">
-                        INDICATIVE BUDGET RANGE · FINAL QUOTE AFTER SITE SURVEY
+                      <span className="text-[11px] font-semibold tracking-wider uppercase text-[#7DD3FC]">
+                        Indicative Budget Band · Confirmed After Site Inspection
                       </span>
-                      <span className="matrix-mono text-[10px] px-2 py-0.5 rounded bg-white/10">
+                      <span className="text-[11px] px-2 py-0.5 rounded bg-white/10">
                         {selectedBranch.branch}
                       </span>
                     </div>
 
                     <div className="grid sm:grid-cols-3 gap-4 mt-4">
                       <div>
-                        <div className="text-[11px] text-[#B8D7E4]">Indicative Project Band</div>
+                        <div className="text-[11px] text-[#B8D7E4]">Indicative Project Range</div>
                         <div className="matrix-serif text-2xl font-semibold mt-0.5">
                           {formatCurrency(estimateMetrics.lowUsd, currency)}
                         </div>
@@ -598,7 +582,7 @@ export default function MatrixDemo() {
                       </div>
 
                       <div>
-                        <div className="text-[11px] text-[#B8D7E4]">Verified Field Contrast</div>
+                        <div className="text-[11px] text-[#B8D7E4]">Performance Basis</div>
                         <div className="text-sm font-semibold text-[#8CE6C4] mt-1">
                           {selectedService.surfaceTempDropC}
                         </div>
@@ -611,7 +595,7 @@ export default function MatrixDemo() {
                         <div className="text-[11px] text-[#B8D7E4]">
                           {selectedService.coolingKwhPerSqmYear > 0
                             ? "Est. Yearly Cooling Relief"
-                            : "Industrial Advantage"}
+                            : "Operational Advantage"}
                         </div>
                         <div className="matrix-serif text-2xl font-semibold text-[#8CE6C4] mt-0.5">
                           {selectedService.coolingKwhPerSqmYear > 0
@@ -623,21 +607,21 @@ export default function MatrixDemo() {
                         <div className="text-[11px] text-[#9AC2D3]">
                           {selectedService.coolingKwhPerSqmYear > 0
                             ? `~${estimateMetrics.annualKwh.toLocaleString()} kWh/yr est.`
-                            : "Rapid curing around shifts"}
+                            : "Rapid turnaround"}
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
 
-                {/* Live Two-Step Inspection Form */}
+                {/* Live Two-Step Inspection Request */}
                 <div className="lg:col-span-5 bg-white rounded-lg border border-[#DCE5EA] p-6 sm:p-7">
                   <div className="flex items-center justify-between gap-2 pb-3 border-b border-[#ECF1F4]">
-                    <span className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#009ddf] font-semibold">
-                      LIVE INSPECTION FORM
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-[#009ddf]">
+                      Site Inspection Request
                     </span>
-                    <span className="matrix-mono text-[10px] text-[#6B7B82]">
-                      STEP {intakeStep} OF 2
+                    <span className="text-xs font-medium text-[#6B7B82]">
+                      Step {intakeStep} of 2
                     </span>
                   </div>
 
@@ -645,7 +629,7 @@ export default function MatrixDemo() {
                     Book Site Survey &amp; Send to FirstBit
                   </h3>
                   <p className="text-xs text-[#54646A] mt-1">
-                    Captures complete building details cleanly before routing to your regional
+                    Gathers complete project details cleanly before notifying the local branch
                     estimator.
                   </p>
 
@@ -761,7 +745,7 @@ export default function MatrixDemo() {
                             type="submit"
                             className="flex-1 py-2.5 px-4 rounded bg-[#4AA485] text-white text-sm font-semibold hover:bg-[#3E8E72] transition-colors inline-flex items-center justify-center gap-2"
                           >
-                            Preview Sync in FirstBit
+                            Preview Lead in FirstBit
                             <ArrowRight className="w-4 h-4" />
                           </button>
                         </div>
@@ -771,20 +755,17 @@ export default function MatrixDemo() {
                 </div>
               </div>
 
-              {/* Authentic Full Matrix Service Pages Breakdown */}
+              {/* Matrix All 5 Service Divisions */}
               <div className="bg-white rounded-xl border border-[#DCE5EA] p-6 sm:p-8">
                 <div className="flex flex-wrap items-end justify-between gap-4 pb-5 border-b border-[#ECF1F4]">
                   <div>
-                    <div className="matrix-mono text-[10.5px] uppercase tracking-[0.16em] text-[#009ddf] font-semibold">
-                      MATRIX COMPLETE SERVICE DIVISIONS
+                    <div className="text-[11px] uppercase tracking-wider text-[#009ddf] font-semibold">
+                      Matrix Waterproofing &amp; Coating Systems
                     </div>
                     <h2 className="matrix-serif text-3xl font-semibold text-[#023A51] mt-1">
-                      All Five Commercial Protection &amp; Flooring Systems
+                      Five Core Commercial Divisions
                     </h2>
                   </div>
-                  <span className="text-xs text-[#54646A]">
-                    Click any division to load its specs directly into the estimator above
-                  </span>
                 </div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mt-6">
@@ -800,13 +781,8 @@ export default function MatrixDemo() {
                         }`}
                       >
                         <div>
-                          <div className="flex items-center justify-between gap-2">
-                            <span className="matrix-mono text-[10px] uppercase tracking-[0.12em] text-[#4AA485] font-semibold">
-                              {spec.shortName}
-                            </span>
-                            <span className="matrix-mono text-[10px] text-[#64747A]">
-                              {spec.surfaceTempDropC.split(" ")[0]}
-                            </span>
+                          <div className="text-[11px] uppercase tracking-wider text-[#4AA485] font-semibold">
+                            {spec.shortName}
                           </div>
                           <h3 className="matrix-serif text-2xl font-semibold text-[#023A51] mt-2">
                             {spec.name}
@@ -833,7 +809,7 @@ export default function MatrixDemo() {
                               : "bg-white text-[#023A51] border-[#CBD9DF] hover:border-[#023A51]"
                           }`}
                         >
-                          {active ? "Selected in Estimator ✓" : `Calculate ${spec.shortName} Budget`}
+                          {active ? "Loaded in Estimator ✓" : `Estimate ${spec.shortName}`}
                         </button>
                       </div>
                     );
@@ -841,20 +817,17 @@ export default function MatrixDemo() {
                 </div>
               </div>
 
-              {/* Verified Matrix Project Portfolio & FLIR Thermal Proof */}
+              {/* Real Portfolio Photos & Verified Client Reviews */}
               <div className="bg-white rounded-xl border border-[#DCE5EA] p-6 sm:p-8">
                 <div className="flex flex-wrap items-end justify-between gap-4 pb-5 border-b border-[#ECF1F4]">
                   <div>
-                    <div className="matrix-mono text-[10.5px] uppercase tracking-[0.16em] text-[#009ddf] font-semibold">
-                      GENUINE FIELD PORTFOLIO &amp; THERMAL DIAGNOSTICS
+                    <div className="text-[11px] uppercase tracking-wider text-[#009ddf] font-semibold">
+                      Field Projects &amp; Thermal Proof
                     </div>
                     <h2 className="matrix-serif text-3xl font-semibold text-[#023A51] mt-1">
-                      Executed Across Airports, Customs, Free Zones &amp; KSA Industry
+                      Executed Across Airports, Free Zones &amp; Industrial Plants
                     </h2>
                   </div>
-                  <span className="matrix-mono text-[10px] px-2.5 py-1 rounded bg-[#EAF6F1] text-[#15322C]">
-                    ACTUAL MATRIXBldg.COM PROJECT PHOTOS
-                  </span>
                 </div>
 
                 <div className="grid md:grid-cols-2 gap-6 mt-6">
@@ -875,10 +848,10 @@ export default function MatrixDemo() {
                             alt={proj.title}
                             className="w-full h-full object-cover"
                           />
-                          <div className="absolute top-3 left-3 matrix-mono text-[10px] px-2.5 py-1 rounded bg-[#023A51]/90 text-white">
+                          <div className="absolute top-3 left-3 text-[11px] font-medium px-2.5 py-1 rounded bg-[#023A51]/90 text-white">
                             {proj.location}
                           </div>
-                          <div className="absolute top-3 right-3 matrix-mono text-[10px] px-2.5 py-1 rounded bg-[#4AA485] text-white font-semibold">
+                          <div className="absolute top-3 right-3 text-[11px] px-2.5 py-1 rounded bg-[#4AA485] text-white font-semibold">
                             {proj.proofStat}
                           </div>
                           {isFlir && (
@@ -888,13 +861,13 @@ export default function MatrixDemo() {
                               className="absolute bottom-3 right-3 px-3 py-1 rounded bg-white/95 text-[#023A51] text-[11px] font-semibold shadow-sm hover:bg-white"
                             >
                               {activePortfolioThermalAfter
-                                ? "Showing Coated 38.1°C · Switch to 63°C Bare"
-                                : "Showing Uncoated 63°C · Switch to 38.1°C Coated"}
+                                ? "Coated 38.1°C · View Uncoated 63°C"
+                                : "Uncoated 63°C · View Coated 38.1°C"}
                             </button>
                           )}
                         </div>
                         <div className="p-5">
-                          <div className="matrix-mono text-[10px] uppercase tracking-[0.12em] text-[#009ddf] font-semibold">
+                          <div className="text-[11px] uppercase tracking-wider text-[#009ddf] font-semibold">
                             {proj.system}
                           </div>
                           <h3 className="matrix-serif text-2xl font-semibold text-[#023A51] mt-1">
@@ -909,11 +882,10 @@ export default function MatrixDemo() {
                   })}
                 </div>
 
-                {/* Client Roster Strip + Verified Reviews */}
                 <div className="mt-8 pt-6 border-t border-[#ECF1F4] grid lg:grid-cols-12 gap-6 items-start">
                   <div className="lg:col-span-5">
-                    <div className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#54646A] mb-2">
-                      PUBLISHED INDUSTRIAL CLIENTS
+                    <div className="text-[11px] font-semibold uppercase tracking-wider text-[#54646A] mb-2">
+                      Corporate &amp; Government Clients
                     </div>
                     <div className="flex flex-wrap gap-1.5">
                       {MATRIX_COMPANY.notableClients.map((cl) => (
@@ -958,8 +930,8 @@ export default function MatrixDemo() {
                   </p>
                 </div>
                 <div className="space-y-2 text-[#D5E9F1]">
-                  <div className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#9EE0FF]">
-                    REGIONAL HUBS
+                  <div className="text-[11px] font-semibold uppercase tracking-wider text-[#9EE0FF]">
+                    Offices &amp; Service Areas
                   </div>
                   <div className="flex items-start gap-2">
                     <MapPin className="w-3.5 h-3.5 text-[#9BE2C7] shrink-0 mt-0.5" />
@@ -970,12 +942,12 @@ export default function MatrixDemo() {
                     <span>Ajman Office: {MATRIX_COMPANY.ajmanAddress}</span>
                   </div>
                   <div className="text-[#9CC6D6]">
-                    Also operating across Abu Dhabi · Dammam (KSA) · Oman · Trivandrum
+                    Abu Dhabi · Dammam (KSA) · Oman · Trivandrum
                   </div>
                 </div>
                 <div className="space-y-2 text-[#D5E9F1]">
-                  <div className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#9EE0FF]">
-                    DIRECT CONTACTS &amp; HOURS
+                  <div className="text-[11px] font-semibold uppercase tracking-wider text-[#9EE0FF]">
+                    Direct Contact &amp; Hours
                   </div>
                   <div className="flex items-center gap-2">
                     <Phone className="w-3.5 h-3.5 text-[#9BE2C7]" />
@@ -1009,8 +981,8 @@ export default function MatrixDemo() {
               <div className="bg-white rounded-lg border border-[#DCE5EA] p-6 sm:p-7">
                 <div className="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-[#ECF1F4]">
                   <div>
-                    <span className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#009ddf] font-semibold">
-                      FIRSTBIT ERP / CRM LEAD FLOW
+                    <span className="text-[11px] uppercase tracking-wider text-[#009ddf] font-semibold">
+                      FirstBit ERP / CRM Lead Flow
                     </span>
                     <h2 className="matrix-serif text-3xl font-semibold text-[#023A51] mt-1">
                       Lead Routing &amp; Existing Client Protection
@@ -1021,7 +993,7 @@ export default function MatrixDemo() {
                     </p>
                   </div>
 
-                  <div className="inline-flex rounded border border-[#D4DFE5] bg-[#F7FAFC] p-0.5 text-xs matrix-mono">
+                  <div className="inline-flex rounded border border-[#D4DFE5] bg-[#F7FAFC] p-0.5 text-xs font-semibold">
                     <button
                       type="button"
                       onClick={() => setPayloadViewMode("executive")}
@@ -1031,7 +1003,7 @@ export default function MatrixDemo() {
                           : "text-[#4D5E65]"
                       }`}
                     >
-                      Summary Sheet
+                      Summary View
                     </button>
                     <button
                       type="button"
@@ -1049,8 +1021,8 @@ export default function MatrixDemo() {
                 </div>
 
                 <div className="mt-5">
-                  <div className="matrix-mono text-[10.5px] uppercase tracking-[0.14em] text-[#54646A] mb-2">
-                    TEST WITH DIFFERENT CLIENT TYPES:
+                  <div className="text-xs font-semibold uppercase tracking-wide text-[#54646A] mb-2">
+                    Test With Sample Client Types:
                   </div>
                   <div className="flex flex-wrap gap-2.5">
                     {EXISTING_CLIENT_TEST_LIST.map((client, idx) => {
@@ -1094,7 +1066,7 @@ export default function MatrixDemo() {
                               : "border-[#E3ECEF] bg-[#FAFBFD]"
                           }`}
                         >
-                          <span className="matrix-mono text-[10px] font-semibold px-2 py-0.5 rounded bg-[#023A51] text-white shrink-0">
+                          <span className="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#023A51] text-white shrink-0">
                             {st.step}
                           </span>
                           <div>
@@ -1117,7 +1089,7 @@ export default function MatrixDemo() {
                             </span>
                           </div>
                           <span
-                            className={`matrix-mono text-[10px] px-2.5 py-1 rounded font-semibold ${
+                            className={`text-[10.5px] font-semibold px-2.5 py-1 rounded ${
                               activeAccountCheck.isExisting
                                 ? "bg-[#FEF3C7] text-[#92400E]"
                                 : "bg-[#D1FAE5] text-[#065F46]"
@@ -1129,7 +1101,7 @@ export default function MatrixDemo() {
 
                         <div className="grid sm:grid-cols-2 gap-4 text-xs">
                           <div className="rounded bg-white border border-[#E2EAEE] p-3.5">
-                            <div className="matrix-mono text-[10px] text-[#6B7C83]">
+                            <div className="text-[10.5px] font-semibold text-[#6B7C83]">
                               ACTION IN FIRSTBIT
                             </div>
                             <div className="font-semibold text-[#023A51] mt-1">
@@ -1139,7 +1111,7 @@ export default function MatrixDemo() {
                             </div>
                           </div>
                           <div className="rounded bg-white border border-[#E2EAEE] p-3.5">
-                            <div className="matrix-mono text-[10px] text-[#6B7C83]">
+                            <div className="text-[10.5px] font-semibold text-[#6B7C83]">
                               ROUTED TO DESK
                             </div>
                             <div className="font-semibold text-[#023A51] mt-1">
@@ -1147,7 +1119,7 @@ export default function MatrixDemo() {
                             </div>
                           </div>
                           <div className="rounded bg-white border border-[#E2EAEE] p-3.5">
-                            <div className="matrix-mono text-[10px] text-[#6B7C83]">
+                            <div className="text-[10.5px] font-semibold text-[#6B7C83]">
                               PROJECT BRIEF
                             </div>
                             <div className="font-semibold text-[#023A51] mt-1">
@@ -1155,8 +1127,8 @@ export default function MatrixDemo() {
                             </div>
                           </div>
                           <div className="rounded bg-white border border-[#E2EAEE] p-3.5">
-                            <div className="matrix-mono text-[10px] text-[#6B7C83]">
-                              ESTIMATED DEAL VALUE
+                            <div className="text-[10.5px] font-semibold text-[#6B7C83]">
+                              ESTIMATED VALUE
                             </div>
                             <div className="font-semibold text-[#4AA485] mt-1">
                               {formatCurrency(estimateMetrics.lowUsd, currency)} –{" "}
@@ -1168,21 +1140,19 @@ export default function MatrixDemo() {
                         <div className="rounded bg-white border border-[#E2EAEE] p-4 text-xs text-[#37484F] leading-relaxed">
                           <div className="font-semibold text-[#023A51] mb-1 flex items-center gap-1.5">
                             <ShieldCheck className="w-4 h-4 text-[#4AA485]" />
-                            Protects Strategic Client History
+                            Protects Existing Client Relationships
                           </div>
                           <p>
-                            When an existing enterprise account like Dubai Customs, Abu Dhabi
-                            Airport (ADAC), Jotun, or Al Ghurair enquires, duplicate protection alerts
-                            their assigned relationship owner rather than overwriting records.
+                            When an existing client like Dubai Customs, Abu Dhabi Airport (ADAC),
+                            Jotun, or Al Ghurair enquires, duplicate checks alert their assigned
+                            account owner instead of overwriting records.
                           </p>
                         </div>
                       </div>
                     ) : (
                       <div className="rounded-lg border border-[#1E2E35] bg-[#0F1A1F] text-[#E2F1F7] p-5">
-                        <div className="flex items-center justify-between gap-2 pb-3 mb-3 border-b border-white/10">
-                          <span className="matrix-mono text-[10.5px] text-[#7DD3FC]">
-                            FIRSTBIT CONNECTOR PAYLOAD (CONFIRMED IN WEEK 1 WITH IT TEAM)
-                          </span>
+                        <div className="pb-3 mb-3 border-b border-white/10 text-[11px] font-semibold text-[#7DD3FC]">
+                          FirstBit Sync Payload (Confirmed in Week 1 With IT Contact)
                         </div>
                         <pre className="matrix-mono text-[11px] leading-relaxed overflow-x-auto text-[#BBE6F5]">
                           {JSON.stringify(simulatedFirstBitPayload, null, 2)}
@@ -1207,15 +1177,15 @@ export default function MatrixDemo() {
             >
               <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#ECF1F4]">
                 <div>
-                  <span className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#009ddf] font-semibold">
-                    BUSY &amp; AFTER-HOURS CALL COVERAGE (2,000 MINS/MO CAPACITY)
+                  <span className="text-[11px] uppercase tracking-wider text-[#009ddf] font-semibold">
+                    Busy &amp; After-Hours Coverage (2,000 Mins/Mo Capacity)
                   </span>
                   <h2 className="matrix-serif text-3xl font-semibold text-[#023A51] mt-1">
-                    Peak-Season Call Desk Preview
+                    Peak-Season Call Desk
                   </h2>
                   <p className="text-xs sm:text-sm text-[#54646A] mt-1">
-                    Covers overflow rings on busy lines during Teams meetings — gathers city, m²,
-                    leak scope, and sends clean summaries to Dubai or Ajman estimators.
+                    Handles overflow calls when primary lines are busy — collects roof size, city,
+                    and leak urgency, then sends clean email summaries to Dubai or Ajman estimators.
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2">
@@ -1240,7 +1210,7 @@ export default function MatrixDemo() {
                 <div className="lg:col-span-7 space-y-3">
                   <div className="flex items-center justify-between text-xs text-[#54646A] px-1">
                     <span className="font-semibold text-[#023A51]">{currentVoice.title}</span>
-                    <span className="matrix-mono">
+                    <span>
                       {currentVoice.callerNumber} · {currentVoice.duration}
                     </span>
                   </div>
@@ -1257,7 +1227,7 @@ export default function MatrixDemo() {
                           }`}
                         >
                           <div
-                            className={`matrix-mono text-[9.5px] uppercase tracking-[0.12em] mb-1 ${
+                            className={`text-[10px] font-semibold uppercase tracking-wider mb-1 ${
                               isBot ? "text-[#7DD3FC]" : "text-[#6D7D84]"
                             }`}
                           >
@@ -1272,8 +1242,8 @@ export default function MatrixDemo() {
 
                 <div className="lg:col-span-5 space-y-4">
                   <div className="rounded-lg border border-[#D4E1E7] bg-[#F4F9FC] p-5">
-                    <div className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#009ddf] font-semibold">
-                      SUMMARY SENT TO MATRIX DESK
+                    <div className="text-[11px] uppercase tracking-wider text-[#009ddf] font-semibold">
+                      Summary Dispatched to Matrix Desk
                     </div>
                     <div className="text-xs font-medium text-[#4AA485] mt-1">
                       {currentVoice.status}
@@ -1311,12 +1281,6 @@ export default function MatrixDemo() {
                       </div>
                     </div>
                   </div>
-
-                  <div className="rounded-md border border-[#E5E7EB] bg-[#FAFBFD] p-4 text-[11.5px] text-[#54646A] leading-relaxed">
-                    <span className="font-semibold text-[#023A51]">UAE Number Compatibility: </span>
-                    Existing phone lines remain active. Busy/no-answer forwarding operates subject to
-                    Etisalat/du support, with 2,000 managed minutes included monthly on Full Ops.
-                  </div>
                 </div>
               </div>
             </motion.div>
@@ -1335,8 +1299,8 @@ export default function MatrixDemo() {
               <div className="lg:col-span-6 bg-white rounded-lg border border-[#DCE5EA] p-6">
                 <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#ECF1F4]">
                   <div>
-                    <span className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#4AA485] font-semibold">
-                      POLITE EMAIL FOLLOW-UP
+                    <span className="text-[11px] uppercase tracking-wider text-[#4AA485] font-semibold">
+                      Email Follow-Up Sequence
                     </span>
                     <h2 className="matrix-serif text-2xl sm:text-3xl font-semibold text-[#023A51] mt-1">
                       Pending Quotation Recovery
@@ -1348,7 +1312,7 @@ export default function MatrixDemo() {
                         key={seq.day}
                         type="button"
                         onClick={() => setSelectedRecoveryIdx(idx)}
-                        className={`px-3 py-1.5 rounded text-xs matrix-mono font-semibold border ${
+                        className={`px-3 py-1.5 rounded text-xs font-semibold border ${
                           selectedRecoveryIdx === idx
                             ? "bg-[#023A51] text-white border-[#023A51]"
                             : "bg-[#F7FAFC] text-[#4D5E65] border-[#D4E1E7]"
@@ -1388,15 +1352,14 @@ export default function MatrixDemo() {
 
               <div className="lg:col-span-6 bg-white rounded-lg border border-[#DCE5EA] p-6 space-y-4">
                 <div>
-                  <span className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#009ddf] font-semibold">
-                    6 GCC TENDER &amp; VENDOR PORTALS MONITORED
+                  <span className="text-[11px] uppercase tracking-wider text-[#009ddf] font-semibold">
+                    6 UAE &amp; Saudi Tender &amp; Vendor Portals
                   </span>
                   <h3 className="matrix-serif text-2xl font-semibold text-[#023A51] mt-1">
-                    UAE &amp; Saudi Opportunity Channels
+                    GCC Opportunity Channels
                   </h3>
                   <p className="text-xs text-[#5C6E75] mt-1">
-                    Verified developer, FM, free-zone &amp; government procurement channels tracked
-                    for Matrix expansion across Dubai, Abu Dhabi &amp; Dammam.
+                    Public procurement, free-zone &amp; developer vendor portals monitored systematically.
                   </p>
                 </div>
 
@@ -1408,24 +1371,13 @@ export default function MatrixDemo() {
                     >
                       <div className="flex items-start justify-between gap-2">
                         <span className="text-xs font-bold text-[#023A51]">{src.portal}</span>
-                        <span className="matrix-mono text-[9.5px] px-1.5 py-0.5 rounded bg-white border border-[#D4E1E7] text-[#4A5A60] shrink-0">
+                        <span className="text-[10px] font-medium px-1.5 py-0.5 rounded bg-white border border-[#D4E1E7] text-[#4A5A60] shrink-0">
                           {src.region}
                         </span>
                       </div>
-                      <div className="text-[10.5px] font-medium text-[#009ddf] mt-1">
-                        {src.cadence}
-                      </div>
-                      <p className="text-[11px] text-[#54646A] mt-1 leading-relaxed">{src.note}</p>
+                      <p className="text-[11px] text-[#54646A] mt-1.5 leading-relaxed">{src.note}</p>
                     </div>
                   ))}
-                </div>
-
-                <div className="flex items-start gap-2 rounded bg-[#FFFBEB] border border-[#FDE68A] p-3 text-[11px] text-[#92400E]">
-                  <FileCheck2 className="w-4 h-4 shrink-0 mt-0.5" />
-                  <span>
-                    Procurement portals above represent active monitoring and vendor registration
-                    streams, not pre-awarded tenders.
-                  </span>
                 </div>
               </div>
             </motion.div>
@@ -1433,7 +1385,7 @@ export default function MatrixDemo() {
         </AnimatePresence>
       </main>
 
-      {/* Bottom-Right Matrix Project Help Assistant */}
+      {/* Quiet Quick Enquiry & Help Drawer (Zero AI Sparkles Clutter) */}
       <div className="fixed bottom-5 right-5 z-40">
         <AnimatePresence>
           {assistantOpen && (
@@ -1445,19 +1397,16 @@ export default function MatrixDemo() {
               className="mb-3 w-[335px] sm:w-[365px] rounded-xl border border-[#CBD8DF] bg-white shadow-2xl overflow-hidden"
             >
               <div className="bg-[#023A51] text-white px-4 py-3 flex items-center justify-between">
-                <div className="flex items-center gap-2">
-                  <Sparkles className="w-4 h-4 text-[#7DD3FC]" />
-                  <div>
-                    <div className="text-xs font-semibold">Matrix Project Help</div>
-                    <div className="text-[10px] text-[#A4CBD9]">
-                      Cool Roof · Waterproofing · FirstBit Info
-                    </div>
+                <div>
+                  <div className="text-xs font-semibold">Matrix Project Desk</div>
+                  <div className="text-[10px] text-[#A4CBD9]">
+                    Cool Roof · Waterproofing · FirstBit Info
                   </div>
                 </div>
                 <button
                   type="button"
                   onClick={() => setAssistantOpen(false)}
-                  aria-label="Close Matrix assistant"
+                  aria-label="Close Matrix project desk"
                   className="text-white/80 hover:text-white"
                 >
                   <X className="w-4 h-4" />
@@ -1524,8 +1473,8 @@ export default function MatrixDemo() {
           className="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#023A51] text-white text-xs font-semibold shadow-lg hover:bg-[#01293B] transition-all"
         >
           <MessageSquare className="w-4 h-4 text-[#7DD3FC]" />
-          <span className="hidden sm:inline">Matrix Project Help</span>
-          <span className="sm:hidden">Help</span>
+          <span className="hidden sm:inline">Technical Desk</span>
+          <span className="sm:hidden">Desk</span>
         </button>
       </div>
     </div>

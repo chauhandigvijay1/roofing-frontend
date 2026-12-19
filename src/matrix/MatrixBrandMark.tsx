@@ -226,10 +226,10 @@ export function EnvelopeArchitectureSvg({ mode }: EnvelopeArchitectureSvgProps) 
         </>
       )}
 
-      <text x="52" y="286" fill="#4B5563" fontSize="10" fontFamily="JetBrains Mono, monospace">
+      <text x="52" y="286" fill="#4B5563" fontSize="10" fontFamily="Plus Jakarta Sans, sans-serif">
         {isCoated
-          ? "ENGINEERED // HEAT REFLECTANCE + FIRSTBIT SCOPE LOGGED"
-          : "FIELD INTAKE // INDUSTRIAL SHELL & SUBSTRATE CHECK"}
+          ? "Cool Roof Coating · Synced to FirstBit"
+          : "Site Inspection · Roof Size & Substrate Check"}
       </text>
       <text
         x="588"
@@ -237,9 +237,9 @@ export function EnvelopeArchitectureSvg({ mode }: EnvelopeArchitectureSvgProps) 
         textAnchor="end"
         fill="#023A51"
         fontSize="10"
-        fontFamily="JetBrains Mono, monospace"
+        fontFamily="Plus Jakarta Sans, sans-serif"
       >
-        GCC COMMERCIAL SPEC
+        GCC COMMERCIAL
       </text>
     </svg>
   );
