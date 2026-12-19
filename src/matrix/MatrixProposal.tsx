@@ -165,10 +165,11 @@ export default function MatrixProposal() {
                 <span className="italic font-medium text-[#023A51]">built for Matrix.</span>
               </h1>
               <p className="mt-5 text-base sm:text-[17px] leading-[1.65] text-[#454D4B] max-w-2xl">
-                Prepared for {MATRIX_COMPANY.legalName} across {MATRIX_COMPANY.offices.slice(0, 5).join(", ")}.
-                Adds commercial sizing tools onto your upcoming website, syncs clean leads into
-                FirstBit ERP while protecting existing corporate clients, automates quote email
-                follow-ups, and handles busy-hour calls smoothly.
+                Built around what {MATRIX_COMPANY.legalName} already operates across{" "}
+                {MATRIX_COMPANY.offices.slice(0, 5).join(", ")}. Attaches a 24/7 Website Assistant
+                Bot and commercial m² estimator onto your new website before launch, syncs qualified
+                leads into FirstBit ERP cleanly, recovers open quotes via email, covers busy-hour
+                calls, and grows regional SEO, AEO &amp; GEO visibility.
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3 matrix-no-print">
@@ -314,10 +315,10 @@ export default function MatrixProposal() {
           <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
             <div>
               <div className="text-xs font-semibold tracking-[0.14em] uppercase text-[#023A51]">
-                01 · Where Things Stand Today
+                01 · Where Matrix Stands Today
               </div>
               <h2 className="matrix-serif text-3xl sm:text-4xl mt-1.5 text-[#191F1E]">
-                Strong project track record. Three specific intake gaps.
+                New website &amp; FirstBit ERP ready — missing the external growth bridge.
               </h2>
             </div>
             <p className="text-sm text-[#54605D] max-w-md">

@@ -1398,9 +1398,9 @@ export default function MatrixDemo() {
             >
               <div className="bg-[#023A51] text-white px-4 py-3 flex items-center justify-between">
                 <div>
-                  <div className="text-xs font-semibold">Matrix Project Desk</div>
+                  <div className="text-xs font-semibold">Matrix Website Assistant Bot</div>
                   <div className="text-[10px] text-[#A4CBD9]">
-                    Cool Roof · Waterproofing · FirstBit Info
+                    Qualifies Cool Roof, Metal, Concrete &amp; FirstBit Enquiries
                   </div>
                 </div>
                 <button
@@ -1473,8 +1473,8 @@ export default function MatrixDemo() {
           className="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#023A51] text-white text-xs font-semibold shadow-lg hover:bg-[#01293B] transition-all"
         >
           <MessageSquare className="w-4 h-4 text-[#7DD3FC]" />
-          <span className="hidden sm:inline">Technical Desk</span>
-          <span className="sm:hidden">Desk</span>
+          <span className="hidden sm:inline">Website Assistant Bot</span>
+          <span className="sm:hidden">Chat</span>
         </button>
       </div>
     </div>

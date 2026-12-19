@@ -1,4 +1,4 @@
-// Verified facts & commercial scope for Matrix Building Waterproofing Fixing LLC
+// Verified facts & consistent commercial scope for Matrix Building Waterproofing Fixing LLC
 
 export const MATRIX_ASSETS = {
   logoBlack: "/matrix/logo-black.webp",
@@ -49,22 +49,22 @@ export const MATRIX_COMPANY = {
 export const PROPOSAL_METADATA = [
   { label: "Prepared For", value: "Matrix Building Waterproofing Fixing LLC" },
   { label: "Management Review", value: "Majid Mohammed & Director Shiyad Rasheed" },
-  { label: "Fits Alongside", value: "FirstBit ERP & Your New Website Launch" },
-  { label: "Rollout Window", value: "2–4 Weeks · Staging Approval Before Launch" },
+  { label: "Connects Alongside", value: "FirstBit ERP + Your Upcoming Website Launch" },
+  { label: "Rollout Window", value: "2–4 Weeks · Approved on Staging Before Go-Live" },
 ];
 
 export const EXECUTIVE_SUMMARY_POINTS = [
   {
-    title: "Where Leads Slip Today",
-    text: "Matrix already delivers major industrial work across the UAE and Saudi Arabia, yet incoming web enquiries hit zero qualification forms, open quotes rely on manual follow-ups, and routine phone calls interrupt estimating work.",
+    title: "Built Around What Matrix Already Has",
+    text: "You already run FirstBit ERP for internal projects and accounting, maintain your own digital marketing team, and have a brand-new website ready for launch after peak season. Nothing here asks you to replace any of those systems.",
   },
   {
-    title: "What We Add (Without Rebuilding)",
-    text: "Your new website, FirstBit ERP, and marketing team remain untouched. We embed an industrial sizing calculator, route structured leads into FirstBit with client duplicate protection, follow up stalled quotes by email, and cover overflow phone rings.",
+    title: "What We Plug In From Day One",
+    text: "Before your new site launches, we connect a 24/7 Website Technical Assistant Bot, commercial m² Cool-Roof Estimator, 7-step FirstBit lead sync with existing-client duplicate protection, automated quote email follow-ups, GCC tender tracking, and busy-hour call handling.",
   },
   {
     title: "Practical Return on Investment",
-    text: "At standard GCC commercial waterproofing values, saving or closing even one mid-size warehouse contract per quarter covers the entire Phase-1 setup ($3,000 USD) roughly five times over.",
+    text: "At standard UAE commercial contract values, winning or recovering just one mid-size warehouse contract per quarter covers the entire Phase-1 setup ($3,000 USD) roughly five times over.",
   },
 ];
 
@@ -88,7 +88,7 @@ export const ROI_SENSITIVITY_SCENARIOS = [
     cadence: "2–3 larger warehouse / plant contracts / qtr",
     assumedJobBand: "150,000+ AED multi-bay jobs",
     quarterlyImpact: "+300,000 to +450,000 AED potential",
-    paybackSummary: "Supported by GCC buyer outreach & regional tender portal tracking.",
+    paybackSummary: "Driven by direct buyer outreach, tender alerts & SEO/AEO/GEO reach.",
   },
 ];
 
@@ -103,30 +103,30 @@ export interface DiagnosticCard {
 export const AUDIT_BASELINE_CARDS: DiagnosticCard[] = [
   {
     index: "01",
-    tag: "Enquiry Capture",
-    headline: "Direct Mobile Calls Instead of Sized Briefs",
+    tag: "New Website Launch Ready",
+    headline: "Upgrade Visitor Conversion Before Launch",
     finding:
-      "On the live inspection page (/contact-free-roof-inspection/), visitors currently see no sizing form and mostly call +971 50 443 1774 directly.",
+      "You already built a new website waiting for post-peak launch. Plain contact forms alone still push facility visitors to ring +971 50 443 1774 manually with basic sizing questions.",
     commercialImpact:
-      "Sales and operations staff spend call time collecting basic area and location details while busy.",
+      "Adding our 24/7 Website Assistant Bot, m² Cool-Roof Estimator, and Two-Step Inspection Intake qualifies visitors automatically before your team picks up the phone.",
   },
   {
     index: "02",
-    tag: "Mobile Site Speed",
-    headline: "Heavy Legacy Pages on Mobile Data",
+    tag: "FirstBit ERP & CRM Loop",
+    headline: "Automate External Pipeline & Stalled Quotes",
     finding:
-      "The current public WordPress site carries heavy layout files (~553 KB HTML, 36 scripts, 53 images) on phone browsers — which makes launching your new website a smart move.",
+      "FirstBit ERP already handles accounting, inventory, and project tracking well. However, capturing off-site commercial enquiries, protecting existing accounts, and chasing open quotes still eat up staff hours.",
     commercialImpact:
-      "Plugging lightweight calculator and enquiry forms into your new site lets facility managers request inspections in under a minute.",
+      "We feed structured briefs straight into FirstBit (with strategic client duplicate protection) and run polite Day 3 / 7 / 14 email check-ins on pending quotations.",
   },
   {
     index: "03",
-    tag: "Quotation Follow-Up",
-    headline: "Manual Chasing on Pending Estimates",
+    tag: "GCC Search & Peak Call Load",
+    headline: "Capture Search, AI Answers & Overflow Calls",
     finding:
-      "FirstBit ERP already handles accounting, inventory, and project tracking reliably, while open commercial proposals still rely on manual reminders during busy seasons.",
+      "Your Ajman listing holds 4.6★ (39 reviews), while corporate procurement across Dubai, Abu Dhabi & Dammam increasingly checks Google AND AI engines — and peak-season calls often land while estimators are busy.",
     commercialImpact:
-      "Automated email check-ins (Day 3, Day 7, Day 14) follow up quoted customers consistently without extra staff workload.",
+      "Our SEO, AEO & GEO framework + review automation builds search dominance alongside 2,000 mins/mo overflow call coverage.",
   },
 ];
 
@@ -147,69 +147,87 @@ export const SYSTEM_PILLARS: SystemPillar[] = [
   {
     id: "website-iq",
     number: "01",
-    shortTitle: "Website Calculator & Forms",
-    title: "Cool-Roof Estimator & Two-Step Inspection Request",
-    audienceNeed: "Attaches cleanly onto your upcoming site — no redesign needed.",
+    shortTitle: "Website Bot, Calculator & Intake",
+    title: "24/7 Website Assistant Bot, Cool-Roof Estimator & Two-Step Form",
+    audienceNeed: "Embeds directly onto your upcoming website launch — zero rebuild needed.",
     summary:
-      "Gives facility managers an indicative budget band and cooling relief estimate by roof area, then captures building name, city, service type, and visit slot in two quick steps.",
+      "Gives facility managers immediate answers via a Matrix-trained Website Assistant Bot, estimates indicative budget & HVAC relief by m², and captures structured site-visit briefs cleanly.",
     deliverables: [
-      "Cool Roof, Metal, Concrete, Heat Insulation & Epoxy Flooring estimator (m² / sq.ft, AED / USD)",
-      "Annual cooling relief illustration based on GCC warehouse roofs",
-      "Two-step inspection form capturing building size, city, and project urgency",
-      "On-page technical FAQ covering 10-year service design and shutdown-free coating",
+      "24/7 Website Technical Assistant Bot answering Cool Roof, Metal, Concrete & Flooring questions",
+      "Commercial Surface & HVAC Cooling Savings Calculator (m² / sq.ft, AED / USD)",
+      "Two-step inspection request capturing city, roof substrate, area & timing",
+      "Instant branded indicative summary brief for facility managers seeking internal sign-off",
     ],
-    metricLabel: "Form Specs",
-    metricValue: "Area, City, Substrate & Timing",
+    metricLabel: "Plug-In Scope",
+    metricValue: "Bot + Estimator + Booking Form",
     demoTabHint: "calculator",
   },
   {
     id: "firstbit-crm",
     number: "02",
-    shortTitle: "FirstBit ERP Lead Sync",
-    title: "Clean Opportunity Routing & Existing Client Protection",
-    audienceNeed: "Connects with FirstBit via supported API, webhook, or approved import.",
+    shortTitle: "FirstBit ERP Lead Pipeline",
+    title: "Clean CRM Sync, Territory Routing & Existing Client Protection",
+    audienceNeed: "Works with FirstBit ERP via API, webhook bridge, or approved import.",
     summary:
-      "Every web, email, or call enquiry is formatted, checked against existing strategic Matrix clients so active accounts are never cold-pitched, and sent to the matching regional office.",
+      "Formats every incoming enquiry (Web Bot, Calculator, Outbound Email, Call Desk), checks existing strategic Matrix accounts so they are never cold-pitched, and routes to the right GCC branch.",
     deliverables: [
-      "Days 1–3 review of your live FirstBit fields, quote stages, and IT connector options",
-      "Duplicate client check (flags Dubai Customs, ADAC, Jotun, Al Ghurair automatically)",
-      "Branch assignment across Dubai, Ajman, Abu Dhabi, Dammam (KSA), and Oman",
-      "Source tracking so management sees which channels generate closed contracts",
+      "Days 1–3 review of live FirstBit ERP fields, quotation stages & IT connector support",
+      "Duplicate client check (protects Dubai Customs, ADAC, Jotun, Al Ghurair automatically)",
+      "Automatic branch routing across Dubai, Ajman, Abu Dhabi, Dammam (KSA) & Oman",
+      "Clear source attribution showing which channels generate awarded jobs inside FirstBit",
     ],
-    metricLabel: "Pre-Sync Checks",
-    metricValue: "Duplicate & Branch Filter",
+    metricLabel: "CRM Integration",
+    metricValue: "Duplicate Shield + Branch Sync",
     demoTabHint: "crm",
   },
   {
     id: "quote-recovery",
     number: "03",
-    shortTitle: "Pending Quote Recovery",
-    title: "Polite Email Follow-Ups for Open Estimates",
-    audienceNeed: "Follows up pending proposals steadily without hiring inside sales staff.",
+    shortTitle: "Pending Quote & Sales Follow-Up",
+    title: "Automated Quote Recovery Emails & Pipeline Prioritization",
+    audienceNeed: "Recovers already-quoted opportunities consistently during peak months.",
     summary:
-      "Open quotes waiting on client approval receive scheduled, polite email check-ins at Day 3, Day 7, and Day 14 — stopping automatically once the buyer responds.",
+      "Open commercial quotations waiting on buyer decision receive polite, technical email check-ins at Day 3, Day 7, and Day 14 — pausing automatically once a customer replies.",
     deliverables: [
-      "Three-step technical check-in emails covering spec clarity & inspection revisits",
-      "Weekly summary highlighting open high-value commercial proposals",
-      "Seasonal preventative maintenance emails for completed roofs before peak heat/rain",
-      "Runs over verified business email — clean and reliable for corporate clients",
+      "Day 3 / Day 7 / Day 14 email recovery sequence clarifying specs & offering walkdowns",
+      "Weekly management summary listing high-m² open quotations needing closer focus",
+      "Seasonal preventative inspection reminders for completed commercial clients",
+      "100% corporate email automation — reliable, clean, and zero messaging app bans",
     ],
-    metricLabel: "Channel",
-    metricValue: "Email-Based · Auto-Pause",
+    metricLabel: "Follow-Up Method",
+    metricValue: "Email-Native · Auto-Pause",
+    demoTabHint: "recovery",
+  },
+  {
+    id: "buyer-acquisition",
+    number: "04",
+    shortTitle: "GCC Buyer Outreach & Tenders",
+    title: "Industrial Decision-Maker Outreach & 6 Regional Tender Portals",
+    audienceNeed: "Reaches logistics parks, cold storage, malls & FM heads across UAE & KSA.",
+    summary:
+      "Runs verified B2B email outreach on separate warmed domains alongside organized tender monitoring across major UAE and Saudi free-zone, developer, and public procurement portals.",
+    deliverables: [
+      "150–200 verified warehouse, facility & procurement contacts targeted monthly",
+      "Dedicated sending domains protecting @matrixbldg.com primary sender health",
+      "Tender & vendor monitoring: Jafza, Dubai eSupply, Imdaad, Aldar, Emaar, Modon & Etimad",
+      "Qualified commercial replies routed into FirstBit only after requirement verification",
+    ],
+    metricLabel: "Regional Coverage",
+    metricValue: "UAE & KSA Commercial Portals",
     demoTabHint: "recovery",
   },
   {
     id: "voice-reception",
-    number: "04",
+    number: "05",
     shortTitle: "Peak-Season Call Desk",
     title: "Busy & After-Hours Call Coverage (2,000 Mins/Mo Capacity)",
-    audienceNeed: "Keeps quoting and meetings uninterrupted when phone lines are busy.",
+    audienceNeed: "Keeps quoting and meetings uninterrupted when phone lines ring constantly.",
     summary:
-      "When primary lines go unanswered or busy, calls forward to a dedicated business desk that notes warehouse size, location, and leak urgency, then sends an email and FirstBit log.",
+      "When main lines are busy or unanswered after hours, a trained business voice desk scopes caller city, roof m², and leak urgency cleanly, emailing an instant brief and logging FirstBit.",
     deliverables: [
-      "Clear business call flow capturing caller name, city/free zone, roof m², and urgency",
-      "Instant summary email and CRM task sent to Dubai, Ajman, or KSA estimators",
-      "Activates strictly on busy/missed calls — existing business numbers stay unchanged",
+      "Clear business script collecting caller name, free zone/city, area m² & leak severity",
+      "Instant summary email & CRM task dispatched to Dubai, Ajman, or KSA estimators",
+      "Activates strictly on busy/missed lines — existing company numbers stay untouched",
       "2,000 managed minutes/month capacity on Full Support (~1,000 typical calls/mo)",
     ],
     metricLabel: "Monthly Capacity",
@@ -217,39 +235,21 @@ export const SYSTEM_PILLARS: SystemPillar[] = [
     demoTabHint: "voice",
   },
   {
-    id: "buyer-acquisition",
-    number: "05",
-    shortTitle: "GCC Buyer & Tender Tracking",
-    title: "Direct Industrial Outreach & Regional Tender Watchlist",
-    audienceNeed: "Targets warehouses, cold storage, and FM groups across UAE & Saudi.",
-    summary:
-      "Combines decision-maker outreach on separate warmed domains with organized tracking across major UAE and Saudi developer, free-zone, and public procurement portals.",
-    deliverables: [
-      "150–200 verified UAE/KSA facility, HSE, and procurement contacts monthly",
-      "Separate sending domains protecting @matrixbldg.com sender reputation",
-      "Portal monitoring across Jafza, eSupply, Imdaad, Aldar, Emaar, Modon & Etimad",
-      "Qualified commercial replies routed into FirstBit only after requirement confirmation",
-    ],
-    metricLabel: "Portals Tracked",
-    metricValue: "UAE & Saudi Commercial Portals",
-    demoTabHint: "recovery",
-  },
-  {
     id: "seo-reviews",
     number: "06",
-    shortTitle: "Regional Search & Reviews",
-    title: "Multi-City Search Checklist & Google Review Loop",
-    audienceNeed: "Supports your existing digital marketing team across every branch.",
+    shortTitle: "SEO, AEO, GEO & Google Reviews",
+    title: "Search (SEO), AI Answers (AEO/GEO) & Verified Google Review Loop",
+    audienceNeed: "Multiplies organic reach alongside your existing digital marketing team.",
     summary:
-      "Extends Ajman's 4.6★ (39 reviews) local standing to Dubai, Abu Dhabi, and Dammam via search visibility checklists and automated post-completion Google review invites.",
+      "Pairs traditional search ranking (SEO), Google AI Overview visibility (AEO), and LLM engine recommendations (GEO — ChatGPT / Gemini / Perplexity) with automated Google review collection.",
     deliverables: [
-      "Automated Google Business review email invites sent after confirmed handover",
-      "Industrial keyword checklist shared with your marketing agency/in-house team",
-      "Office contact and listing consistency checks across Dubai, Ajman, Dammam & Oman",
-      "Works alongside paid ads without altering your team's existing ad ownership",
+      "Commercial keyword & service-city SEO roadmap across Dubai, Abu Dhabi & Dammam",
+      "AEO & GEO structured schema setup so AI search tools recommend Matrix for GCC roofs",
+      "Automated Google Business review email requests sent after signed project handover",
+      "Listing & NAP alignment multiplying Ajman's 4.6★ (39 reviews) reputation region-wide",
     ],
-    metricLabel: "Regions Covered",
-    metricValue: "5 GCC Hubs",
+    metricLabel: "Search Pillars",
+    metricValue: "SEO + AEO + GEO + Reviews",
     demoTabHint: "calculator",
   },
 ];
@@ -263,44 +263,44 @@ export interface PricingLineItem {
   inPhaseOne: boolean;
 }
 
-// EXACT MATH CHECK:
+// EXACT CONSISTENT MATH ACROSS ALL TABLES & PACKAGES:
 // Phase-1 (M-01 + M-02 + M-03) = $950 + $1,350 + $700 = $3,000 USD ($4,600 Standard)
 // Full Suite (M-01 .. M-06) = $3,000 + ($650 + $500 + $350) = $4,500 USD ($7,900 Standard)
 export const PRICING_LINE_ITEMS: PricingLineItem[] = [
   {
     code: "M-01",
-    module: "Website Cooling Calculator, Two-Step Form & Service Guide",
+    module: "Website Assistant Bot, Cooling Calculator & Two-Step Form",
     standaloneUsd: 1400,
     bundledAllocationUsd: 950,
     whatItCovers:
-      "Commercial m² surface & HVAC savings estimator (AED/USD), two-step inspection request, and on-page service FAQ added cleanly onto your new website.",
+      "24/7 Website Technical Assistant Bot, m² Cool-Roof & HVAC estimator (AED/USD), and Two-Step Inspection Booking Form embedded cleanly onto your new website.",
     inPhaseOne: true,
   },
   {
     code: "M-02",
-    module: "FirstBit ERP Lead Sync & Duplicate Account Guard",
+    module: "FirstBit ERP Lead Pipeline & Existing Client Duplicate Guard",
     standaloneUsd: 2100,
     bundledAllocationUsd: 1350,
     whatItCovers:
-      "Week 1 FirstBit field check, lead sync connector, duplicate protection for existing corporate clients (Dubai Customs, ADAC, Jotun, Al Ghurair), and GCC branch routing.",
+      "Week 1 FirstBit field review, automated sync connector, duplicate protection for strategic accounts (Dubai Customs, ADAC, Jotun, Al Ghurair), and GCC branch routing.",
     inPhaseOne: true,
   },
   {
     code: "M-03",
-    module: "Automated Pending Quotation Recovery (Email)",
+    module: "Automated Pending Quotation Recovery (CRM Follow-Up)",
     standaloneUsd: 1100,
     bundledAllocationUsd: 700,
     whatItCovers:
-      "Scheduled Day 3, Day 7, and Day 14 check-in emails for open quotations awaiting decision, plus a weekly open-quote summary list for estimators.",
+      "Day 3, Day 7, and Day 14 polite email check-ins for pending quotations inside FirstBit, executive priority pipeline digests, and seasonal maintenance reminders.",
     inPhaseOne: true,
   },
   {
     code: "M-04",
-    module: "GCC Warehouse Outreach & Tender Portal Watchlist",
+    module: "GCC Buyer Outreach & 6 Tender Portal Monitoring",
     standaloneUsd: 1400,
     bundledAllocationUsd: 650,
     whatItCovers:
-      "Warmed secondary outreach domains, initial UAE/KSA facility manager outreach wave, and portal monitoring setup (Jafza, eSupply, Imdaad, Aldar, Emaar, Modon, Etimad).",
+      "Warmed secondary outreach domains protecting @matrixbldg.com, UAE/KSA facility outreach setup, and monitoring across Jafza, eSupply, Imdaad, Aldar, Emaar, Modon & Etimad.",
     inPhaseOne: false,
   },
   {
@@ -309,16 +309,16 @@ export const PRICING_LINE_ITEMS: PricingLineItem[] = [
     standaloneUsd: 1200,
     bundledAllocationUsd: 500,
     whatItCovers:
-      "Call scoping flow (city, roof area, urgency), instant email summary alerts, and FirstBit activity logging when main lines are busy (subject to carrier forwarding check).",
+      "Overflow voice qualification script (city, m², leak urgency), instant summary emails, and CRM logging when main lines are busy (subject to UAE carrier forwarding check).",
     inPhaseOne: false,
   },
   {
     code: "M-06",
-    module: "Multi-City Search Checklist & Google Review Invites",
+    module: "GCC SEO / AEO / GEO Blueprint & Google Review Automation",
     standaloneUsd: 700,
     bundledAllocationUsd: 350,
     whatItCovers:
-      "Post-project Google review request emails, regional search keyword roadmap for your marketing team, and branch profile alignment.",
+      "Commercial SEO, AEO & GEO roadmap for your marketing team across all 5 branches plus automated post-handover Google review email invites.",
     inPhaseOne: false,
   },
 ];
@@ -327,16 +327,16 @@ export const ENTRY_PACKAGES = [
   {
     id: "full-partner",
     name: "Complete 6-Module Package",
-    badge: "FULL ROLLOUT · 43% BUNDLE DISCOUNT",
+    badge: "FULL SUITE · 43% BUNDLE DISCOUNT",
     anchorUsd: 7900,
     priceUsd: 4500,
     splitNote: "$2,250 USD kickoff + $2,250 USD on staging approval",
     bonusNote: "Includes Month 1 Full Support & 2,000 Peak Call Mins FREE ($590 value)",
     highlights: [
       "All 6 modules (M-01 to M-06) built end-to-end",
-      "Website Calculator + FirstBit ERP Sync + Quote Recovery",
-      "GCC Warehouse Outreach + 6 Tender Portals + Peak Call Desk + Reviews",
-      "First 30 days live support included at $0",
+      "Website Bot & Calculator + FirstBit Sync + Quote Recovery",
+      "GCC Outreach + 6 Tender Portals + Call Desk + SEO/AEO/GEO & Reviews",
+      "First 30 days live monthly operations included at $0",
     ],
   },
   {
@@ -346,12 +346,12 @@ export const ENTRY_PACKAGES = [
     anchorUsd: 4600,
     priceUsd: 3000,
     splitNote: "$1,500 USD kickoff + $1,500 USD on staging approval",
-    bonusNote: "Add Outreach, Call Desk & Reviews anytime later for the remaining $1,500 difference",
+    bonusNote: "Upgrade anytime to Outreach, Call Desk & SEO/AEO/GEO for the $1,500 difference",
     highlights: [
       "Core 3 revenue modules (M-01, M-02, M-03)",
-      "Cooling Calculator & Two-Step Inspection Form on your new site",
-      "FirstBit ERP Lead Sync & Strategic Account Duplicate Protection",
-      "Automated Day 3 / Day 7 / Day 14 Pending Quote Email Recovery",
+      "24/7 Website Assistant Bot, Cooling Calculator & Form on your new site",
+      "FirstBit ERP Lead Sync & Strategic Account Duplicate Guard",
+      "Automated Day 3 / Day 7 / Day 14 Pending Quote Recovery",
     ],
   },
 ];
@@ -363,11 +363,11 @@ export const MONTHLY_PLANS = [
     monthlyUsd: 390,
     badge: "CORE MONTHLY SUPPORT",
     summary:
-      "Keeps FirstBit lead sync reliable, maintains Day 3/7/14 quote recovery, and adds 150–200 verified GCC facility contacts monthly.",
+      "Keeps your Website Bot & FirstBit sync running reliably, runs Day 3/7/14 quote recovery, researches 150–200 GCC facility accounts monthly, and supports SEO/AEO/GEO reviews.",
     breakdown: [
-      { label: "FirstBit Integration Uptime, Hosting & Support", cost: "$130" },
-      { label: "GCC Prospect Research (150–200 Firms/Mo) & Outreach", cost: "$160" },
-      { label: "Quote Recovery, Review Invites & Monthly Reporting", cost: "$100" },
+      { label: "FirstBit Integration, Bot Hosting & Ongoing Uptime", cost: "$130" },
+      { label: "GCC Facility Prospect Research (150–200 Firms/Mo) & Outreach", cost: "$160" },
+      { label: "Quote Recovery, Google Reviews & SEO/AEO/GEO Tracking", cost: "$100" },
     ],
   },
   {
@@ -378,7 +378,7 @@ export const MONTHLY_PLANS = [
     summary:
       "Everything in Core Ops plus 2,000 managed overflow call minutes per month (~1,000 busy/missed calls logged cleanly).",
     breakdown: [
-      { label: "Core FirstBit Sync, Quote Recovery & GCC Buyer Ops", cost: "$390" },
+      { label: "Core FirstBit Sync, Bot, Quote Recovery, SEO/AEO/GEO & Outreach", cost: "$390" },
       { label: "Peak Call Desk + 2,000 Managed Overflow Minutes/Mo", cost: "$200" },
     ],
   },
@@ -388,22 +388,22 @@ export const RISK_GOVERNANCE_ITEMS = [
   {
     label: "100% Matrix Ownership",
     detail:
-      "All web forms, domains, campaign configurations, and FirstBit customer data stay strictly owned by Matrix from Day 1.",
+      "Every web form, bot script, domain, campaign setup, and FirstBit customer record stays strictly owned by Matrix from Day 1.",
   },
   {
     label: "Zero Infrastructure Replacement",
     detail:
-      "FirstBit ERP, your upcoming website, phone numbers, and internal marketing team stay completely intact.",
+      "FirstBit ERP, your upcoming website launch, business phone lines, and your marketing team stay intact.",
   },
   {
     label: "Staging Sign-Off Before Final Payment",
     detail:
-      "The second 50% build milestone is billed only after Matrix reviews and approves the live staging forms and FirstBit test sync.",
+      "The second 50% build milestone releases only after Matrix tests and approves the working staging Bot, Calculator, and FirstBit sync.",
   },
   {
     label: "Clear Telecom & Ad Spend Rules",
     detail:
-      "Ad budgets remain directly with your team. Direct UAE carrier DID/forwarding fees (if required by Etisalat/du) pass through at carrier cost.",
+      "Paid media budgets remain directly under your team. UAE carrier DID/forwarding fees (if required by Etisalat/du) pass through at carrier cost.",
   },
 ];
 
@@ -411,7 +411,7 @@ export const FIRSTBIT_PIPELINE_STEPS = [
   {
     step: "01",
     title: "Enquiry Captured",
-    detail: "Collects project details from Calculator, Inspection Form, Outbound Reply, or Call Desk.",
+    detail: "Collects project details from Website Bot, Calculator, Two-Step Form, Outbound Reply, or Call Desk.",
   },
   {
     step: "02",
@@ -421,12 +421,12 @@ export const FIRSTBIT_PIPELINE_STEPS = [
   {
     step: "03",
     title: "Commercial Priority Check",
-    detail: "Separates large warehouse, cold-storage, and factory RFQs from routine small fixes.",
+    detail: "Separates large warehouse, cold-storage, and factory RFQs from minor residential requests.",
   },
   {
     step: "04",
     title: "Strategic Client Guard",
-    detail: "Checks active accounts so existing clients route straight to their relationship owner.",
+    detail: "Checks active accounts so existing clients route straight to their assigned relationship owner.",
   },
   {
     step: "05",
@@ -456,11 +456,11 @@ export const MUTUAL_ACTION_PLAN = [
   },
   {
     step: "02",
-    phase: "FirstBit & Telecom Discovery",
+    phase: "FirstBit & New Site Access",
     timing: "Days 1–3",
-    matrixOwner: "IT / FirstBit Admin",
+    matrixOwner: "IT / Marketing Contact",
     ojasgridOwner: "Integration Engineer",
-    outcome: "Confirm FirstBit fields, import/API path, new site staging access, and forwarding support.",
+    outcome: "Confirm FirstBit fields/import method, new site staging embed, and telecom forwarding check.",
   },
   {
     step: "03",
@@ -468,7 +468,7 @@ export const MUTUAL_ACTION_PLAN = [
     timing: "Days 4–12",
     matrixOwner: "Logo & Domain Access",
     ojasgridOwner: "Implementation Team",
-    outcome: "Configure calculator, 2-step form, quote recovery emails & test CRM mapping.",
+    outcome: "Configure Bot, Calculator, 2-step form, quote recovery & SEO/AEO/GEO/test CRM mapping.",
   },
   {
     step: "04",
@@ -484,7 +484,7 @@ export const MUTUAL_ACTION_PLAN = [
     timing: "Week 3–4",
     matrixOwner: "Marketing & Estimators",
     ojasgridOwner: "Go-Live + Month 1 Ops",
-    outcome: "Go live on new website, activate quote recovery & start GCC outreach/tender tracking.",
+    outcome: "Go live alongside your new site launch, start quote recovery, outreach & tender tracking.",
   },
 ];
 
