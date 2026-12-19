@@ -8,23 +8,29 @@ import {
   Database,
   FileText,
   Layers,
+  Lock,
   PhoneCall,
   Printer,
   ShieldCheck,
+  TrendingUp,
 } from "lucide-react";
 import "./matrix.css";
 import { EnvelopeArchitectureSvg, MatrixBrandMark, OjasGridMark } from "./MatrixBrandMark";
 import {
   AUDIT_BASELINE_CARDS,
   ENTRY_PACKAGES,
+  EXECUTIVE_SUMMARY_POINTS,
   FIRSTBIT_PIPELINE_STEPS,
+  GCC_OPPORTUNITY_SOURCES,
   MATRIX_ASSETS,
   MATRIX_COMPANY,
   MONTHLY_PLANS,
+  MUTUAL_ACTION_PLAN,
   PRICING_LINE_ITEMS,
   PROPOSAL_METADATA,
+  RISK_GOVERNANCE_ITEMS,
+  ROI_SENSITIVITY_SCENARIOS,
   SYSTEM_PILLARS,
-  TIMELINE_STEPS,
 } from "./matrixData";
 
 const SECTION_EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
@@ -49,7 +55,7 @@ export default function MatrixProposal() {
 
   useEffect(() => {
     const prev = document.title;
-    document.title = "Matrix Building Waterproofing — Growth & FirstBit ERP Proposal";
+    document.title = "Matrix Building Waterproofing — Executive Growth & FirstBit Proposal";
     return () => {
       document.title = prev;
     };
@@ -62,7 +68,7 @@ export default function MatrixProposal() {
 
   return (
     <div className="matrix-root min-h-screen bg-[#F5F2EC] text-[#191F1E]">
-      {/* Whisper-Quiet Editorial Top Bar */}
+      {/* Sticky Minimal Top Navigation */}
       <header className="matrix-no-print sticky top-0 z-40 bg-[#F5F2EC]/95 backdrop-blur-sm border-b border-[#DED8CC]">
         <div className="max-w-[1160px] mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3 min-w-0">
@@ -71,7 +77,10 @@ export default function MatrixProposal() {
             <OjasGridMark tone="dark" />
           </div>
 
-          <nav className="hidden md:flex items-center gap-6 matrix-mono text-[10.5px] tracking-[0.14em] uppercase text-[#4B5250]">
+          <nav className="hidden md:flex items-center gap-5 matrix-mono text-[10.5px] tracking-[0.14em] uppercase text-[#4B5250]">
+            <a href="#executive" className="hover:text-[#023A51] transition-colors">
+              Summary
+            </a>
             <a href="#audit" className="hover:text-[#023A51] transition-colors">
               Audit
             </a>
@@ -81,11 +90,8 @@ export default function MatrixProposal() {
             <a href="#firstbit" className="hover:text-[#023A51] transition-colors">
               FirstBit Sync
             </a>
-            <a href="#deliverables" className="hover:text-[#023A51] transition-colors">
-              Scope
-            </a>
             <a href="#investment" className="hover:text-[#023A51] transition-colors">
-              Pricing
+              Pricing &amp; ROI
             </a>
           </nav>
 
@@ -103,17 +109,17 @@ export default function MatrixProposal() {
               to="/matrix"
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded text-xs font-semibold bg-[#023A51] text-white hover:bg-[#01293B] transition-colors"
             >
-              Interactive Demo
+              Live Matrix Demo
               <ArrowUpRight className="w-3.5 h-3.5" />
             </Link>
           </div>
         </div>
       </header>
 
-      {/* BAND 1: Limestone Editorial Cover & Overview (#F5F2EC) */}
+      {/* BAND 1: Limestone Executive Cover (#F5F2EC) */}
       <section className="bg-[#F5F2EC] border-b border-[#DED8CC]">
         <div className="max-w-[1160px] mx-auto px-5 sm:px-8 pt-10 pb-14 sm:pt-14 sm:pb-16">
-          {/* Co-branded executive masthead visible inside Print / Export PDF */}
+          {/* Co-branded Cover Strip Visible on PDF Export */}
           <div className="hidden matrix-print-only mb-7 pb-4 border-b border-[#D5CFC2]">
             <div className="flex items-center justify-between gap-4">
               <div className="flex items-center gap-4">
@@ -122,14 +128,14 @@ export default function MatrixProposal() {
                 <OjasGridMark tone="dark" />
               </div>
               <div className="text-right matrix-mono text-[10px] tracking-[0.14em] uppercase text-[#5E6663]">
-                MATRIX BUILDING WATERPROOFING · PROPOSAL · DEC 2026
+                COMMERCIAL PIPELINE &amp; FIRSTBIT PROPOSAL · DEC 2026
               </div>
             </div>
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
             <p className="matrix-mono text-[11px] tracking-[0.18em] uppercase text-[#5E6663]">
-              COMMERCIAL PIPELINE &amp; FIRSTBIT INTEGRATION · MATRIX × OJASGRID
+              COMMERCIAL GROWTH &amp; FIRSTBIT INTEGRATION BRIEF · MATRIX × OJASGRID
             </p>
             <div className="matrix-no-print inline-flex items-center rounded border border-[#D4CEC2] bg-white/80 p-0.5 text-[11px] matrix-mono">
               <button
@@ -156,14 +162,14 @@ export default function MatrixProposal() {
           <div className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7">
               <h1 className="matrix-serif text-[2.45rem] sm:text-[3.35rem] lg:text-[3.75rem] leading-[1.05] tracking-[-0.015em] text-[#191F1E]">
-                More industrial enquiries into FirstBit,{" "}
+                More commercial waterproofing contracts into FirstBit,{" "}
                 <span className="italic font-medium text-[#023A51]">built for Matrix.</span>
               </h1>
               <p className="mt-5 text-base sm:text-[17px] leading-[1.65] text-[#454D4B] max-w-2xl">
-                Works alongside your upcoming website launch, existing FirstBit ERP, and internal
-                marketing team. Turns site visitors into sized roof briefs, protects existing enterprise
-                clients from duplicate chasing, follows up open quotes politely by email, and covers
-                missed calls when your estimators are busy.
+                Designed for {MATRIX_COMPANY.legalName} across {MATRIX_COMPANY.offices.slice(0, 5).join(", ")}.
+                Adds commercial sizing tools onto your upcoming website, synchronizes clean leads into
+                FirstBit ERP while protecting strategic accounts, automates stalled quotation email
+                recovery, and covers busy-hour calls without disrupting estimators.
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3 matrix-no-print">
@@ -171,19 +177,19 @@ export default function MatrixProposal() {
                   to="/matrix"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-[#023A51] text-white text-sm font-medium hover:bg-[#012838] transition-colors"
                 >
-                  Open Live Matrix Demo
+                  Explore Matrix Demo, Services &amp; Portfolio
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <a
                   href="#investment"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-[#BDB6A8] bg-white/80 text-[#191F1E] text-sm font-medium hover:border-[#191F1E] transition-colors"
                 >
-                  Review Pricing &amp; Launch Offer
+                  View Launch Packages ({formatMoney(2400, currency)} / {formatMoney(4250, currency)})
                 </a>
               </div>
             </div>
 
-            <div className="lg:col-span-5">
+            <div className="lg:col-span-5 matrix-print-cover-svg">
               <div className="rounded-lg border border-[#D4CEC2] bg-white p-3.5 shadow-[0_8px_30px_rgba(25,31,30,0.04)]">
                 <div className="flex items-center justify-between gap-2 pb-2.5 mb-2.5 border-b border-[#ECE8E0]">
                   <span className="matrix-mono text-[10px] tracking-[0.14em] uppercase text-[#5C6461]">
@@ -234,14 +240,79 @@ export default function MatrixProposal() {
         </div>
       </section>
 
-      {/* BAND 2: 01 Where Matrix Stands Today (#FFFFFF Crisp White) */}
+      {/* BAND 1B: Standalone Executive Summary & Defensible ROI Matrix (#FAF8F4) */}
+      <motion.section
+        id="executive"
+        initial={{ opacity: 0, y: 16 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.12 }}
+        transition={{ duration: 0.45, ease: SECTION_EASE }}
+        className="bg-[#FAF8F4] border-b border-[#E4DEC9]"
+      >
+        <div className="max-w-[1160px] mx-auto px-5 sm:px-8 py-12 sm:py-14">
+          <div className="flex flex-wrap items-end justify-between gap-4 mb-7">
+            <div>
+              <div className="matrix-mono text-[11px] tracking-[0.18em] uppercase text-[#023A51]">
+                EXECUTIVE BRIEF · MANAGEMENT OVERVIEW
+              </div>
+              <h2 className="matrix-serif text-3xl sm:text-4xl mt-1 text-[#191F1E]">
+                Built for internal leadership review without adding operational overhead.
+              </h2>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-5 mb-8">
+            {EXECUTIVE_SUMMARY_POINTS.map((pt, i) => (
+              <div key={pt.title} className="rounded-md border border-[#E2DDD0] bg-white p-5">
+                <div className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#4AA485] font-semibold">
+                  0{i + 1} // EXECUTIVE TAKEAWAY
+                </div>
+                <h3 className="matrix-serif text-2xl font-semibold text-[#191F1E] mt-1.5">
+                  {pt.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#454D4B]">{pt.text}</p>
+              </div>
+            ))}
+          </div>
+
+          {/* Conservative -> Expected Payback Sensitivity Table */}
+          <div className="rounded-md border border-[#D8D2C3] bg-white overflow-hidden">
+            <div className="px-5 py-3 bg-[#F1EDE4] border-b border-[#DED8C8] flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#191F1E]">
+                <TrendingUp className="w-4 h-4 text-[#023A51]" />
+                <span>Illustrative Payback Sensitivity (Based on UAE Industrial Contract Sizes)</span>
+              </div>
+              <span className="matrix-mono text-[10px] text-[#5C6461]">
+                CALIBRATED WITH MATRIX TICKET AVERAGES IN WEEK 1
+              </span>
+            </div>
+            <div className="grid md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#ECE7DA]">
+              {ROI_SENSITIVITY_SCENARIOS.map((sc) => (
+                <div key={sc.scenario} className="p-5">
+                  <div className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#023A51] font-semibold">
+                    {sc.scenario}
+                  </div>
+                  <div className="text-sm font-bold text-[#191F1E] mt-1">{sc.cadence}</div>
+                  <div className="text-xs text-[#54605D] mt-0.5">{sc.assumedJobBand}</div>
+                  <div className="mt-3 text-sm font-semibold text-[#15322C]">
+                    {sc.quarterlyImpact}
+                  </div>
+                  <p className="mt-1 text-xs text-[#5A6663]">{sc.paybackSummary}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </motion.section>
+
+      {/* BAND 2: 01 Current Baseline & Verified Ecosystem (#FFFFFF) */}
       <motion.section
         id="audit"
         initial={{ opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.12 }}
         transition={{ duration: 0.45, ease: SECTION_EASE }}
-        className="bg-white border-b border-[#E5E7EB] matrix-print-section"
+        className="bg-white border-b border-[#E5E7EB]"
       >
         <div className="max-w-[1160px] mx-auto px-5 sm:px-8 py-14 sm:py-16">
           <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
@@ -250,12 +321,12 @@ export default function MatrixProposal() {
                 01 / WHERE MATRIX STANDS TODAY
               </div>
               <h2 className="matrix-serif text-3xl sm:text-4xl mt-1.5 text-[#191F1E]">
-                Established industrial brand. Clear intake gaps.
+                Established regional reputation. Avoidable enquiry leakage.
               </h2>
             </div>
             <p className="text-sm text-[#54605D] max-w-md">
-              Built around your strong track record since 2015 ({MATRIX_COMPANY.ajmanGbpRating}) and
-              flagship work for {MATRIX_COMPANY.notableClients.slice(0, 4).join(", ")}.
+              Backed by 10+ years since 2015 ({MATRIX_COMPANY.ajmanGbpRating}) and public works for{" "}
+              {MATRIX_COMPANY.notableClients.slice(0, 5).join(", ")}.
             </p>
           </div>
 
@@ -278,7 +349,7 @@ export default function MatrixProposal() {
                   <p className="mt-2.5 text-sm leading-relaxed text-[#475250]">{card.finding}</p>
                 </div>
                 <div className="mt-5 pt-4 border-t border-[#E6EAEB] text-xs leading-relaxed text-[#5F6967]">
-                  <span className="font-semibold text-[#191F1E]">Why it matters: </span>
+                  <span className="font-semibold text-[#191F1E]">Commercial cost if unchanged: </span>
                   {card.commercialImpact}
                 </div>
               </div>
@@ -287,8 +358,8 @@ export default function MatrixProposal() {
 
           <div className="mt-6 rounded-md border border-[#DDE7EB] bg-[#F4F8FA] px-5 py-3.5 flex flex-wrap items-center justify-between gap-3 text-xs text-[#33464C]">
             <div>
-              <span className="font-semibold text-[#023A51]">No Replacements Needed: </span>
-              Your upcoming website, in-house marketing team, and{" "}
+              <span className="font-semibold text-[#023A51]">Preserves Existing Spend: </span>
+              Your queued new website, in-house marketing team, and{" "}
               <a
                 href={MATRIX_ASSETS.firstBitCaseStudyUrl}
                 target="_blank"
@@ -297,10 +368,10 @@ export default function MatrixProposal() {
               >
                 FirstBit ERP
               </a>{" "}
-              remain completely intact across {MATRIX_COMPANY.offices.join(" · ")}.
+              stay 100% intact across {MATRIX_COMPANY.offices.join(" · ")}.
             </div>
             <span className="matrix-mono text-[10px] uppercase tracking-[0.14em] text-[#023A51]">
-              CONNECTS TO YOUR EXISTING SETUP
+              MODULAR ADD-ON LAYER
             </span>
           </div>
         </div>
@@ -313,7 +384,7 @@ export default function MatrixProposal() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.12 }}
         transition={{ duration: 0.45, ease: SECTION_EASE }}
-        className="bg-[#EFECE4] border-b border-[#DCD6C8] matrix-print-section"
+        className="bg-[#EFECE4] border-b border-[#DCD6C8]"
       >
         <div className="max-w-[1160px] mx-auto px-5 sm:px-8 py-14 sm:py-16">
           <div className="mb-8">
@@ -321,11 +392,12 @@ export default function MatrixProposal() {
               02 / THE SYSTEM — SIX PRACTICAL MODULES
             </div>
             <h2 className="matrix-serif text-3xl sm:text-4xl mt-1.5 text-[#191F1E]">
-              Every module solves one real operational bottleneck.
+              Comprehensive commercial capture from site visit to signed quote.
             </h2>
           </div>
 
-          <div className="grid lg:grid-cols-12 gap-8 items-start">
+          {/* Interactive Screen Explorer */}
+          <div className="matrix-no-print grid lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-5 divide-y divide-[#D7D0C2] border-t border-b border-[#D7D0C2]">
               {SYSTEM_PILLARS.map((pillar, idx) => {
                 const isActive = idx === activePillarIndex;
@@ -398,13 +470,13 @@ export default function MatrixProposal() {
                     ))}
                   </div>
 
-                  <div className="mt-7 pt-5 border-t border-[#ECE8E0] flex flex-wrap items-center justify-between gap-3 matrix-no-print">
-                    <span className="text-xs text-[#6B726F]">Interactive working preview ready</span>
+                  <div className="mt-7 pt-5 border-t border-[#ECE8E0] flex flex-wrap items-center justify-between gap-3">
+                    <span className="text-xs text-[#6B726F]">Live preview available</span>
                     <Link
                       to={`/matrix?tab=${activePillar.demoTabHint}`}
                       className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#023A51] hover:underline underline-offset-4"
                     >
-                      See {activePillar.shortTitle} in Demo
+                      Open {activePillar.shortTitle} in Demo
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -412,26 +484,51 @@ export default function MatrixProposal() {
               </AnimatePresence>
             </div>
           </div>
+
+          {/* Complete 6-Module Detailed View Automatically Printed Into PDF */}
+          <div className="hidden matrix-print-only grid grid-cols-2 gap-4">
+            {SYSTEM_PILLARS.map((pillar) => (
+              <div
+                key={pillar.id}
+                className="rounded border border-[#D4CEC2] bg-white p-4 matrix-print-section"
+              >
+                <div className="matrix-mono text-[9.5px] uppercase text-[#023A51] font-semibold">
+                  {pillar.number} // {pillar.shortTitle}
+                </div>
+                <h4 className="matrix-serif text-lg font-semibold text-[#191F1E] mt-1">
+                  {pillar.title}
+                </h4>
+                <p className="mt-1.5 text-[11px] leading-relaxed text-[#475250]">
+                  {pillar.summary}
+                </p>
+                <ul className="mt-2 space-y-1 text-[10.5px] text-[#262E2C]">
+                  {pillar.deliverables.map((d) => (
+                    <li key={d}>• {d}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
         </div>
       </motion.section>
 
-      {/* BAND 4: 03 FirstBit ERP & CRM Lead Integration (#F4F7F8 Slate Mist) */}
+      {/* BAND 4: 03 FirstBit ERP & CRM Integration + Verified GCC Tender Portals (#F4F7F8) */}
       <motion.section
         id="firstbit"
         initial={{ opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.12 }}
         transition={{ duration: 0.45, ease: SECTION_EASE }}
-        className="bg-[#F4F7F8] border-b border-[#DCE4E8] matrix-print-section"
+        className="bg-[#F4F7F8] border-b border-[#DCE4E8]"
       >
         <div className="max-w-[1160px] mx-auto px-5 sm:px-8 py-14 sm:py-16">
           <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
             <div>
               <div className="matrix-mono text-[11px] tracking-[0.18em] uppercase text-[#023A51]">
-                03 / FIRSTBIT ERP &amp; CRM INTEGRATION
+                03 / FIRSTBIT ERP SYNC &amp; GCC PORTAL TARGETING
               </div>
               <h2 className="matrix-serif text-3xl sm:text-4xl mt-1.5 text-[#191F1E]">
-                How qualified opportunities enter your CRM cleanly.
+                How leads land cleanly inside your existing FirstBit setup.
               </h2>
             </div>
             <Link
@@ -480,25 +577,46 @@ export default function MatrixProposal() {
                 {FIRSTBIT_PIPELINE_STEPS[selectedStep].detail}
               </p>
               <p className="mt-3 text-xs text-[#647073]">
-                Supported transfer options include FirstBit API, webhook bridge, or approved scheduled
-                import — finalized during Days 1–3 setup with your team.
+                Final connector method (API, webhook bridge, or scheduled import) is confirmed cleanly
+                with your IT contact during Days 1–3 discovery — never forced before verification.
               </p>
             </div>
             <div className="lg:col-span-5 rounded bg-[#F7FAFB] border border-[#E2EAED] p-4 matrix-mono text-[11px] text-[#1E333B] leading-relaxed">
               <div className="text-[10px] uppercase tracking-[0.14em] text-[#5C727A] mb-1.5">
                 STRATEGIC ACCOUNT DUPLICATE GUARD
               </div>
-              <div>Protected Existing Clients:</div>
-              <div className="mt-1 text-[#023A51]">{MATRIX_COMPANY.notableClients.join(" · ")}</div>
-              <div className="mt-2 text-[10px] text-[#4AA485]">
-                ✓ Known enterprise clients route internally — never duplicated or cold-pitched.
+              <div className="text-[#023A51]">
+                {MATRIX_COMPANY.notableClients.slice(0, 8).join(" · ")}
               </div>
+              <div className="mt-2 text-[10px] text-[#4AA485]">
+                ✓ Known enterprise clients route internally — never cold-pitched or duplicated.
+              </div>
+            </div>
+          </div>
+
+          {/* 6 Monitored GCC Tender & Developer Portals */}
+          <div className="mt-8">
+            <div className="matrix-mono text-[10.5px] uppercase tracking-[0.16em] text-[#546368] mb-3">
+              REGIONAL UAE &amp; KSA OPPORTUNITY CHANNELS TRACKED ALONGSIDE DIRECT OUTREACH
+            </div>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {GCC_OPPORTUNITY_SOURCES.map((src) => (
+                <div key={src.portal} className="rounded border border-[#D7E2E7] bg-white p-4">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold text-[#023A51]">{src.portal}</span>
+                    <span className="matrix-mono text-[9.5px] px-1.5 py-0.5 rounded bg-[#F1F6F8] text-[#47585E]">
+                      {src.region}
+                    </span>
+                  </div>
+                  <p className="text-[11.5px] text-[#4B585D] mt-1.5 leading-relaxed">{src.note}</p>
+                </div>
+              ))}
             </div>
           </div>
         </div>
       </motion.section>
 
-      {/* BAND 5: 04 Deliverables Grid (#15322C Deep Architectural Cedar Green) */}
+      {/* BAND 5: 04 Deliverables & Governance Risk Shield (#15322C Cedar Green) */}
       <motion.section
         id="deliverables"
         initial={{ opacity: 0, y: 18 }}
@@ -511,100 +629,36 @@ export default function MatrixProposal() {
           <div className="flex flex-wrap items-end justify-between gap-4 pb-8 border-b border-[#2D5048]">
             <div>
               <div className="matrix-mono text-[11px] tracking-[0.18em] uppercase text-[#9CC5B8]">
-                04 / WHAT YOU GET
+                04 / DELIVERABLES &amp; OWNERSHIP SAFEGUARDS
               </div>
               <h2 className="matrix-serif text-3xl sm:text-5xl mt-2 text-[#F4EFE6]">
-                Every piece built to work{" "}
-                <span className="italic font-normal text-[#CBE3D9]">together smoothly.</span>
+                Low-risk implementation,{" "}
+                <span className="italic font-normal text-[#CBE3D9]">Matrix owns everything.</span>
               </h2>
             </div>
-            <p className="text-xs sm:text-sm text-[#BFD5CD] max-w-sm">
-              Designed for commercial teams operating across Dubai, Ajman, Abu Dhabi, Dammam &amp; Oman.
-            </p>
           </div>
 
-          <div className="grid md:grid-cols-2 border-b border-[#2D5048] divide-y md:divide-y-0 md:divide-x divide-[#2D5048]">
-            <div className="py-7 md:pr-8">
-              <div className="flex items-center justify-between text-[#9CC5B8] mb-3">
-                <span className="matrix-serif text-2xl font-medium text-[#F4EFE6]">
-                  Website Calculator &amp; Intake
-                </span>
-                <span className="matrix-mono text-xs">01</span>
+          <div className="grid md:grid-cols-2 gap-6 py-8">
+            {RISK_GOVERNANCE_ITEMS.map((item, idx) => (
+              <div
+                key={item.label}
+                className="rounded-md border border-[#2D5048] bg-[#193A33] p-5 flex items-start gap-3.5"
+              >
+                <Lock className="w-4 h-4 text-[#9CC5B8] shrink-0 mt-1" />
+                <div>
+                  <div className="matrix-mono text-[10px] text-[#9CC5B8] uppercase tracking-[0.12em]">
+                    SAFEGUARD 0{idx + 1}
+                  </div>
+                  <h3 className="matrix-serif text-2xl text-white mt-0.5">{item.label}</h3>
+                  <p className="mt-1.5 text-sm text-[#D7E6E0] leading-relaxed">{item.detail}</p>
+                </div>
               </div>
-              <ul className="space-y-2 text-sm text-[#E7EFEA]">
-                <li>• Cool-Roof m² &amp; HVAC electricity savings calculator</li>
-                <li>• Two-step inspection form capturing city, scope &amp; timing</li>
-                <li>• On-page Matrix service guide answering client questions</li>
-              </ul>
-            </div>
-
-            <div className="py-7 md:pl-8 border-t md:border-t-0 border-[#2D5048]">
-              <div className="flex items-center justify-between text-[#9CC5B8] mb-3">
-                <span className="matrix-serif text-2xl font-medium text-[#F4EFE6]">
-                  FirstBit Sync &amp; Quote Recovery
-                </span>
-                <span className="matrix-mono text-xs">02</span>
-              </div>
-              <ul className="space-y-2 text-sm text-[#E7EFEA]">
-                <li>• Clean enquiry transfer into your existing FirstBit setup</li>
-                <li>• Duplicate protection across major existing enterprise accounts</li>
-                <li>• Polite Day 3 / 7 / 14 email follow-ups for open quotations</li>
-              </ul>
-            </div>
-          </div>
-
-          <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#2D5048]">
-            <div className="py-7 md:pr-8">
-              <div className="flex items-center justify-between text-[#9CC5B8] mb-3">
-                <span className="matrix-serif text-2xl font-medium text-[#F4EFE6]">
-                  Commercial Outreach &amp; Tender Radar
-                </span>
-                <span className="matrix-mono text-xs">03</span>
-              </div>
-              <ul className="space-y-2 text-sm text-[#E7EFEA]">
-                <li>• Separate warmed sending domains protecting @matrixbldg.com</li>
-                <li>• Verified UAE/KSA warehouse &amp; facility manager outreach</li>
-                <li>• Jafza, Imdaad, eSupply &amp; Abu Dhabi tender alert streams</li>
-              </ul>
-            </div>
-
-            <div className="py-7 md:pl-8 border-t md:border-t-0 border-[#2D5048]">
-              <div className="flex items-center justify-between text-[#9CC5B8] mb-3">
-                <span className="matrix-serif text-2xl font-medium text-[#F4EFE6]">
-                  Peak Call Desk &amp; Google Reviews
-                </span>
-                <span className="matrix-mono text-xs">04</span>
-              </div>
-              <ul className="space-y-2 text-sm text-[#E7EFEA]">
-                <li>• Busy &amp; missed call coverage (2,000 mins/mo cap on Full Ops)</li>
-                <li>• Instant call summary emails + CRM notes for estimators</li>
-                <li>• Automated post-handover Google review email requests</li>
-              </ul>
-            </div>
+            ))}
           </div>
         </div>
       </motion.section>
 
-      {/* Guardrail Strip (#FAF8F4) */}
-      <section className="bg-[#FAF8F4] border-b border-[#E4DEC9]">
-        <div className="max-w-[1160px] mx-auto px-5 sm:px-8 py-7 flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div>
-            <div className="matrix-mono text-[10px] tracking-[0.18em] uppercase text-[#6D736F]">
-              CLEAR BOUNDARIES &amp; NO HIDDEN FEES
-            </div>
-            <h3 className="matrix-serif text-2xl text-[#191F1E] mt-1">
-              Full control stays with Matrix at every stage.
-            </h3>
-          </div>
-          <p className="text-xs sm:text-[13px] text-[#4E5653] max-w-xl leading-relaxed">
-            Paid ad spend stays strictly under your marketing team. If UAE carrier forwarding requires
-            direct local DID fees above normal usage, those pass through transparently at carrier cost
-            with prior sign-off.
-          </p>
-        </div>
-      </section>
-
-      {/* BAND 6: 05 Commercial Pricing & Q1 Partner Discount (#1E1D1B Warm Espresso Charcoal) */}
+      {/* BAND 6: 05 Pricing, Q1 Discount, Line-Item Table & Mutual Action Plan (#1E1D1B) */}
       <motion.section
         id="investment"
         initial={{ opacity: 0, y: 18 }}
@@ -616,7 +670,7 @@ export default function MatrixProposal() {
         <div className="max-w-[1160px] mx-auto px-5 sm:px-8 py-14 sm:py-16">
           <div className="text-center max-w-3xl mx-auto">
             <div className="matrix-mono text-[11px] tracking-[0.18em] uppercase text-[#9BE2C7]">
-              05 / INVESTMENT &amp; Q1 FOUNDING PARTNER OFFER (-45%)
+              05 / COMMERCIAL INVESTMENT &amp; Q1 PARTNER DISCOUNT (-45%)
             </div>
             <div className="mt-3 flex flex-wrap items-baseline justify-center gap-x-4 gap-y-1">
               <span className="matrix-mono text-lg text-[#8D867B] line-through">
@@ -630,14 +684,12 @@ export default function MatrixProposal() {
               COMPLETE 6-MODULE SUITE · SAVING {formatMoney(partnerSavingsUsd, currency)} + MONTH 1 OPS INCLUDED FREE
             </p>
             <p className="mt-4 text-sm text-[#CEC7BC] leading-relaxed">
-              Because Matrix has already invested heavily in FirstBit ERP and your upcoming website launch,
-              we structured both a <strong className="text-white">Q1 Founding Partner Full Suite ({formatMoney(4250, currency)})</strong>{" "}
-              and a low-risk <strong className="text-white">Phase-1 Core Start ({formatMoney(2400, currency)})</strong>{" "}
-              so your team can prove live FirstBit ROI before scaling further.
+              Respecting your recent investments in FirstBit ERP and your upcoming website launch, choose
+              either the <strong className="text-white">Full 6-Module Partner Suite ({formatMoney(4250, currency)})</strong>{" "}
+              or begin cleanly with the <strong className="text-white">Phase-1 Essential Plug-In ({formatMoney(2400, currency)})</strong>.
             </p>
           </div>
 
-          {/* Two Entry Packages Side by Side */}
           <div className="mt-9 grid lg:grid-cols-2 gap-6 matrix-print-section">
             {ENTRY_PACKAGES.map((pkg, idx) => (
               <div
@@ -691,17 +743,16 @@ export default function MatrixProposal() {
             ))}
           </div>
 
-          {/* Transparent Line-by-Line Module Schedule */}
           <div className="mt-9 rounded-lg border border-[#36332F] bg-[#252320] overflow-hidden matrix-print-section">
             <div className="px-5 py-3.5 border-b border-[#36332F] flex flex-wrap items-center justify-between gap-2 bg-[#2B2824]">
               <div className="flex items-center gap-2">
                 <FileText className="w-4 h-4 text-[#4AA485]" />
                 <span className="matrix-mono text-[11px] tracking-[0.14em] uppercase text-[#F5F2EC]">
-                  LINE-BY-LINE MODULE BREAKDOWN
+                  TRANSPARENT LINE-BY-LINE COST ALLOCATION
                 </span>
               </div>
               <span className="matrix-mono text-[10px] text-[#9E978B]">
-                TOTAL STANDALONE {formatMoney(standaloneTotalUsd, currency)} → PARTNER RATE{" "}
+                STANDALONE {formatMoney(standaloneTotalUsd, currency)} → CONSOLIDATED{" "}
                 {formatMoney(partnerTotalUsd, currency)}
               </span>
             </div>
@@ -731,7 +782,7 @@ export default function MatrixProposal() {
 
                   <div className="lg:col-span-4 text-xs leading-relaxed text-[#B2ABA0]">
                     <span className="matrix-mono text-[10px] uppercase tracking-[0.12em] text-[#8D867B] block mb-0.5">
-                      Value Justification
+                      Operational Purpose
                     </span>
                     {item.whyThisPrice}
                   </div>
@@ -749,15 +800,14 @@ export default function MatrixProposal() {
             </div>
           </div>
 
-          {/* Monthly Ongoing Support (Revised: $390 Lean vs $590 Full + 2,000 Mins) */}
           <div className="mt-8 rounded-lg border border-[#3E3A35] bg-[#252320] p-6 sm:p-7 matrix-print-section">
             <div className="flex flex-wrap items-center justify-between gap-3 mb-5 pb-4 border-b border-[#36332E]">
               <div>
                 <div className="matrix-mono text-[10px] tracking-[0.16em] uppercase text-[#9BE2C7]">
-                  ONGOING MONTHLY SUPPORT · BEGINS ONLY AFTER GO-LIVE (MONTH 1 FREE ON FULL BUILD)
+                  MONTHLY OPERATIONS · BEGINS ONLY AFTER LIVE LAUNCH (MONTH 1 INCLUDED FREE IN FULL BUILD)
                 </div>
                 <div className="text-xs text-[#A39B8F] mt-1">
-                  Month-to-month flexibility — adjust plan size or pause anytime with 30-day notice.
+                  Month-to-month terms — adjust or cancel anytime with 30-day written notice.
                 </div>
               </div>
               <div className="matrix-no-print inline-flex rounded border border-[#45413B] p-0.5 text-[11px] matrix-mono">
@@ -815,25 +865,27 @@ export default function MatrixProposal() {
             ))}
           </div>
 
-          {/* 5-Step Process Stepper */}
-          <div className="mt-12 pt-10 border-t border-[#34312C] matrix-print-section">
-            <div className="matrix-mono text-[10.5px] tracking-[0.2em] uppercase text-[#9E978B] text-center mb-6">
-              NEXT STEPS · FROM AGREEMENT TO LIVE FIRSTBIT FLOW
+          {/* Clear Mutual Action Plan (Exact What Happens Next Table) */}
+          <div className="mt-10 rounded-lg border border-[#36332F] bg-[#252320] overflow-hidden matrix-print-section">
+            <div className="px-5 py-3.5 border-b border-[#36332F] bg-[#2B2824]">
+              <span className="matrix-mono text-[11px] tracking-[0.16em] uppercase text-[#D6B484]">
+                MUTUAL ACTION PLAN · EXACT NEXT STEPS AFTER APPROVAL
+              </span>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-5 gap-4">
-              {TIMELINE_STEPS.map((st, index) => (
-                <div key={st.step} className="relative pt-3 border-t border-[#4B463F]">
-                  <span className="matrix-mono text-[11px] font-semibold text-[#D6B484]">
-                    {st.step}
-                  </span>
-                  <div className="matrix-mono text-[10.5px] tracking-[0.12em] uppercase text-white mt-1">
-                    {st.label}
+            <div className="divide-y divide-[#34312C]">
+              {MUTUAL_ACTION_PLAN.map((row) => (
+                <div key={row.step} className="px-5 py-3.5 grid md:grid-cols-12 gap-3 items-center text-xs">
+                  <div className="md:col-span-3 flex items-center gap-2.5">
+                    <span className="matrix-mono text-[11px] font-semibold text-[#D6B484]">
+                      {row.step}
+                    </span>
+                    <span className="font-semibold text-white">{row.phase}</span>
                   </div>
-                  <div className="text-xs text-[#9BE2C7] mt-1">{st.timing}</div>
-                  <div className="text-xs text-[#A39B8F] mt-0.5">{st.note}</div>
-                  {index < TIMELINE_STEPS.length - 1 && (
-                    <span className="hidden sm:block absolute -top-1.5 right-0 w-2.5 h-2.5 rounded-full bg-[#36332F] border border-[#D6B484]" />
-                  )}
+                  <div className="md:col-span-2 matrix-mono text-[#9BE2C7]">{row.timing}</div>
+                  <div className="md:col-span-3 text-[#C7C0B5]">
+                    Owners: {row.matrixOwner} / {row.ojasgridOwner}
+                  </div>
+                  <div className="md:col-span-4 text-[#EDEAE4]">{row.outcome}</div>
                 </div>
               ))}
             </div>
@@ -841,18 +893,18 @@ export default function MatrixProposal() {
         </div>
       </motion.section>
 
-      {/* Footer CTA Band (#F5F2EC Limestone) */}
-      <footer className="bg-[#F5F2EC] border-t border-[#DED8CC]">
+      {/* Co-Branded Footer (#F5F2EC) */}
+      <footer className="bg-[#F5F2EC] border-t border-[#DED8CC] matrix-print-section">
         <div className="max-w-[1160px] mx-auto px-5 sm:px-8 py-12 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div>
             <div className="flex items-center gap-3 mb-2">
               <ShieldCheck className="w-5 h-5 text-[#023A51]" />
               <span className="matrix-mono text-[11px] tracking-[0.16em] uppercase text-[#023A51]">
-                PREPARED FOR MATRIX MANAGEMENT EVALUATION
+                READY FOR MATRIX MANAGEMENT REVIEW
               </span>
             </div>
             <h3 className="matrix-serif text-3xl text-[#191F1E]">
-              Start with Phase-1 ($1,200 kickoff) or lock the Full Q1 Partner Suite.
+              Start Phase-1 at {formatMoney(1200, currency)} kickoff or lock the Full Suite today.
             </h3>
             <div className="mt-3 flex flex-wrap items-center gap-4 text-sm text-[#4F5856]">
               <OjasGridMark tone="dark" />
@@ -875,14 +927,14 @@ export default function MatrixProposal() {
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded border border-[#BDB6A8] bg-white text-sm font-medium text-[#191F1E] hover:border-[#191F1E] transition-colors"
             >
               <Printer className="w-4 h-4" />
-              Save Co-Branded PDF
+              Save Full Co-Branded PDF
             </button>
             <Link
               to="/matrix"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-[#023A51] text-white text-sm font-semibold hover:bg-[#01293B] transition-colors"
             >
               <Layers className="w-4 h-4" />
-              Open Matrix Demo
+              Open Matrix Demo &amp; Portfolio
               <ArrowUpRight className="w-4 h-4" />
             </Link>
             <Link
@@ -890,7 +942,7 @@ export default function MatrixProposal() {
               className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded bg-[#E6F4FA] text-[#023A51] text-xs font-semibold hover:bg-[#D4ECF7] transition-colors"
             >
               <PhoneCall className="w-3.5 h-3.5" />
-              Call Desk Preview
+              Call Desk Demo
             </Link>
           </div>
         </div>

@@ -1,8 +1,9 @@
-// Verified facts & structured commercial scope for Matrix Building Waterproofing Fixing LLC
+// Verified facts, authentic assets & structured commercial scope for Matrix Building Waterproofing Fixing LLC
 
 export const MATRIX_ASSETS = {
   logoBlack: "/matrix/logo-black.webp",
   logoWhite: "/matrix/logo-white.png",
+  heroImg: "/matrix/projects/matrix-project-hero.jpg",
   websiteUrl: "https://matrixbldg.com/",
   firstBitCaseStudyUrl:
     "https://firstbit.ae/blog/case-studies/how-firstbit-erp-enabled-making-vital-decisions-on-time-at-matrix/",
@@ -14,33 +15,82 @@ export const MATRIX_COMPANY = {
   established: "2015",
   hq: "Dubai, UAE",
   address: "Office No. 203, Dar Al Wuhaidiya, Near Mamzar Centre, Dubai",
+  ajmanAddress: "The Black Square, Al Rashideya 1, Ajman",
   employeeRange: "11–50 specialists",
   contactName: "Majid Mohammed",
   contactTitle: "Business Development Manager",
   contactEmail: "majid@matrixbldg.com",
   contactMobile: "+971 50 443 1774",
+  publicPhones: ["+971 50 443 1774", "+971 56 144 3960", "+971 50 768 1780"],
+  publicEmail: "info@matrixbldg.com",
   directorName: "Shiyad Rasheed",
   directorTitle: "Director",
-  offices: ["Dubai", "Ajman", "Abu Dhabi", "Dammam", "Oman", "Trivandrum"],
+  offices: ["Dubai", "Ajman", "Abu Dhabi", "Dammam (KSA)", "Oman", "Trivandrum"],
   officeHours: "Mon–Fri 8:00 AM–5:00 PM · Sat 8:00 AM–2:00 PM GST",
   ajmanGbpRating: "4.6★ (39 Google Reviews — Ajman listing)",
   notableClients: [
     "Dubai Customs",
-    "Abu Dhabi Airport Company",
+    "Abu Dhabi Airport Company (ADAC)",
+    "Expo Centre Sharjah",
+    "Bishah Steel Industries (KSA)",
+    "Ajman Free Zone",
     "Jotun",
     "Landmark Group",
-    "Al Ghurair",
-    "Ajman Free Zone",
+    "Al Ghurair Trading",
+    "Abu Dhabi Equestrian Club",
+    "Ajmal Perfume",
     "ATTCO Cargo",
+    "CWT – SML Logistics",
+    "Globelink West Star Shipping",
+    "Hellmann Calipar Healthcare Logistics",
   ],
   erpSystem: "FirstBit ERP",
 };
 
 export const PROPOSAL_METADATA = [
   { label: "PREPARED FOR", value: "Matrix Building Waterproofing Fixing LLC" },
-  { label: "REVIEWED WITH", value: "Majid Mohammed & Management Team" },
-  { label: "WORKS ALONGSIDE", value: "FirstBit ERP + Your Upcoming Website" },
-  { label: "GO-LIVE TARGET", value: "2–4 Weeks · Phased Staging Handover" },
+  { label: "EXECUTIVE REVIEW", value: "Majid Mohammed & Director Shiyad Rasheed" },
+  { label: "EXISTING INFRASTRUCTURE", value: "FirstBit ERP + Queued New Website" },
+  { label: "DEPLOYMENT HORIZON", value: "2–4 Weeks · Phased Staging Sign-Off" },
+];
+
+export const EXECUTIVE_SUMMARY_POINTS = [
+  {
+    title: "The Commercial Gap Today",
+    text: "Matrix already wins marquee projects across UAE and Saudi Arabia, yet incoming web enquiries hit zero structured qualification forms, pending FirstBit quotes depend on manual callbacks, and peak-season calls interrupt BD and estimating staff.",
+  },
+  {
+    title: "The Layered Plug-In Solution",
+    text: "Without replacing your upcoming website, FirstBit ERP, or in-house marketing team, we add an interactive Cool-Roof/surface estimator, 7-step FirstBit sync with strategic client protection, Day 3/7/14 quotation email recovery, and busy-hour call handling.",
+  },
+  {
+    title: "Defensible Financial Payback",
+    text: "At typical UAE industrial waterproofing contract values, converting or recovering just one mid-size warehouse job per quarter more than covers the entire Phase-1 build ($2,400 USD) or Full Partner Suite ($4,250 USD).",
+  },
+];
+
+export const ROI_SENSITIVITY_SCENARIOS = [
+  {
+    scenario: "Conservative Recovery",
+    cadence: "1 recovered/new job per quarter",
+    assumedJobBand: "55,000 AED (~$15,000 USD) job",
+    quarterlyImpact: "+55,000 AED revenue impact",
+    paybackSummary: "Phase-1 ($8,815 AED) recouped ~6x on a single saved quote.",
+  },
+  {
+    scenario: "Expected Operational Run-Rate",
+    cadence: "1 additional commercial project / month",
+    assumedJobBand: "85,000 AED (~$23,145 USD) avg",
+    quarterlyImpact: "+255,000 AED quarterly pipeline",
+    paybackSummary: "Full Suite + Monthly Ops remains < 7% of recovered value.",
+  },
+  {
+    scenario: "Peak Summer / Free-Zone Scale",
+    cadence: "2–3 larger warehouse / plant contracts / qtr",
+    assumedJobBand: "150,000+ AED multi-bay scope",
+    quarterlyImpact: "+300,000 to +450,000 AED potential",
+    paybackSummary: "Compounded by automated GCC outreach & multi-portal tenders.",
+  },
 ];
 
 export interface DiagnosticCard {
@@ -57,27 +107,27 @@ export const AUDIT_BASELINE_CARDS: DiagnosticCard[] = [
     tag: "ENQUIRY CAPTURE",
     headline: "Direct Calls Instead of Project Briefs",
     finding:
-      "On the current inspection page (/contact-free-roof-inspection/), visitors do not have a structured sizing form and mostly dial +971 50 443 1774 directly.",
+      "On the public inspection route (/contact-free-roof-inspection/), visitors currently see zero structured qualification forms and default to calling +971 50 443 1774 directly.",
     commercialImpact:
-      "Estimators spend call time asking basic roof area and city questions instead of walking straight into qualified inspections.",
+      "BD leadership fields basic area, city, and substrate questions mid-meeting instead of stepping straight into scoped commercial estimates.",
   },
   {
     index: "02",
-    tag: "MOBILE SITE SPEED",
-    headline: "Heavy Legacy Pages on Mobile",
+    tag: "MOBILE SITE EXPERIENCE",
+    headline: "Heavy Legacy Pages During Site Visits",
     finding:
-      "The current WordPress site loads heavy layout scripts and images (~553 KB markup) for facility engineers browsing on-site — which is why launching your prepared new website makes strong sense.",
+      "The older public WordPress site serves heavy markup (~553 KB HTML, 36 script calls, 53 images) on mobile connections — validating your decision to launch a newer website.",
     commercialImpact:
-      "Our calculator and intake flow plug neatly into your upcoming website so mobile visitors convert smoothly without redesigning anything.",
+      "Our lightweight calculator and inspection flow embed cleanly into your upcoming site launch so mobile facility buyers qualify themselves in 60 seconds.",
   },
   {
     index: "03",
     tag: "QUOTATION & FIRSTBIT LOOP",
-    headline: "Manual Chasing During Peak Season",
+    headline: "Open Proposals Waiting on Manual Chasing",
     finding:
-      "FirstBit ERP already tracks projects and accounts well, yet pending quotations still depend on manual team follow-up during busy weather and project windows.",
+      "FirstBit ERP already manages accounting, inventory, and project margins effectively, yet pending quotations still depend on manual follow-ups during peak seasonal demand.",
     commercialImpact:
-      "Sending clean enquiries straight into FirstBit — after checking existing clients like Jotun or Al Ghurair — lets polite email check-ins recover open quotes automatically.",
+      "Every week an open quote goes un-nudged risks a stalled budget or competitor award. Automated Day 3/7/14 check-ins recover dormant deals silently.",
   },
 ];
 
@@ -102,12 +152,12 @@ export const SYSTEM_PILLARS: SystemPillar[] = [
     title: "Cool-Roof Savings Calculator & Two-Step Inspection Form",
     audienceNeed: "Drops neatly onto your upcoming website — zero rebuild required.",
     summary:
-      "Gives facility managers an instant m² project range and annual cooling savings estimate, then captures building type, city, and preferred inspection slot in two quick steps.",
+      "Gives facility managers an instant m² project band and annual HVAC relief estimate backed by Matrix's thermal data, then captures city, roof substrate, and visit window in two simple steps.",
     deliverables: [
-      "Cool Roof, Metal, Concrete, Thermal & Flooring estimator (m² / sq.ft, AED / USD)",
-      "Annual cooling cost reduction estimate calibrated to UAE warehouse slabs",
-      "Two-step inspection request capturing city, substrate, and urgency",
-      "On-page technical Q&A guide trained solely on Matrix services",
+      "Cool Roof, Metal, Concrete, Exterior Heat Insulation & Epoxy Flooring estimator (m² / sq.ft, AED / USD)",
+      "Annual cooling cost offset framing calibrated for UAE warehouse roofs",
+      "Two-step inspection form capturing building name, city, area, and timing",
+      "Embedded Matrix service guide answering common warranty and non-shutdown questions",
     ],
     metricLabel: "Enquiry Details Captured",
     metricValue: "City, m², Substrate & Urgency",
@@ -117,17 +167,17 @@ export const SYSTEM_PILLARS: SystemPillar[] = [
     id: "firstbit-crm",
     number: "02",
     shortTitle: "FirstBit ERP & CRM Sync",
-    title: "Clean Lead Delivery & Existing Client Protection",
-    audienceNeed: "Works inside FirstBit via supported API, webhook, or scheduled import.",
+    title: "Structured Lead Delivery & Strategic Account Shield",
+    audienceNeed: "Integrates alongside FirstBit via supported API, webhook, or scheduled import.",
     summary:
-      "Every web, outreach, or phone enquiry is formatted, checked against existing Matrix accounts so strategic clients are never cold-pitched, and assigned to the right GCC office.",
+      "Every web, outbound, or phone enquiry is formatted, checked against existing strategic Matrix accounts so existing clients never receive awkward cold pitches, and assigned to the proper GCC office.",
     deliverables: [
-      "Week 1 check of your active FirstBit fields and supported import/API connection",
-      "Existing client protection (flags Dubai Customs, Jotun, Al Ghurair automatically)",
-      "Territory routing across Dubai, Ajman, Abu Dhabi, Dammam, and Oman",
-      "Clear source tracking so management sees what channels produce awarded jobs",
+      "Days 1–3 discovery of active FirstBit fields, quote stages, and IT connector support",
+      "Existing enterprise guard (flags Dubai Customs, ADAC, Jotun, Al Ghurair automatically)",
+      "Branch routing across Dubai, Ajman, Abu Dhabi, Dammam (KSA), and Oman",
+      "Clean campaign attribution showing management which channels close real jobs",
     ],
-    metricLabel: "Pre-Sync Safeguards",
+    metricLabel: "Pre-Sync Validation",
     metricValue: "Duplicate + Territory Check",
     demoTabHint: "crm",
   },
@@ -135,33 +185,33 @@ export const SYSTEM_PILLARS: SystemPillar[] = [
     id: "quote-recovery",
     number: "03",
     shortTitle: "Pending Quote Recovery",
-    title: "Automated Email Follow-Up for Open Proposals",
-    audienceNeed: "Recovers quoted jobs even when sales teams are stretched thin.",
+    title: "Polite Email Follow-Up for Stalled Proposals",
+    audienceNeed: "Follows up quoted facilities consistently without expanding headcount.",
     summary:
-      "For quotations waiting on client approval, polite branded emails check in at Day 3, Day 7, and Day 14 — pausing the moment the client replies.",
+      "For quotations awaiting client approval, clean branded email check-ins go out at Day 3, Day 7, and Day 14 — pausing automatically the moment a customer replies or accepts.",
     deliverables: [
-      "Three-step polite email sequence sharing warranty clarity and site revisit slots",
-      "Weekly summary listing open high-m² quotations needing estimator attention",
-      "Optional past-client periodic inspection reminders before rainy/peak summer months",
-      "Runs cleanly via business email — avoiding messaging app bans",
+      "Three-step technical email sequence covering 10-yr service durability & walkdown slots",
+      "Weekly management digest listing open high-m² proposals ready for closing nudge",
+      "Periodic preventative inspection emails for completed projects before summer/rain peaks",
+      "100% business email delivery — reliable and brand-safe across UAE corporate inboxes",
     ],
-    metricLabel: "Communication Channel",
-    metricValue: "100% Branded Email",
+    metricLabel: "Follow-Up Reliability",
+    metricValue: "Email-Native · Auto-Pause",
     demoTabHint: "recovery",
   },
   {
     id: "voice-reception",
     number: "04",
     shortTitle: "Peak-Season Call Desk",
-    title: "Busy & After-Hours Call Handling (2,000 Mins/Mo Capacity)",
-    audienceNeed: "Stops live calls interrupting quotation work or client meetings.",
+    title: "Busy & After-Hours Call Coverage (2,000 Mins/Mo Capacity)",
+    audienceNeed: "Stops unscreened incoming rings from breaking estimation and client meetings.",
     summary:
-      "When your primary lines are busy or after hours, a trained business voice desk answers politely, notes warehouse size and leak city, and emails an instant summary plus CRM log.",
+      "When primary lines are busy or missed after hours, a trained business voice desk answers callers in clear business English, collects facility city and leak scope, and dispatches instant email + CRM logs.",
     deliverables: [
-      "Natural business English call flow capturing caller name, city, area, and urgency",
-      "Instant summary email and CRM note sent straight to Dubai or Ajman estimators",
-      "Forwards strictly on busy / missed rings — your main numbers stay unchanged",
-      "Generous 2,000 managed minutes/month capacity on Full Ops (up to ~1,000 calls)",
+      "Clear business script collecting caller name, free zone/city, m² scope, and leak urgency",
+      "Immediate summary email and FirstBit task note routed to Dubai, Ajman, or KSA reps",
+      "Forwards strictly on busy or missed rings — existing company numbers stay untouched",
+      "2,000 managed minutes/month capacity on Full Ops (up to ~1,000 overflow calls monthly)",
     ],
     metricLabel: "Monthly Capacity",
     metricValue: "2,000 Managed Minutes",
@@ -170,37 +220,37 @@ export const SYSTEM_PILLARS: SystemPillar[] = [
   {
     id: "buyer-acquisition",
     number: "05",
-    shortTitle: "GCC Buyer Outreach",
-    title: "Targeted Warehouse & Industrial Decision-Maker Pipeline",
-    audienceNeed: "Reaches logistics parks, cold storage, malls & FM heads across UAE/KSA.",
+    shortTitle: "GCC Buyer & Tender Radar",
+    title: "Warehouse Outreach & Regional Vendor Portal Tracking",
+    audienceNeed: "Reaches logistics operators, cold storage, and FM procurement teams across GCC.",
     summary:
-      "Sends tailored B2B introductions on separate warmed domains while monitoring public procurement and free-zone tender channels like Jafza, Imdaad, and Dubai eSupply.",
+      "Pairs decision-maker email outreach on dedicated secondary domains with organized monitoring across UAE and Saudi industrial tender/vendor portals.",
     deliverables: [
-      "Verified facility, operations, and procurement contacts (150–200 firms/month)",
-      "Dedicated sending domains so @matrixbldg.com stays completely protected",
-      "Structured tender & vendor registration tracking (Jafza, Imdaad, eSupply, Abu Dhabi)",
-      "Only confirmed, qualified buyer replies are forwarded into FirstBit",
+      "Researched facility, HSE, and procurement heads (150–200 GCC accounts/month)",
+      "Secondary warmed domains keeping primary @matrixbldg.com deliverability safe",
+      "Structured tender watchlist across Jafza, Dubai eSupply, Imdaad, Aldar, Emaar, Modon & Etimad",
+      "Only qualified commercial requirements move cleanly into FirstBit",
     ],
-    metricLabel: "Target Regions",
-    metricValue: "UAE, KSA & Oman Industrial",
-    demoTabHint: "crm",
+    metricLabel: "Monitored Portals",
+    metricValue: "7 Major UAE & KSA Portals",
+    demoTabHint: "recovery",
   },
   {
     id: "seo-reviews",
     number: "06",
     shortTitle: "Regional Search & Reviews",
-    title: "Multi-City Google Search & Verified Review Loop",
-    audienceNeed: "Supports your existing marketing team across every branch.",
+    title: "Multi-City Search Checklist & Verified Google Reviews",
+    audienceNeed: "Supports your existing marketing team across every branch office.",
     summary:
-      "Extends Ajman's 4.6★ (39 reviews) trust into Dubai, Abu Dhabi, and Dammam via search visibility checklists and automatic post-handover Google review invites.",
+      "Replicates Ajman's strong 4.6★ (39 reviews) local credibility into Dubai, Abu Dhabi, and Dammam via search visibility checklists and post-handover Google review invitations.",
     deliverables: [
-      "Automated Google Business review email requests after project sign-off",
-      "High-intent industrial keyword list shared with your marketing team",
-      "Branch contact & footer accuracy check across UAE, Dammam & Oman pages",
-      "Search and AI-answer visibility improvements without touching ad ownership",
+      "Automated Google Business review email requests triggered after signed project handover",
+      "Commercial keyword & industrial service-page roadmap for your digital marketing team",
+      "Office address & branch phone consistency review across UAE, Dammam & Oman",
+      "Local search and AI-search answer readiness without replacing existing agency retainers",
     ],
-    metricLabel: "GCC Hubs Covered",
-    metricValue: "5 Regional Branches",
+    metricLabel: "GCC Offices Supported",
+    metricValue: "Dubai, Ajman, AD, KSA, Oman",
     demoTabHint: "calculator",
   },
 ];
@@ -218,24 +268,24 @@ export interface PricingLineItem {
 export const PRICING_LINE_ITEMS: PricingLineItem[] = [
   {
     code: "M-01",
-    module: "Cool-Roof Calculator, Enquiry Form & Technical Guide",
+    module: "Cool-Roof Calculator, Enquiry Form & Service Guide",
     standaloneUsd: 1350,
     bundledAllocationUsd: 750,
     whatItCovers:
-      "Commercial m² surface & HVAC cooling savings calculator (AED/USD), two-step inspection request form, and on-page Q&A guide added cleanly onto your upcoming site.",
+      "Commercial m² surface & HVAC relief estimator (AED/USD), two-step inspection form, and Matrix service Q&A guide added cleanly onto your upcoming site.",
     whyThisPrice:
-      "Custom calibrated to Matrix's 5 core systems; captures missing project briefs before visitors leave your site.",
+      "Tailored to all 5 Matrix waterproofing/flooring systems so website visitors qualify themselves before calling.",
     inPhaseOne: true,
   },
   {
     code: "M-02",
-    module: "FirstBit ERP / CRM Lead Sync & Duplicate Client Shield",
+    module: "FirstBit ERP / CRM Lead Sync & Duplicate Shield",
     standaloneUsd: 1950,
     bundledAllocationUsd: 1100,
     whatItCovers:
-      "Technical field check inside FirstBit, automated lead sync connector, duplicate protection for existing strategic clients, and branch routing across Dubai, Ajman, Abu Dhabi, Dammam & Oman.",
+      "Technical field check inside FirstBit, automated sync connector, existing account duplicate guard (Dubai Customs, ADAC, Jotun, Al Ghurair), and GCC branch routing.",
     whyThisPrice:
-      "Saves estimators manual entry work and protects existing client relationships like Dubai Customs, Jotun, and Al Ghurair.",
+      "Removes manual estimator data entry while safeguarding strategic corporate client histories inside FirstBit.",
     inPhaseOne: true,
   },
   {
@@ -244,20 +294,20 @@ export const PRICING_LINE_ITEMS: PricingLineItem[] = [
     standaloneUsd: 1050,
     bundledAllocationUsd: 550,
     whatItCovers:
-      "Polite Day 3, Day 7, and Day 14 email check-ins for quoted jobs awaiting approval, plus a weekly high-value quote priority digest.",
+      "Polite Day 3, Day 7, and Day 14 email check-ins for quoted jobs awaiting decision, plus a weekly executive summary of high-value open proposals.",
     whyThisPrice:
-      "Turns already-quoted opportunities into closed contracts without hiring additional follow-up staff.",
+      "Converts existing already-estimated pipeline without hiring extra inside-sales follow-up staff.",
     inPhaseOne: true,
   },
   {
     code: "M-04",
-    module: "GCC Commercial Buyer Outreach & Tender Tracking",
+    module: "GCC Buyer Outreach & 7-Portal Tender Watchlist",
     standaloneUsd: 1450,
     bundledAllocationUsd: 800,
     whatItCovers:
-      "Separate warmed sending domains, initial UAE/KSA warehouse decision-maker campaign, and setup of Imdaad / Jafza / eSupply tender watchlist.",
+      "Secondary warmed outreach domains, initial UAE/KSA warehouse decision-maker campaign, and setup of Jafza, eSupply, Imdaad, Aldar, Emaar, Modon & Etimad monitoring.",
     whyThisPrice:
-      "Builds steady industrial enquiry flow alongside your marketing team while shielding your primary domain.",
+      "Opens recurring industrial pipeline across UAE and Dammam while shielding your main corporate email domain.",
     inPhaseOne: false,
   },
   {
@@ -266,20 +316,20 @@ export const PRICING_LINE_ITEMS: PricingLineItem[] = [
     standaloneUsd: 1250,
     bundledAllocationUsd: 650,
     whatItCovers:
-      "Overflow voice flow on busy/missed lines, warehouse size & leak qualification, instant email summary dispatch, and FirstBit note logging (subject to carrier forwarding check).",
+      "Busy/missed call flow script, scope extraction (city, area, leak urgency), instant summary email dispatch, and FirstBit note sync (subject to carrier check).",
     whyThisPrice:
-      "Heavily discounted inside the full package so urgent commercial enquiries never go unanswered during meetings.",
+      "Bundled below half standalone cost so peak-season calls during meetings capture real job specs cleanly.",
     inPhaseOne: false,
   },
   {
     code: "M-06",
-    module: "Regional GCC Search Checklist & Review Automation",
+    module: "Regional Search Checklist & Google Review Loop",
     standaloneUsd: 750,
     bundledAllocationUsd: 400,
     whatItCovers:
-      "Post-project Google review email invitations, multi-city keyword pack for your marketing team, and branch listing alignment.",
+      "Automated post-completion Google review invitations, regional keyword roadmap for your marketing team, and branch profile alignment.",
     whyThisPrice:
-      "Replicates Ajman's strong review reputation across Dubai, Abu Dhabi, and Dammam.",
+      "Multiplies your Ajman 4.6★ trust signal across Dubai, Abu Dhabi, and Saudi searches.",
     inPhaseOne: false,
   },
 ];
@@ -288,31 +338,31 @@ export const ENTRY_PACKAGES = [
   {
     id: "full-partner",
     name: "Full 6-Module Partner Package",
-    badge: "BEST VALUE · Q1 LAUNCH RATE (-45%)",
+    badge: "RECOMMENDED · Q1 FOUNDING PARTNER RATE (-45%)",
     anchorUsd: 7800,
     priceUsd: 4250,
     splitNote: "$2,125 USD kickoff + $2,125 USD on staging approval",
-    bonusNote: "Includes First 30 Days Operations & 2,000 Voice Mins FREE ($590 value)",
+    bonusNote: "Includes First 30 Days Full Support + 2,000 Peak Call Mins FREE ($590 value)",
     highlights: [
-      "All 6 modules (M-01 to M-06) built end-to-end",
-      "Calculator + FirstBit Sync + Quote Recovery",
-      "GCC Warehouse Outreach + Peak Call Desk + Review Loop",
-      "Zero monthly fee during your first 30 live days",
+      "Complete 6-module suite (M-01 to M-06) built end-to-end",
+      "Calculator + FirstBit ERP Sync + Day 3/7/14 Quote Recovery",
+      "GCC Warehouse Outreach + 7 Tender Portals + Peak Call Desk + Review Loop",
+      "Zero monthly retainer payable during your first 30 live days",
     ],
   },
   {
     id: "phase-one",
     name: "Phase-1 Essential Plug-In",
-    badge: "FAST LOW-RISK START",
+    badge: "LOW-RISK STARTER OPTION",
     anchorUsd: 4350,
     priceUsd: 2400,
     splitNote: "$1,200 USD kickoff + $1,200 USD on staging approval",
-    bonusNote: "Upgrade anytime to Voice & Outbound by paying only the package difference",
+    bonusNote: "Upgrade anytime to Voice & Full Outreach by paying only the package difference",
     highlights: [
       "Core 3 revenue modules (M-01, M-02, M-03)",
-      "Cool-Roof Calculator & Two-Step Form on your new site",
-      "FirstBit ERP / CRM Sync & Duplicate Client Guard",
-      "Automated Day 3 / 7 / 14 Pending Quote Recovery",
+      "Cool-Roof Calculator & Two-Step Intake added cleanly to your site",
+      "FirstBit ERP / CRM Sync & Strategic Account Duplicate Shield",
+      "Automated Day 3 / 7 / 14 Pending Quote Email Recovery",
     ],
   },
 ];
@@ -322,46 +372,65 @@ export const MONTHLY_PLANS = [
     id: "core-ops",
     name: "Core CRM Sync, Recovery & Buyer Ops",
     monthlyUsd: 390,
-    badge: "LEAN GROWTH PLAN",
+    badge: "LEAN OPERATIONS PLAN",
     summary:
-      "Keeps FirstBit lead routing running cleanly, runs Day 3/7/14 quote recovery, and adds 150–200 verified GCC facility contacts monthly.",
+      "Maintains daily FirstBit sync, runs Day 3/7/14 quotation recovery, and researches 150–200 verified GCC warehouse/industrial accounts monthly.",
     breakdown: [
       {
-        label: "FirstBit Integration Monitoring, Cloud Hosting & Support",
+        label: "FirstBit Integration Uptime, Hosting & Engineering Support",
         cost: "$130",
         why: "Keeps enquiry forms, server uptime, and CRM lead sync dependable daily.",
       },
       {
         label: "GCC Facility Prospect Research & B2B Email Outreach",
         cost: "$160",
-        why: "Researches 150–200 warehouse/industrial decision makers monthly and protects email delivery.",
+        why: "Compiles 150–200 verified UAE/KSA facility contacts monthly and manages sender health.",
       },
       {
-        label: "Quote Recovery, Review Workflows & Monthly Summary",
+        label: "Quote Recovery, Google Review Automation & Reporting",
         cost: "$100",
-        why: "Runs stalled proposal follow-ups, review requests, and monthly optimization.",
+        why: "Runs open proposal follow-ups, review emails, and monthly lead source summary.",
       },
     ],
   },
   {
     id: "full-voice",
-    name: "Full Growth + Peak Call Desk (2,000 Mins/Mo)",
+    name: "Full Suite + Peak Call Desk (2,000 Mins/Mo)",
     monthlyUsd: 590,
-    badge: "COMPLETE COVERAGE · FIRST MONTH INCLUDED IN FULL BUILD",
+    badge: "COMPLETE COVERAGE · FIRST 30 DAYS INCLUDED FREE ON FULL BUILD",
     summary:
-      "Everything in Core Growth PLUS 2,000 managed overflow call minutes/month (~1,000 calls) during busy hours and meetings.",
+      "Everything in Core Ops PLUS 2,000 managed overflow voice minutes/month (~1,000 busy/after-hours calls handled cleanly).",
     breakdown: [
       {
-        label: "All Core CRM Sync, Recovery & GCC Buyer Operations",
+        label: "All Core CRM Sync, Quote Recovery & GCC Buyer Operations",
         cost: "$390",
-        why: "Full lead capture, FirstBit sync, buyer outreach, and quote recovery.",
+        why: "Full lead capture, FirstBit sync, buyer outreach, tender checks, and quote recovery.",
       },
       {
-        label: "Peak Call Desk Orchestration + 2,000 Managed UAE Minutes/Mo",
+        label: "Peak Call Desk Handling + 2,000 Managed Overflow Minutes/Mo",
         cost: "$200",
-        why: "Covers ~1,000 two-minute overflow calls monthly with instant email + CRM logs (strict 2,000-min cap prevents surprise bills).",
+        why: "Covers ~1,000 two-minute overflow calls monthly with email & CRM notes (capped cleanly at 2,000 mins to avoid surprise telecom overages).",
       },
     ],
+  },
+];
+
+export const RISK_GOVERNANCE_ITEMS = [
+  {
+    label: "100% Matrix Asset Ownership",
+    detail: "Every form, domain, workflow configuration, and FirstBit customer record remains strictly owned by Matrix from Day 1.",
+  },
+  {
+    label: "Zero Infrastructure Replacement",
+    detail: "FirstBit ERP, your upcoming website launch, existing phone lines, and your marketing team stay untouched.",
+  },
+  {
+    label: "Staging Approval Gate Before Go-Live",
+    detail: "Second 50% build milestone releases only after Matrix validates the working staging calculator and test CRM sync.",
+  },
+  {
+    label: "Transparent Third-Party Boundaries",
+    detail: "Ad spend stays under your team; UAE telecom DID/forwarding charges (if required by Etisalat/du) pass through strictly at carrier cost.",
   },
 ];
 
@@ -369,49 +438,84 @@ export const FIRSTBIT_PIPELINE_STEPS = [
   {
     step: "01",
     title: "Enquiry Captured",
-    detail: "Collects facility details from Calculator, Inspection Form, Outbound Reply, or Call Desk.",
+    detail: "Collects facility specs from Calculator, Inspection Form, Outbound Reply, or Call Desk.",
   },
   {
     step: "02",
-    title: "Project Specs Organized",
-    detail: "Extracts building type, roof area (m²), service needed, city, and timeline cleanly.",
+    title: "Project Brief Structured",
+    detail: "Standardizes building type, roof area (m²), system category, city, and timeline.",
   },
   {
     step: "03",
     title: "Commercial Priority Check",
-    detail: "Separates large warehouse, factory, and podium RFQs from small repair requests.",
+    detail: "Flags large industrial, cold-storage, and podium tenders ahead of routine small fixes.",
   },
   {
     step: "04",
-    title: "Existing Client Shield",
-    detail: "Checks active accounts so strategic clients route cleanly without awkward duplicate entries.",
+    title: "Strategic Client Shield",
+    detail: "Checks active client list so strategic accounts route directly to their relationship lead.",
   },
   {
     step: "05",
     title: "Sync to FirstBit CRM / ERP",
-    detail: "Delivers clean record via supported FirstBit API, webhook, or approved import format.",
+    detail: "Pushes clean structured entry via FirstBit API, webhook bridge, or approved import format.",
   },
   {
     step: "06",
     title: "GCC Office Assignment",
-    detail: "Notifies the exact regional desk across Dubai, Ajman, Abu Dhabi, Dammam, or Oman.",
+    detail: "Notifies regional estimator desks in Dubai, Ajman, Abu Dhabi, Dammam, or Oman.",
   },
   {
     step: "07",
     title: "Pending Quote Check-Ins",
-    detail: "Starts polite Day 3/7/14 follow-up emails until quote status moves forward.",
+    detail: "Starts polite Day 3/7/14 follow-up emails until quote status moves to Awarded or Closed.",
   },
 ];
 
-export const TIMELINE_STEPS = [
-  { step: "01", label: "SCOPE CONFIRMATION", timing: "Today", note: "Choose Full Suite or Phase-1" },
-  { step: "02", label: "FIRSTBIT CHECK", timing: "Days 1–3", note: "Confirm CRM fields & kickoff" },
-  { step: "03", label: "BUILD & CONNECT", timing: "Days 4–12", note: "Calculator, forms & workflows" },
-  { step: "04", label: "STAGING SIGN-OFF", timing: "Week 2–3", note: "Live test & remaining milestone" },
-  { step: "05", label: "GO-LIVE & RECOVERY", timing: "Week 3–4", note: "Active alongside new website" },
+export const MUTUAL_ACTION_PLAN = [
+  {
+    step: "01",
+    phase: "Scope & Option Sign-Off",
+    timing: "Today",
+    matrixOwner: "Majid / Director Shiyad",
+    ojasgridOwner: "OjasGrid Delivery Lead",
+    outcome: "Confirm Full Partner Package ($4,250) or Phase-1 ($2,400) & kickoff milestone.",
+  },
+  {
+    step: "02",
+    phase: "FirstBit & Telecom Discovery",
+    timing: "Days 1–3",
+    matrixOwner: "IT / FirstBit Admin",
+    ojasgridOwner: "Integration Engineer",
+    outcome: "Confirm FirstBit fields, import/API path, new site staging access, and forwarding check.",
+  },
+  {
+    step: "03",
+    phase: "Calculator, Recovery & CRM Build",
+    timing: "Days 4–12",
+    matrixOwner: "Domain / Logo Assets",
+    ojasgridOwner: "Full Technical Build",
+    outcome: "Configure calculator, 2-step form, quote follow-up sequence & test CRM mapping.",
+  },
+  {
+    step: "04",
+    phase: "Staging Walkdown & Approval",
+    timing: "Week 2–3",
+    matrixOwner: "Majid & Sales Estimators",
+    ojasgridOwner: "Live QA & Adjustments",
+    outcome: "Run live test leads into FirstBit staging; release remaining 50% milestone on approval.",
+  },
+  {
+    step: "05",
+    phase: "Production Launch & Handoff",
+    timing: "Week 3–4",
+    matrixOwner: "Marketing & Estimators",
+    ojasgridOwner: "Go-Live + Month 1 Ops",
+    outcome: "Embed on new site, launch GCC outreach/portal radar, activate quote recovery.",
+  },
 ];
 
-// Demo data & calculator calibration (Clearly marked Illustrative Estimate)
+// Full Authentic Service Catalog & Calculator Specs
 export interface MatrixServiceSpec {
   id: string;
   name: string;
@@ -422,6 +526,7 @@ export interface MatrixServiceSpec {
   surfaceTempDropC: string;
   durabilityNote: string;
   idealFor: string;
+  technicalHighlights: string[];
 }
 
 export const MATRIX_SERVICE_SPECS: MatrixServiceSpec[] = [
@@ -432,9 +537,14 @@ export const MATRIX_SERVICE_SPECS: MatrixServiceSpec[] = [
     ratePerSqmLowUsd: 9.5,
     ratePerSqmHighUsd: 15.0,
     coolingKwhPerSqmYear: 18.5,
-    surfaceTempDropC: "12–16 °C Peak Roof Reduction",
-    durabilityNote: "High solar reflectance coat engineered for GCC summers",
-    idealFor: "Logistics warehouses, cold storage & factories lowering AC load",
+    surfaceTempDropC: "Up to 24.9 °C FLIR Contrast (63° → 38.1°)",
+    durabilityNote: "Eco-friendly seamless liquid coat combining waterproofing & thermal reflection",
+    idealFor: "Logistics warehouses, cold storage & factories lowering AC load (up to 10-yr warranty)",
+    technicalHighlights: [
+      "Seamless elastomeric liquid application without stopping indoor operations",
+      "Supports solar panel efficiency by reducing roof ambient temperatures",
+      "Eliminates ponding-water micro-leaks across large flat warehouse decks",
+    ],
   },
   {
     id: "metal-roof",
@@ -443,9 +553,14 @@ export const MATRIX_SERVICE_SPECS: MatrixServiceSpec[] = [
     ratePerSqmLowUsd: 11.0,
     ratePerSqmHighUsd: 18.0,
     coolingKwhPerSqmYear: 14.2,
-    surfaceTempDropC: "9–13 °C Thermal Shift",
-    durabilityNote: "Elastomeric seam sealing & corrosion shield (10-yr service design)",
-    idealFor: "Steel sheds, free-zone depots, hangars & leak-prone seams",
+    surfaceTempDropC: "9–14 °C Thermal & Corrosion Shift",
+    durabilityNote: "Fastener encapsulation, lap-seam reinforcement & anti-rust coat (up to 10-yr design)",
+    idealFor: "Corrugated steel sheds, airport hangars, free-zone depots & storm-leak bays",
+    technicalHighlights: [
+      "Seals thermal expansion movement around screw fasteners & ridge laps",
+      "Anti-corrosive primer prevents humidity deterioration in Dubai/Jafza/Dammam",
+      "Saves costly sheet replacement while extending roof asset life",
+    ],
   },
   {
     id: "concrete-roof",
@@ -454,31 +569,112 @@ export const MATRIX_SERVICE_SPECS: MatrixServiceSpec[] = [
     ratePerSqmLowUsd: 12.5,
     ratePerSqmHighUsd: 21.0,
     coolingKwhPerSqmYear: 10.5,
-    surfaceTempDropC: "7–10 °C Slab Load Drop",
-    durabilityNote: "Seamless membrane over RCC slabs & parapet joints",
-    idealFor: "Commercial towers, malls, staff quarters & podium decks",
+    surfaceTempDropC: "7–11 °C Slab Heat Reduction",
+    durabilityNote: "Flexible seamless membrane over RCC roofs, expansion joints & parapets",
+    idealFor: "Commercial towers, retail podiums, equestrian pavilions & staff blocks",
+    technicalHighlights: [
+      "Bridges hairline shrinkage cracks across exposed GCC concrete slabs",
+      "UV-stable top finish resists blistering under summer solar exposure",
+      "Clean detailing around MEP AC plinths and parapet flashings",
+    ],
   },
   {
     id: "heat-insulation",
-    name: "Exterior Wall & Envelope Thermal Insulation",
+    name: "Matrix Cool Exterior Wall & Thermal Envelope",
     shortName: "Heat Insulation",
     ratePerSqmLowUsd: 13.0,
     ratePerSqmHighUsd: 22.0,
     coolingKwhPerSqmYear: 21.0,
-    surfaceTempDropC: "14–18 °C Wall Heat Drop",
-    durabilityNote: "Protective heat barrier cutting chiller & AC run hours",
-    idealFor: "Cold-chain depots, pharma facilities & exposed perimeter walls",
+    surfaceTempDropC: "14–18 °C Perimeter Envelope Drop",
+    durabilityNote: "Breathable solar-reflective wall shield reducing indoor chiller strain",
+    idealFor: "Temperature-controlled depots, pharma warehouses & west-facing facades",
+    technicalHighlights: [
+      "Limits conductive heat gain across exposed blockwork and insulated panels",
+      "Lowers chiller peak afternoon cycling during June–September heatwaves",
+      "Weather-resistant finish designed for coastal Gulf sand & humidity",
+    ],
   },
   {
     id: "epoxy-flooring",
-    name: "Industrial Epoxy & Polyurethane Flooring",
+    name: "Matrix Industrial Epoxy & Polyurethane Flooring",
     shortName: "Flooring System",
     ratePerSqmLowUsd: 16.0,
     ratePerSqmHighUsd: 28.0,
     coolingKwhPerSqmYear: 0,
-    surfaceTempDropC: "Forklift & Chemical Grade",
-    durabilityNote: "Heavy-duty seamless floor system for industrial operations",
-    idealFor: "Manufacturing lines, loading bays, workshops & storage floors",
+    surfaceTempDropC: "Heavy Forklift & Chemical Resistance",
+    durabilityNote: "Dust-free seamless high-build industrial floor coating",
+    idealFor: "Manufacturing lines, automotive bays, food logistics & loading zones",
+    technicalHighlights: [
+      "Withstands pallet jacks, heavy forklift traffic, and oil/chemical spills",
+      "Hygienic seamless joint-free finish with safety bay zoning options",
+      "Rapid cure scheduling planned around plant weekend shutdown windows",
+    ],
+  },
+];
+
+export const PORTFOLIO_SHOWCASE = [
+  {
+    id: "gcc-logistics-cool-roof",
+    title: "GCC Cold-Chain & Logistics Warehouse Overhaul",
+    client: "Ajman Free Zone & Logistics Corridors",
+    location: "Ajman / Dubai, UAE",
+    system: "Matrix Cool Roof + Metal Seam Waterproofing",
+    image: "/matrix/projects/commercial-deck.jpg",
+    summary:
+      "Multi-bay industrial roof waterproofing and seamless solar-reflective heat insulation applied without halting loading bay operations.",
+    proofStat: "Up to 10-Yr Waterproofing Design",
+  },
+  {
+    id: "abu-dhabi-equestrian",
+    title: "Abu Dhabi Equestrian Club",
+    client: "Abu Dhabi Equestrian Club",
+    location: "Abu Dhabi, UAE",
+    system: "Large-Span Corrugated Roof Restoration",
+    image: "/matrix/projects/equestrian-club.jpg",
+    summary:
+      "Full roof weatherproofing and protective coating across expansive structural pavilions under continuous coastal sun.",
+    proofStat: "Complete Seam & Membrane Seal",
+  },
+  {
+    id: "flir-before-after",
+    title: "Live FLIR Thermal Audit Proof (63.0°C → 38.1°C)",
+    client: "Commercial Facility Thermal Inspection",
+    location: "UAE Peak Summer Diagnostics",
+    system: "Matrix Cool Roof vs Uncoated Substrate",
+    image: "/matrix/projects/warehouse-cool-roof.jpg",
+    afterImage: "/matrix/projects/industrial-roof-seal.jpg",
+    summary:
+      "Actual infrared field measurements from matrixbldg.com showing uncoated roof surface hitting 63°C against cooled perimeter readings down to 38.1°C.",
+    proofStat: "24.9 °C Measured Contrast",
+  },
+  {
+    id: "spray-membrane-dome",
+    title: "Heavy-Duty Commercial Roof Application",
+    client: "Aviation, Customs & Expo Grade Spec",
+    location: "Dubai, Sharjah & Dammam (KSA)",
+    system: "Seamless Spray & Elastomeric Protection",
+    image: "/matrix/projects/matrix-project-hero.jpg",
+    summary:
+      "Field engineers executing complex dome, AC plinth (FLIR 45.9°C), and industrial roof restoration across UAE & Saudi facilities.",
+    proofStat: "Est. 2015 · 5 GCC Markets",
+  },
+];
+
+export const VERIFIED_GOOGLE_REVIEWS = [
+  {
+    reviewer: "Commercial Warehouse Client",
+    location: "Ajman Listing (4.6★ / 39 Reviews)",
+    text: "Very professional execution from inspection to final coating — stopped recurring roof leaks across our warehouse bays while noticeably cooling inside temperatures.",
+  },
+  {
+    reviewer: "Industrial Facility Manager",
+    location: "UAE Operations",
+    text: "Responsive site team, clear communication throughout the project, and zero disruption to daily loading operations below.",
+  },
+  {
+    reviewer: "Commercial Property Maintenance",
+    location: "Northern Emirates",
+    text: "Thorough leak diagnostics and solid workmanship backed by clear warranty documentation.",
   },
 ];
 
@@ -490,7 +686,6 @@ export const DEMO_PRESETS = [
     areaSqm: 4500,
     serviceId: "metal-roof",
     urgency: "Pre-Summer Thermal & Seam Lock",
-    facilityType: "Distribution & Logistics Hub",
   },
   {
     id: "jafza",
@@ -499,7 +694,6 @@ export const DEMO_PRESETS = [
     areaSqm: 8200,
     serviceId: "cool-roof",
     urgency: "HVAC Load & UV Membrane Upgrade",
-    facilityType: "Cold-Chain Industrial Warehouse",
   },
   {
     id: "abu-dhabi",
@@ -508,7 +702,6 @@ export const DEMO_PRESETS = [
     areaSqm: 3100,
     serviceId: "concrete-roof",
     urgency: "Active Expansion Joint & Terrace Leak",
-    facilityType: "Commercial Mixed-Use Facility",
   },
   {
     id: "dammam",
@@ -517,7 +710,6 @@ export const DEMO_PRESETS = [
     areaSqm: 6400,
     serviceId: "epoxy-flooring",
     urgency: "Shut-Down Epoxy Resurfacing Window",
-    facilityType: "Manufacturing & Assembly Plant",
   },
 ];
 
@@ -613,20 +805,38 @@ export const GCC_OPPORTUNITY_SOURCES = [
   {
     portal: "Jafza Registered Contractors & Industrial Warehouses",
     region: "Dubai, UAE",
-    cadence: "Weekly Facility & Renewal Match",
-    note: "Verified opportunity channel — cold-chain, logistics & free-zone sheds needing cool-roof upgrades.",
+    cadence: "Weekly Warehouse Watch",
+    note: "Cold-chain, logistics & free-zone warehouses requiring cool-roof and metal seam restoration.",
   },
   {
-    portal: "Imdaad Vendor & FM Subcontractor Directory",
-    region: "Dubai & UAE",
-    cadence: "Bi-Weekly Alignment Track",
-    note: "Facilities management subcontractor registration & recurring roof rectification scope.",
+    portal: "Dubai eSupply (Tejari — 40+ Dubai Govt Entities)",
+    region: "Dubai, UAE",
+    cadence: "Daily Tender Monitor",
+    note: "Official Dubai Govt procurement for Dubai Municipality, RTA & Customs civil/waterproofing works.",
   },
   {
-    portal: "Dubai eSupply (Tejari) & Abu Dhabi Govt Procurement",
-    region: "Dubai & Abu Dhabi",
-    cadence: "Daily Tender Alerts",
-    note: "Public building waterproofing, thermal insulation & warehouse maintenance tenders.",
+    portal: "Imdaad FM Vendor & Subcontractor Network",
+    region: "UAE Wide",
+    cadence: "Bi-Weekly FM Alignment",
+    note: "Integrated Facilities Management subcontractor supply chain for recurring commercial upkeep.",
+  },
+  {
+    portal: "Aldar Properties & Emaar Supplier Portals",
+    region: "Abu Dhabi & Dubai",
+    cadence: "Vendor Pre-Qualification",
+    note: "Developer procurement portals covering commercial podiums, retail centers, and managed estates.",
+  },
+  {
+    portal: "Modon Industrial Cities (SAP Ariba) — Dammam & KSA",
+    region: "Dammam / KSA",
+    cadence: "Industrial Factory Track",
+    note: "Saudi Authority for Industrial Cities & Technology Zones covering manufacturing & logistics roofs.",
+  },
+  {
+    portal: "Etimad.sa (Saudi Ministry of Finance Tenders)",
+    region: "Saudi Arabia",
+    cadence: "Public Tender Alerts",
+    note: "Unified Saudi government civil protection, public facility insulation & waterproofing tenders.",
   },
 ];
 
@@ -641,7 +851,7 @@ export const RECOVERY_EMAIL_SEQUENCE = [
     day: "Day 7",
     subject: "Estimated cooling impact — [Area] m² Cool Roof / Metal Spec",
     preview:
-      "Hi [Name], ahead of peak temperatures in [City], warehouses of similar roof footprint typically target 12–16 °C surface drop once sealed. Happy to reserve a brief engineer walkdown this week.",
+      "Hi [Name], ahead of peak temperatures in [City], warehouses of similar roof footprint typically target strong roof temperature reduction once sealed. Happy to reserve a brief engineer walkdown this week.",
   },
   {
     day: "Day 14",
@@ -662,7 +872,7 @@ export const ASSISTANT_FAQ_CHIPS = [
   },
   {
     q: "Which GCC locations does Matrix cover?",
-    a: "Matrix serves Dubai (HQ at Dar Al Wuhaidiya, Mamzar), Ajman, Abu Dhabi, Dammam (KSA), and Oman — routing every enquiry straight to the regional desk.",
+    a: "Matrix serves Dubai (HQ at Dar Al Wuhaidiya, Mamzar), Ajman (The Black Square), Abu Dhabi, Dammam (KSA), and Oman — routing every enquiry straight to the regional desk.",
   },
   {
     q: "Are calculator prices binding quotations?",
